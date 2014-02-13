@@ -14,6 +14,14 @@ map.addMarker({
 ![marker0](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker0.png)
 
 
+###Show InfoWindow
+Typically, an infoWindow is shown when you click a marker.
+To show the infoWindow of the marker programmatically, call the marker.showInfoWindow() method.
+
+```js
+marker.showInfoWindow();
+```
+
 ###Add a marker with multiple line
 The Phonegap-GoogleMaps-Plugin accepts the strings which include multiple line.
 ```js
@@ -95,7 +103,8 @@ To remove a marker from the map, call the remove() method.
 marker.remove();
 ```
 
-###Click the marker
+
+###Click a marker
 When you click a marker, a MARKER_CLICK event will be propagated to the marker. 
 ```js
 const GOOGLE_SYDNEY = new plugin.google.maps.LatLng(-33.867487,151.20699);
@@ -119,3 +128,36 @@ map.addMarker({
   }
 });
 ```
+
+
+###Click an infoWindow
+When you click a marker, an INFO_CLICK event will be propagated to the marker. 
+```js
+const GOOGLE_SYDNEY = new plugin.google.maps.LatLng(-33.867487,151.20699);
+map.addMarker({
+  'position': GOOGLE_SYDNEY
+}, function(marker) {
+  marker.showInfoWindow();
+
+  marker.addEventListener(plugin.google.maps.event.INFO_CLICK, function() {
+    alert("InfoWindow is clicked");
+  });
+});
+```
+
+Alternatively you can also specify the click event handler to the map.addMarker()'s infoClick option.
+This is useful when you want to run just small code.
+```js
+map.addMarker({
+  'position': GOOGLE_SYDNEY,
+  'title': "Google Sydney",
+  'snippet': "click, then remove",
+  'markerClick': function(marker) {
+    marker.showInfoWindow();
+  },
+  'infoClick': function(marker) {
+    marker.remove();
+  }
+});
+```
+![marker_click](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker_click.png)
