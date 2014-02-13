@@ -201,3 +201,14 @@ map.addMarker({
 });
 ```
 ![marker_drag_end](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag-end.gif)
+
+###Create a flat marker
+The flat option of map.addMarker() indicates whether this marker should be flat against the map true or a billboard facing the camera false. If the marker is flat against the map, it will remain stuck to the map as the camera rotates and tilts but will still remain the same size as the camera zooms, unlike a GroundOverlay. If the marker is a billboard, it will always be drawn facing the camera and will rotate and tilt with the camera. The default value is false.
+```js
+const GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
+map.addMarker({
+  'position': GOOGLE,
+  'flat': true
+});
+```
+![marker_flat](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-flat.gif)
