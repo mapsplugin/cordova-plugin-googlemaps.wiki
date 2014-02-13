@@ -181,7 +181,7 @@ map.addMarker({
   marker.setDraggable(true);
 });
 ```
-![marker_click](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag.gif)
+![marker_drag](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag.gif)
 
 ###Drag Events
 The phonegap-googlemaps-plugin fires MARKER_DRAG_START, MARKER_DRAG and MARGER_DRAG_END events when the marker starts drag, during dragging, and ends drag.
@@ -200,3 +200,4 @@ map.addMarker({
   });
 });
 ```
+![marker_drag_end](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag-end.gif)
