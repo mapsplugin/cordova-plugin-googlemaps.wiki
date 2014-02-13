@@ -49,16 +49,22 @@ getMap() | Map | Return the instance of a Map class. Plugin does not make multip
 showDialog() | void  | Open the map dialog.
 closeDialog() | void  | Hide the map dialog.
 getLicenseInfo() | String  | Return the license text of the Google Maps SDK.
-setCenter(LatLng) | void  | Set the center position of the camera view.
+setCenter([LatLng](./LatLng)) | void  | Set the center position of the camera view.
 setZoom(Number) | void  | Set the camera zoom.
 setMapTypeId(String) | void  | Change the map type. Available map types are _MAP_TYPE_HYBRID_, _MAP_TYPE_SATELLITE_, _MAP_TYPE_TERRAIN_, _MAP_TYPE_NORMAL_, _MAP_TYPE_NONE_
 setTilt(Number) | void  | Change the angle of the camera view.
-animateCamera(CameraPosition) | void  | Change the camera position _with_ animation.
-moveCamera(CameraPosition) | void  | Change the camera position _without_ animation.
+animateCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _with_ animation.
+moveCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _without_ animation.
 setMyLocationEnabled(Boolean) | void  | Set true if you want to show the MyLocation button.
 setIndoorEnabled(Boolean) | void  | Set true if you want to show the indoor map.
 setTrafficEnabled(Boolean) | void  | Set true if you want to show the traffic layer.
 setCompassEnabled(Boolean) | void  | Set true if you want to show the compass button.
-getMyLocation(function) | void | The callback function will be involved with current your location.
-getCameraPosition(function) | void | The callback function will be involved with current camera position.
-addMarker(options) | void | Add a marker on the map. See [Marker](./Marker) class.
+getMyLocation(Function) | void | The callback function will be involved with current your location as  [Location](./Location) data.
+getCameraPosition(Function) | void | The callback function will be involved with current camera position as  [CameraPosition](./CameraPosition) data.
+addMarker(options) | void | Add a marker on the map. See [Marker](./Marker) class
+addCircle(options) | void | Add a circle on the map. See [Circle](./Circle) class.
+addPolygon(options) | void | Add a polygon on the map. See [Polygon](./Polygon) class.
+addPolyline(options) | void | Add a polyline on the map. See [Polyline](./Polyline) class.
+addTileOverlay(options) | void | Add a tile overlay on the map. See [TileOverlay](./TileOverlay) class.
+addGroundOverlay(options) | void | Add a ground overlay on the map. See [GroundOverlay](./GroundOverlay) class.
+geocode(options, Function) | void | Geocoding. See [Geocode](./Geocode) page.
