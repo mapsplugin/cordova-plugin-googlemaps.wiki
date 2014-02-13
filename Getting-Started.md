@@ -3,7 +3,7 @@ This documentation is designed for people who familiar with JavaScript programmi
 
 This conceptual documentation is designed to let you quickly start exploring and developing applications with the phonegap-googlemaps-plugin.
 
-### Create a Cordova project for Android
+### Installation for Android
 Step 1. Create a cordova project and add Android platform.
 Please refer [the cordova document][3].
 ``` bash
