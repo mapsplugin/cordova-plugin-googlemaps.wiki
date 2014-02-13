@@ -212,3 +212,29 @@ map.addMarker({
 });
 ```
 ![marker_flat](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-flat.gif)
+
+
+***
+# Marker Class References
+Method | Return value | Description
+----|------|----
+getPosition(callback) | void  | Involve the callback function with the marker location.
+isVisible() | Boolean  | Return true if the marker is visible
+setVisible(Boolean) | void  | Set false if you want to hide the marker.
+getHashCode() | String  | Return the marker hash code.
+remove() | void  | Remove the marker completely.
+setAlpha(alpha) | void  | Change the marker opacity.
+getAlpha() | Number  | Return the marker opacity.
+setAnchor() | void  | Change the marker's anchor.
+setDraggable(Boolean) | void  | Set true if you allows all users to drag the marker.
+isDraggable() | Boolean  | Return true if the marker drag is enabled.
+setFlat(Boolean) | void  | Set true if you want to be flat marker.
+setIcon(String) | void  | Change icon url.
+setTitle(String) | void  | Change title of the infoWindow.
+getTitle() | String  | Return the title strings.
+setSnippet(String) | void  | Change snippet of the infoWindow.
+getSnippet() | String  | Return the snippet strings.
+setRotation(Number) | void  | Set the marker rotation angle.
+getRotation() | Number  | Return the marker rotation angle.
+showInfoWindow() | Number  | Show the infoWindow of the marker.
+hideInfoWindow() | Number  | Hide the infoWindow of the marker.
