@@ -10,6 +10,7 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Map](./Map)
   * Create a map
   * Create a map with initialize options
+  * Map Class Reference
 * [Marker](./Marker)
   * Add a Marker
   * Show InfoWindow
