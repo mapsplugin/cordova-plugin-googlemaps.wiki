@@ -23,3 +23,4 @@ Welcome to the phonegap-googlemaps-plugin!
   * Click an infoWindow
   * Create a marker draggable
   * Drag Events
+  * Create a flat marker
