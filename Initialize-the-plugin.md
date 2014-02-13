@@ -11,8 +11,6 @@ map.addEventListener(plugin.google.maps.event.MAP_READY, function(map) {
 });
 ```
 
-***
-
 ### Create a map with initialize options
 You can initialize the camera view when the map is initialized.
 This is useful when you want to show the specific location of the map.
