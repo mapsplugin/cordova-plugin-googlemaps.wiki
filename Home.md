@@ -5,5 +5,21 @@ Welcome to the phonegap-googlemaps-plugin!
 ***
 
 * [Manual Installation](./Manual-Installation)
+  * Installation for Android
+  * Installation for iOS
 * [Initialize the Map](./Initialize-the-Map)
-* [Add a marker](./Marker)
+  * Create a map
+  * Create a map with initialize options
+* [Marker](./Marker)
+  * Add a Marker
+  * Show InfoWindow
+  * Add a marker with multiple line
+  * callback
+  * Simple Icon
+  * Scaled Icon
+  * Base64 Encoded Icon
+  * Remove the marker
+  * Click a marker
+  * Click an infoWindow
+  * Create a marker draggable
+  * Drag Events
