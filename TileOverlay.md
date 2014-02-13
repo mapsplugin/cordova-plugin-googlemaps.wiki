@@ -21,3 +21,9 @@ map.addTileOverlay({
 });
 ```
 ![image](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/tile_overlay.png)
+
+***
+# TileOverlay Class Reference
+Method | Return value | Description
+----|------|----
+remove() | void  | Remove the tile overlay.
