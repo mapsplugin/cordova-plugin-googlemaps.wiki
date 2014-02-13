@@ -24,3 +24,4 @@ Welcome to the phonegap-googlemaps-plugin!
   * Create a marker draggable
   * Drag Events
   * Create a flat marker
+  * Marker Class Reference
