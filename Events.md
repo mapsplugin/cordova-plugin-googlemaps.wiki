@@ -26,6 +26,14 @@ map.addEventListener(plugin.google.maps.event.MAP_READY, function(map) {
 MAP_CLICK event is fired when you tap on a map. The location of the tap position is passed as the argument.
 ```js
 map.on(plugin.google.maps.event.MAP_CLICK, function(latLng) {
-  alert("Map was clicked.\n" + latLng.toUrlValue());
+  alert("Map is clicked.\n" + latLng.toUrlValue());
+});
+```
+
+###MAP_LONG_CLICK event
+MAP_LONG_CLICK event is fired when you press as longer on a map. The location of the position is passed as the argument.
+```js
+map.on(plugin.google.maps.event.MAP_LONG_CLICK, function(latLng) {
+  alert("Map is long clicked.\n" + latLng.toUrlValue());
 });
 ```
