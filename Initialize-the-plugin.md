@@ -10,6 +10,7 @@ map.addEventListener(plugin.google.maps.event.MAP_READY, function(map) {
   map.showDialog();
 });
 ```
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map1.png)
 
 ### Create a map with initialize options
 You can initialize the camera view when the map is initialized.
@@ -38,3 +39,4 @@ var map = plugin.google.maps.Map.getMap({
   }
 });
 ```
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map2.png)
