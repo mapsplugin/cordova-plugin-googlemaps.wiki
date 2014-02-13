@@ -164,6 +164,7 @@ map.addMarker({
 
 ###Create a marker draggable
 To allow users to drag a marker to a different location on the map, set draggable to true in the marker options.
+_**Important! Drag starts after long pressed on the marker.**_
 ```js
 const GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
 map.addMarker({
@@ -181,3 +182,21 @@ map.addMarker({
 });
 ```
 ![marker_click](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag.gif)
+
+###Drag Events
+The phonegap-googlemaps-plugin fires MARKER_DRAG_START, MARKER_DRAG and MARGER_DRAG_END events when the marker starts drag, during dragging, and ends drag.
+
+```js
+map.addMarker({
+  'position': GOOGLE,
+  'draggable': true
+}, function(marker) {
+  
+  marker.addEventListener(plugin.google.maps.event.MARKER_DRAG_END, function(marker) {
+    marker.getPosition(function(latLng) {
+      marker.setTitle(latLng.toUrlValue());
+      marker.showInfoWindow();
+    });
+  });
+});
+```
