@@ -42,7 +42,7 @@ var map = plugin.google.maps.Map.getMap({
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map2.png)
 
 ***
-#Map Class References
+#Map Class Reference
 Method | Return value | Description
 ----|------|----
 getMap() | Map | Return the instance of a Map class. Plugin does not make multiple maps.
