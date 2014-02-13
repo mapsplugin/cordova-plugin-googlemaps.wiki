@@ -215,7 +215,7 @@ map.addMarker({
 
 
 ***
-# Marker Class References
+# Marker Class Reference
 Method | Return value | Description
 ----|------|----
 getPosition(callback) | void  | Involve the callback function with the marker location.
