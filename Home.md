@@ -25,3 +25,5 @@ Welcome to the phonegap-googlemaps-plugin!
   * Drag Events
   * Create a flat marker
   * Marker Class Reference
+* [Ground Overlay](./GroundOverlay)
+  * Add a ground overlay
