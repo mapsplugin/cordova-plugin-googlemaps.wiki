@@ -33,3 +33,15 @@ map.addGroundOverlay({
 });
 ```
 ![image](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/ground_overlay.png)
+
+
+***
+# GroundOverlay Class Reference
+Method | Return value | Description
+----|------|----
+getVisible() | Boolean  | Return true if the ground overlay is visible.
+setVisible(Boolean) | Boolean  | Set false if you want to hide.
+setZIndex(Number) | void  | Set the zIndex of the ground overlay.
+getZIndex() | Number  | Return the zIndex of the ground overlay.
+clearTileCache() | void  | Remove the tile cache.
+remove() | void  | Remove the ground overlay.
