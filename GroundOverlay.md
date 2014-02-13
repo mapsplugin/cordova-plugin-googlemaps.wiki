@@ -1,0 +1,34 @@
+###Add a GroundOverlay
+A ground overlay is an image that is fixed to a map. To add an image, call addGroundOverlay() method.
+The **map.addGroundOverlay()** method takes a single overlay options object literal, specifying the initial properties of the ground overlay.
+
+The following fields are available when constructing a ground overlay:
+
+Field Name | Type | Description
+----|------|----
+url | String | The url of the image
+bounds | Array.[LatLng](./LatLng) | Array of LatLng for display the ground overlay.
+visible | Boolean | false if you want to hide the ground overlay.
+opacity | Number | Opacity of the ground overlay. Specify the number between 0.0 - 1.0
+anchor | [x, y] | The anchor of the image. You need to specify this field with **width** and **height**.
+width | Number | The width of image clipping.
+height | Number | The height of image clipping.
+bearing | Number | The angle of the image.
+
+```js
+var bounds = [
+  new plugin.google.maps.LatLng(40.712216,-74.22655),
+  new plugin.google.maps.LatLng(40.773941,-74.12544)
+];
+
+map.addGroundOverlay({
+  'url': "http://www.lib.utexas.edu/maps/historical/newark_nj_1922.jpg",
+  'bounds': bounds,
+  'opacity': 0.5
+}, function(groundOverlay) {
+  map.showDialog();
+  map.animateCamera({
+    'target': bounds
+  });
+});
+```
