@@ -1,0 +1,121 @@
+###Add a Marker
+The **map.addMarker()** method takes a single Marker options object literal, specifying the initial properties of the marker.
+
+The following fields are particularly important and commonly set when constructing a marker:
+
+* position (required) specifies a LatLng identifying the initial location of the marker.
+* title (optional) specifies strings which displayed in the infoWindow when you click the marker.
+```js
+map.addMarker({
+  'position': GOOGLE,
+  'title': "Hello GoogleMap for Cordova!"
+});
+```
+![marker0](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker0.png)
+
+
+###Add a marker with multiple line
+The Phonegap-GoogleMaps-Plugin accepts the strings which include multiple line.
+```js
+map.addMarker({
+  'position': GOOGLE_NY,
+  'title': ["Hello Google Map", "for", "Cordova!"].join("\n"),
+  'snippet': "This plugin is awesome!"
+}, function(marker) {
+  marker.showInfoWindow();
+});
+```
+![marker3](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker3.png)
+
+###callback
+The 
+The **map.addMarker()** method takes a callback function as the second argument.
+The callback function is involved when the marker is created on the map.
+You can get the instance of the marker from the argument of the callback function.
+```js
+map.addMarker({
+  'position': STATUE_OF_LIBERTY,
+  'title': "Statue of Liberty"
+}, function(marker) {
+  marker.showInfoWindow();
+});
+```
+![marker1](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker1.png)
+
+###Simple Icon
+In the most basic case, an icon can simply indicate an image to use instead of the default Google Maps pushpin icon. To specify such an icon, set the marker's icon property to the URL of an image. The Google Maps API will size the icon automatically.
+```js
+map.addMarker({
+  'position': GOOGLE_TOKYO,
+  'title': 'Google Tokyo!'
+  'icon': 'www/images/google_tokyo_icon.png'
+});
+```
+![marker2](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker2.png)
+
+###Scaled Icon
+You may want to specify scale of the icon to emphasize the marker.
+You can specify the scale size to the marker's icon property using object literals.
+The icon object literal supports only "url" and "size" properties currently. 
+```js
+map.addMarker({
+  'position': GOOGLE_TOKYO,
+  'title': 'Google Tokyo!',
+  'icon': {
+    'url': 'www/images/google_tokyo_icon.png',
+    'size': {
+      'width': 74,
+      'height': 126
+    }
+  }
+});
+```
+![marker2b](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker2b.png)
+
+###Base64 Encoded Icon
+The marker's icon and title properties accept base64 encoded image strings.
+You can generate the base64 encoded strings using HTML5's Canvas object.
+This means you are able to create marker image programmatically.
+```js
+var canvas = document.getElementById("canvas");
+map.addMarker({
+  'position': GOOGLE_TOKYO,
+  'title': canvas.toDataURL(),
+  'icon': "data:image/png;base64,iVBORw0KGgoA...",
+}, function(marker) {
+  marker.showInfoWindow();
+});
+```
+![marker_base64](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker_base64.png)
+
+###Remove the marker
+To remove a marker from the map, call the remove() method.
+
+```js
+marker.remove();
+```
+
+###Click the marker
+When you click a marker, a MARKER_CLICK event will be propagated to the marker. 
+```js
+const GOOGLE_SYDNEY = new plugin.google.maps.LatLng(-33.867487,151.20699);
+map.addMarker({
+  'position': GOOGLE_SYDNEY
+}, function(marker) {
+
+  marker.addEventListener(plugin.google.maps.event.MARKER_CLICK, function() {
+    alert("Marker is clicked");
+  });
+});
+```
+
+Alternatively you can also specify the click event handler to the map.addMarker()'s markerClick option.
+This is useful when you want to run just small code.
+```js
+map.addMarker({
+  'position': GOOGLE_SYDNEY,
+  'markerClick': function(marker) {
+    marker.showInfoWindow();
+  }
+});
+```
