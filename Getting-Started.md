@@ -60,6 +60,33 @@ Step 6. From this plugin folder copy the `www/googlemaps-cdv-plugin.js`and `exam
 
 Step 7. From this plugin folder copy the `src/android/` folder into your application's `src` folder.
 
+### Installation for iOS
+Step 1. First of all, download the latest SDK from the [official document][iOS1].
+
+Step 2. Create a cordova project and add iOS platform.
+Please refer [the cordova document][3].
+``` bash
+$> cordova create ./mydir com.example.googlemap MyProject
+$> cd mydir
+$> cordova platform add ios
+```
+
+Step 3. Install the SDK to your project following the [official document][iOS2].
+![ios-project-settings](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/ios-project-settings.png)
+
+Step 4. From this plugin folder copy the `www/googlemaps-cdv-plugin.js` and `example/Simple/` files into your application's `assets/www` folder. Overwrite the existing index.html file.
+
+Step 5. From this plugin folder copy the `src/ios/` folder into your application's `Plugins` folder.
+
+Step 6. In the Cordova iOS application you will need to put the following in your `config.xml` file as a child to the plugin tag:
+``` xml
+<feature name="GoogleMaps">
+    <param name="ios-package" value="GoogleMaps" />
+</feature>
+```
+Step 7. Under the group Resources, find your **[PROJECTNAME]-Info.plist**, add a new entry.
+For the key, add **Google Maps API Key**, and its value is your **Google Maps API Key for iOS**.
+![ios-project-settings2](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/ios-project-settings2.png)
 
 [0]: https://developers.google.com/maps/documentation/android/
 [1]: https://developers.google.com/maps/documentation/ios/
