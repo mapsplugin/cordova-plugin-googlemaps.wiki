@@ -26,4 +26,9 @@ map.addTileOverlay({
 # TileOverlay Class Reference
 Method | Return value | Description
 ----|------|----
+getVisible() | Boolean  | Return true if the tile overlay is visible.
+setVisible(Boolean) | Boolean  | Set false if you want to hide.
+setZIndex(Number) | void  | Set the zIndex of the tile overlay.
+getZIndex() | Number  | Return the zIndex of the tile overlay.
+clearTileCache() | void  | Remove the tile cache.
 remove() | void  | Remove the tile overlay.
