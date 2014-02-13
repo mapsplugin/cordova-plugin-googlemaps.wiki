@@ -171,4 +171,13 @@ map.addMarker({
   'draggable': true
 });
 ```
+
+Or you can enable with marker.setDraggable(true/false);
+```js
+map.addMarker({
+  'position': GOOGLE
+}, function(marker) {
+  marker.setDraggable(true);
+});
+```
 ![marker_click](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag.gif)
