@@ -21,3 +21,11 @@ map.addEventListener(plugin.google.maps.event.MAP_READY, function(map) {
   //The map is initialized.
 });
 ``` 
+
+###MAP_CLICK event
+MAP_CLICK event is fired when you tap on a map. The location of the tap position is passed as the argument.
+```js
+map.on(plugin.google.maps.event.MAP_CLICK, function(latLng) {
+  alert("Map was clicked.\n" + latLng.toUrlValue());
+});
+```
