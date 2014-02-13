@@ -61,10 +61,10 @@ setTrafficEnabled(Boolean) | void  | Set true if you want to show the traffic la
 setCompassEnabled(Boolean) | void  | Set true if you want to show the compass button.
 getMyLocation(Function) | void | The callback function will be involved with current your location as  [Location](./Location) data.
 getCameraPosition(Function) | void | The callback function will be involved with current camera position as  [CameraPosition](./CameraPosition) data.
-addMarker(options) | void | Add a marker on the map. See [Marker](./Marker) class
-addCircle(options) | void | Add a circle on the map. See [Circle](./Circle) class.
-addPolygon(options) | void | Add a polygon on the map. See [Polygon](./Polygon) class.
-addPolyline(options) | void | Add a polyline on the map. See [Polyline](./Polyline) class.
-addTileOverlay(options) | void | Add a tile overlay on the map. See [TileOverlay](./TileOverlay) class.
-addGroundOverlay(options) | void | Add a ground overlay on the map. See [GroundOverlay](./GroundOverlay) class.
+addMarker(options) | [Marker](./Marker) | Add a marker on the map. See [Marker](./Marker) class
+addCircle(options) | [Circle](./Circle) | Add a circle on the map. See [Circle](./Circle) class.
+addPolygon(options) | [Polygon](./Polygon) | Add a polygon on the map. See [Polygon](./Polygon) class.
+addPolyline(options) | [Polyline](./Polyline) | Add a polyline on the map. See [Polyline](./Polyline) class.
+addTileOverlay(options) | [TileOverlay](./TileOverlay) | Add a tile overlay on the map. See [TileOverlay](./TileOverlay) class.
+addGroundOverlay(options) | [GroundOverlay](./GroundOverlay) | Add a ground overlay on the map. See [GroundOverlay](./GroundOverlay) class.
 geocode(options, Function) | void | Geocoding. See [Geocode](./Geocode) page.
