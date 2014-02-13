@@ -32,3 +32,4 @@ map.addGroundOverlay({
   });
 });
 ```
+![image](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/ground_overlay.png)
