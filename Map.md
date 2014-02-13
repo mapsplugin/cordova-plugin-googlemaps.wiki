@@ -51,5 +51,14 @@ closeDialog() | void  | Hide the map dialog.
 getLicenseInfo() | String  | Return the license text of the Google Maps SDK.
 setCenter(LatLng) | void  | Set the center position of the camera view.
 setZoom(Number) | void  | Set the camera zoom.
-setMapTypeId(String) | void  | Change the map type. Available map types are MAP_TYPE_HYBRID, MAP_TYPE_SATELLITE, MAP_TYPE_TERRAIN, MAP_TYPE_NORMAL, MAP_TYPE_NONE
-getHashCode() | String  | Return the marker hash code.
+setMapTypeId(String) | void  | Change the map type. Available map types are _MAP_TYPE_HYBRID_, _MAP_TYPE_SATELLITE_, _MAP_TYPE_TERRAIN_, _MAP_TYPE_NORMAL_, _MAP_TYPE_NONE_
+setTilt(Number) | void  | Change the angle of the camera view.
+animateCamera(CameraPosition) | void  | Change the camera position _with_ animation.
+moveCamera(CameraPosition) | void  | Change the camera position _without_ animation.
+setMyLocationEnabled(Boolean) | void  | Set true if you want to show the MyLocation button.
+setIndoorEnabled(Boolean) | void  | Set true if you want to show the indoor map.
+setTrafficEnabled(Boolean) | void  | Set true if you want to show the traffic layer.
+setCompassEnabled(Boolean) | void  | Set true if you want to show the compass button.
+getMyLocation(function) | void | The callback function will be involved with current your location.
+getCameraPosition(function) | void | The callback function will be involved with current camera position.
+addMarker(options) | void | Add a marker on the map. See [Marker](./Marker) class.
