@@ -26,6 +26,11 @@ Welcome to the phonegap-googlemaps-plugin!
   * Drag Events
   * Create a flat marker
   * Marker Class Reference
+* [Circle](./Circle)
+  * Add a circle
+  * callback
+  * Remove the circle
+  * Circle Class Reference
 * [Tile Overlay](./TileOverlay)
   * Add a tile overlay
   * TileOverlay Class Reference
