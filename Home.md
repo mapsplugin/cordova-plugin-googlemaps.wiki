@@ -52,6 +52,6 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Ground Overlay](./GroundOverlay)
   * Add a ground overlay
   * GroundOverlay Class Reference
-* [Geocode](./Geocode]
+* [Geocode](./Geocode)
   * Geocoding
   * Reverse geocoding
