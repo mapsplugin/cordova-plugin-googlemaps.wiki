@@ -8,7 +8,7 @@ Field Name | Type | Description
 points | Array.[LatLng](./LatLng) | The array of LatLng position.
 visible | Boolean | false if you want to hide.
 geodesic | Boolean | Indicates whether the segments of the polyline should be drawn as geodesics, as opposed to straight lines on the Mercator projection.
-color | String | Specify the border color of the circle. You can specify the [HTML colors]
+color | String | Specify the border color of the polyline. You can specify the [HTML colors]
 width | Number | The width of border.
 visible | Boolean | Set false if you want to hide.
 zIndex | Number | Specify the zIndex.
@@ -62,7 +62,6 @@ Method | Return value | Description
 ----|------|----
 getPoints() | Array.[LatLng](./LatLng)  | Return the array of positions.
 getColor() | String | Return the border color.
-getStrokeColor() | String  | Return the stroke color.
 getWidth() | Number  | Return the border width.
 getGeodesic() | Boolean | Return true if the polyline is drawn as geodesic.
 getVisible() | Boolean | Return true if the polyline is visible.
