@@ -5,8 +5,7 @@ The following fields are available when constructing a circle:
 
 Field Name | Type | Description
 ----|------|----
-url | String | The url of the image
-circle | [LatLng](./LatLng) | The center position of the circle.
+circle**(require)** | [LatLng](./LatLng) | The center position of the circle.
 visible | Boolean | false if you want to hide the ground overlay.
 radius | Number | Specify the radius of the circle in meter.
 strokeColor | String | Specify the border color of the circle. You can specify the [HTML colors](http://www.w3schools.com/html/html_colors.asp)
