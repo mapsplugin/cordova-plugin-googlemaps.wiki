@@ -41,6 +41,94 @@ var map = plugin.google.maps.Map.getMap({
 ```
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map2.png)
 
+###Change the map type
+You can choose the map type using **setMapTypeId()** method.
+Available map types are `ROADMAP`, `SATELLITE`, `HYBRID`, `TERRAIN` and `NONE`.
+```js
+map.setMapTypeId(plugin.google.maps.HYBRID);
+```
+![map_type](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/map_type.png)
+
+###Move the camera
+Google Maps for mobile has a view camera.
+You see the map via the camera, thus if you want to show a specific location, you need to move the camera.
+To do that, this plugin provides **animateCamera()** and **moveCamera()** methods.
+The **animateCamera()** moves the camera with animation, while the other hand without animation.
+Default animation time of **animateCamera()** method is 4 seconds.
+```js
+map.animateCamera({
+  'target': GOOGLE,
+  'tilt': 60,
+  'zoom': 18,
+  'bearing': 140
+});
+```
+[![map.animateCamera](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/animateCamera.gif)](http://www.youtube.com/watch?v=QMLWrOxfgRw)
+
+Both methods take a callback function as the second argument.
+This callback is involved when the movement is finished.
+```js
+map.moveCamera({
+  'target': STATUE_OF_LIBERTY,
+  'zoom': 17,
+  'tilt': 30
+}, function() {
+  var mapType = plugin.google.maps.MapTypeId.HYBRID;
+  map.setMapTypeId(mapType);
+  map.showDialog();
+});
+```
+![camera](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/camera.png)
+
+###Move the camera within the specified duration time
+The **animateCamera()** acepts the duration time for animating with **duration** option.
+If you want to animate slowly, you can specify the duration in millisecond.
+```js
+map.animateCamera({
+  'target': GOOGLE,
+  'tilt': 60,
+  'zoom': 18,
+  'bearing': 140,
+  'duration': 10000
+});
+```
+
+###Get the camera position
+If you want to know the camera position, just call **getCameraPosition()** method.
+```js
+map.getCameraPosition(function(camera) {
+  var buff = ["Current camera position:\n"
+      "latitude:" + camera.target.lat,
+      "longitude:" + camera.target.lng,
+      "zoom:" + camera.zoom,
+      "tilt:" + camera.tilt,
+      "bearing:" + camera.bearing].join("\n");
+  alert(buff);
+});
+```
+
+###Get my location
+If you want to know where you are, just call **getMyLocation()** method.
+```js
+map.getMyLocation(function(location) {
+  var msg = ["Current your location:\n",
+    "latitude:" + location.latLng.lat,
+    "longitude:" + location.latLng.lng,
+    "speed:" + location.speed,
+    "time:" + location.time,
+    "bearing:" + location.bearing].join("\n");
+  
+  map.addMarker({
+    'position': location.latLng,
+    'title': msg
+  }, function(marker) {
+    marker.showInfoWindow();
+  });
+});
+```
+![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/mylocation.png)
+
+
 ***
 #Map Class Reference
 Method | Return value | Description
