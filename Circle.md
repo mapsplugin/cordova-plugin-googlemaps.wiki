@@ -5,9 +5,9 @@ The following fields are available when constructing a circle:
 
 Field Name | Type | Description
 ----|------|----
-circle | [LatLng](./LatLng) | The center position of the circle.
-visible | Boolean | false if you want to hide the ground overlay.
-radius | Number | Specify the radius of the circle in meter.
+circle | [LatLng](./LatLng) | The center position.
+visible | Boolean | false if you want to hide.
+radius | Number | Specify the radius in meter.
 strokeColor | String | Specify the border color of the circle. You can specify the [HTML colors](http://www.w3schools.com/html/html_colors.asp)
 strokeWidth | Number | The width of border.
 fillColor | String | Specify the inside color of the circle. You can specify the [HTML colors](http://www.w3schools.com/html/html_colors.asp)
