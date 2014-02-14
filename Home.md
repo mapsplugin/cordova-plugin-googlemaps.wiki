@@ -58,3 +58,7 @@ Welcome to the phonegap-googlemaps-plugin!
 * [LatLng](./LatLng) class
   * Create a LatLng object
   * LatLng Class Reference
+* [CameraPosition](./CameraPosition) class
+  * CameraPosition Class Reference
+* [Location](./Location) class
+  * Location Class Reference
