@@ -55,7 +55,7 @@ circle.remove();
 # Circle Class Reference
 Method | Return value | Description
 ----|------|----
-getCenter() | LatLng  | Return the center position.
+getCenter() | [LatLng[(./LatLng)  | Return the center position.
 getRadius() | Number  | Return the raidus.
 getStrokeColor() | String  | Return the stroke color.
 getVisible() | Boolean  | Return true if the circle is visible.
