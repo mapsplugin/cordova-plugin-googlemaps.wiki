@@ -11,7 +11,7 @@ radius | Number | Specify the radius in meter.
 strokeColor | String | Specify the border color of the circle. You can specify the [HTML colors](http://www.w3schools.com/html/html_colors.asp)
 strokeWidth | Number | The width of border.
 fillColor | String | Specify the inside color of the circle. You can specify the [HTML colors](http://www.w3schools.com/html/html_colors.asp)
-visible | Boolean | Set false if you want to hide the ground overlay.
+visible | Boolean | Set false if you want to hide.
 zIndex | Number | Specify the zIndex.
 
 ```js
