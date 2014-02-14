@@ -41,6 +41,11 @@ Welcome to the phonegap-googlemaps-plugin!
   * callback
   * Remove the polyline
   * Polyline Class Reference
+* [Polygon](./Polygon)
+  * Add a polygon
+  * callback
+  * Remove the polygon
+  * Polyline Class Reference
 * [Tile Overlay](./TileOverlay)
   * Add a tile overlay
   * TileOverlay Class Reference
