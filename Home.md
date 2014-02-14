@@ -10,6 +10,11 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Map](./Map)
   * Create a map
   * Create a map with initialize options
+  * Change the map type
+  * Move the camera
+  * Move the camera within the specified duration time
+  * Get the camera position
+  * Get my location
   * Map Class Reference
 * [Marker](./Marker)
   * Add a Marker
