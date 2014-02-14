@@ -3,8 +3,6 @@ The **map.addMarker()** method takes a single Marker options object literal, spe
 
 The following fields are particularly important and commonly set when constructing a marker:
 
-* position (required) specifies a LatLng identifying the initial location of the marker.
-* title (optional) specifies strings which displayed in the infoWindow when you click the marker.
 Field Name | Type | Description
 ----|------|----
 icon | String | The url of the icon image.
