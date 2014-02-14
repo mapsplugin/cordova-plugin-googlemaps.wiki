@@ -55,6 +55,6 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Geocode](./Geocode)
   * Geocoding
   * Reverse geocoding
-* [LatLng] class (./LatLng)
+* [LatLng](./LatLng) class
   * Create a LatLng object
   * LatLng Class Reference
