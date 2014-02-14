@@ -6,7 +6,7 @@ var latLng = new plugin.google.maps.LatLng(40.712216,-74.22655);
 ```
 
 ***
-# Marker Class Reference
+# LatLng Class Reference
 Method | Return value | Description
 ----|------|----
 equals(other:LatLng) | Boolean | Return true if other position is as the same as this LatLng.
