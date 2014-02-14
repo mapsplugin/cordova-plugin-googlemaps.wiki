@@ -5,6 +5,20 @@ The following fields are particularly important and commonly set when constructi
 
 * position (required) specifies a LatLng identifying the initial location of the marker.
 * title (optional) specifies strings which displayed in the infoWindow when you click the marker.
+Field Name | Type | Description
+----|------|----
+icon | String | The url of the icon image.
+title | String | The content of the infoWindow.
+snippet | String | The snippet of the infoWindow.
+position | [LatLng](./LatLng) | The position of the marker.
+visible | Boolean | false if you want to hide the ground overlay.
+anchor |[x, y] | Specify the anchor.
+draggable | Boolean | Set true if you want to enable to drag the marker.
+flat | Boolean | Set true if you want to use a flat marker.
+rotation | Number | Set rotation angle.
+visible | Boolean | Set false if you want to hide.
+zIndex | Number | Specify the zIndex.
+
 ```js
 map.addMarker({
   'position': GOOGLE,
@@ -36,7 +50,6 @@ map.addMarker({
 ![marker3](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker3.png)
 
 ###callback
-The 
 The **map.addMarker()** method takes a callback function as the second argument.
 The callback function is involved when the marker is created on the map.
 You can get the instance of the marker from the argument of the callback function.
