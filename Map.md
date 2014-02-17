@@ -166,7 +166,7 @@ closeDialog() | void  | Hide the map dialog.
 getLicenseInfo() | String  | Return the license text of the Google Maps SDK.
 setCenter([LatLng](./LatLng)) | void  | Set the center position of the camera view.
 setZoom(Number) | void  | Set the camera zoom.
-setMapTypeId(String) | void  | Change the map type. Available map types are **MAP_TYPE_HYBRID**, **MAP_TYPE_SATELLITE**, **MAP_TYPE_TERRAIN**, **MAP_TYPE_NORMAL**, **MAP_TYPE_NONE**
+setMapTypeId(String) | void  | Change the map type. Available map types are MAP_TYPE_HYBRID, MAP_TYPE_SATELLITE, MAP_TYPE_TERRAIN, MAP_TYPE_NORMAL, MAP_TYPE_NONE
 setTilt(Number) | void  | Change the angle of the camera view.
 animateCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _with_ animation.
 moveCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _without_ animation.
