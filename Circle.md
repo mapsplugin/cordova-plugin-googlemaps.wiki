@@ -23,7 +23,7 @@ map.addCircle({
   'fillColor' : '#880000'
 });
 ```
-![image](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/overlays.png)
+![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/circle.png)
 
 ###callback
 The **map.addCircle()** method takes a callback function as the second argument.
