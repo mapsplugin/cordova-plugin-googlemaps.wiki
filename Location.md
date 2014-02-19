@@ -1,7 +1,7 @@
 This class represents device position.
 
-###Get my location
-If you want to know where you are, just call **getMyLocation()** method.
+###Example
+The **getMyLocation()** method of [Map](./Map) class returns the Location data of your device.
 ```js
 map.getMyLocation(function(location) {
   var msg = ["Current your location:\n",
