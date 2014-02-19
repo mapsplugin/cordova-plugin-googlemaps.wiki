@@ -26,7 +26,7 @@ map.addPolyline({
   'geodesic': true
 });
 ```
-![image](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/overlays.png)
+![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/polyline.png)
 
 ###callback
 The **map.addPolyline()** method takes a callback function as the second argument.
