@@ -1,0 +1,110 @@
+```bash
+cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxx
+```
+
+##Tutorial
+
+###1. Create a project
+```bash
+$> cordova create MyProjectDir com.example.myapp MyMap
+```
+
+###2. Add platforms
+```bash
+$> cd MyProjectDir/
+$> cordova platform add android ios
+```
+
+###3. _(Only for Android platform)_ Link the project with Google Play Services library
+```bash
+$> cd $(your_android_sdk_path)/extras/google/google_play_services/libproject/google-play-services_lib/
+$> android update lib-project -p .
+
+//Go back to your project directory
+$> cd MyProjectDir/platforms/android
+$> android update -p . -l (relative_path_to_google_play_services)/extras/google/google_play_services/libproject/google-play-services_lib/
+$> cd ../../
+```
+
+###4. _(Only for Android platform)_ Displaying the debug certificate fingerprint
+* Find the **keytool**.
+ * OS X and Linux: ~/.android/
+ * Windows Vista and Windows 7: C:\Users\your_user_name\.android\
+*Display the SHA-1 fingerprint
+```bash
+//OS X and Linux
+keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
+
+//Windows Vista and Windows 7
+keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -storepass android -keypass android
+```
+
+###5a. Obtain the Google Maps API Key for Android
+* Go to [Google APIs Console](https://code.google.com/apis/console/).
+* Register your project
+* Turn on **Google Maps Android API v2**
+* Go to **API Access** page.
+* Click [Create New Android Key] button
+* In the resulting dialog, enter the SHA-1 fingerprint, then a semicolon, then your application's package name.
+* Write down the API Key
+See [the official document: Get an Android certificate and the Google Maps API key](https://developers.google.com/maps/documentation/android/start#get_an_android_certificate_and_the_google_maps_api_key)
+
+###5b. Obtain the Google Maps API Key for iOS
+* Go to [Google APIs Console](https://code.google.com/apis/console/).
+* Register your project
+* Turn on **Google Maps SDK for iOS**
+* Click [Create new iOS key] button
+* Enter one or more bundle identifiers as listed in your application's .plist file(com.example.myapp)
+* Write down the API Key
+See [the official document: Obtaining an API Key](https://developers.google.com/maps/documentation/ios/start#obtaining_an_api_key)
+
+##6. Install this plugin
+```bash
+$> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxxx
+```
+
+###7. Change the www/index.html
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <script type="text/javascript" src="cordova.js"></script>
+    <script type="text/javascript">
+    document.addEventListener("deviceready", function() {
+      var button = document.getElementById("button");
+      button.addEventListener("click", onBtnClicked, false);
+    }, false);
+    function onBtnClicked() {
+      var map = plugin.google.maps.Map.getMap();
+      map.addEventListener(plugin.google.maps.event.MAP_READY, onMapInit);
+    }
+    function onMapInit(map) {
+      map.showDialog();
+    }
+    </script>
+  </head>
+  <body>
+    <button id="button">Init a map</button>
+  </body>
+</html>
+```
+
+
+###8. Copy & build
+```bash
+
+// Copy the www/* into the platforms/(android | ios)/www
+$> cordova prepare
+
+$> cordova build
+```
+
+###8. Run the code on your device
+```bash
+//For Android
+$> cordova run android
+
+//For iOS
+$> cordova run ios
+```
