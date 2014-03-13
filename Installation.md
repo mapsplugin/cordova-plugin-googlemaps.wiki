@@ -100,7 +100,7 @@ $> cordova prepare
 $> cordova build
 ```
 
-###8. Run the code on your device
+###9. Run the code on your device
 ```bash
 //For Android
 $> cordova run android
