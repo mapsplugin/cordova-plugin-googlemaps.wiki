@@ -17,7 +17,7 @@ $> cd HelloMap/
 $> cordova platform add android ios
 ```
 
-###3. _(Only for Android platform)_ Link the project with Google Play Services library
+###3. _(Only for Android)_ Link the project with Google Play Services library
 ```bash
 $> cd $(your_android_sdk_path)/extras/google/google_play_services/libproject/google-play-services_lib/
 $> android update lib-project -p .
@@ -28,7 +28,7 @@ $> android update -p . -l (relative_path_to_google_play_services)/extras/google/
 $> cd ../../
 ```
 
-###4. _(Only for Android platform)_ Displaying the debug certificate fingerprint
+###4. _(Only for Android)_ Displaying the debug certificate fingerprint
 * Find the **keytool**.
  * OS X and Linux: ~/.android/
  * Windows Vista and Windows 7: C:\Users\your_user_name\.android\
