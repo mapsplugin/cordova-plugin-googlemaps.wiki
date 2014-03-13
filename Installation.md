@@ -1,3 +1,4 @@
+##Automatic Installation
 ```bash
 cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxx
 ```
