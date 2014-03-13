@@ -1,3 +1,10 @@
+With the phonegap-googlemaps-plugin, you can add a map into your application.
+The plugin automatically handles access to Google Maps mobile SDKs.
+
+To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**.
+The below tutorial is explanation how to obtain the keys, and how to install this plugin.
+Please follow the each steps.
+
 ##Automatic Installation
 ```bash
 $> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxx
