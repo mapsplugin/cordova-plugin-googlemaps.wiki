@@ -4,15 +4,16 @@ $> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --v
 ```
 
 ##Tutorial
+Tutorial code: https://github.com/wf9a5m75/phonegap-googlemaps-plugin/tree/master/example/HelloMap
 
 ###1. Create a project
 ```bash
-$> cordova create MyProjectDir com.example.myapp MyMap
+$> cordova create HelloMap com.example.myapp HelloMap
 ```
 
 ###2. Add platforms
 ```bash
-$> cd MyProjectDir/
+$> cd HelloMap/
 $> cordova platform add android ios
 ```
 
@@ -22,7 +23,7 @@ $> cd $(your_android_sdk_path)/extras/google/google_play_services/libproject/goo
 $> android update lib-project -p .
 
 //Go back to your project directory
-$> cd MyProjectDir/platforms/android
+$> cd HelloMap/platforms/android
 $> android update -p . -l (relative_path_to_google_play_services)/extras/google/google_play_services/libproject/google-play-services_lib/
 $> cd ../../
 ```
