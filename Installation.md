@@ -28,12 +28,33 @@ $> cordova platform add ios (You need to run on Mac OS X)
 ###3. _(Only for Android)_ Link the project with Google Play Services library
 ```bash
 $> cd $(your_android_sdk_path)/extras/google/google_play_services/libproject/google-play-services_lib/
-$> android update lib-project -p .
+
+// Confirm your available targets
+$> android list target
+Available Android targets:
+-------------
+id: 1 or "android-8"
+    Name: Android 2.2
+    Type: Platform
+.....
+
+// Update the Google-Play-Services library
+// You might need to specify the target with the ID
+$> android update lib-project -p . -t 1
 
 //Go back to your project directory
 $> cd HelloMap/platforms/android
 $> android update -p . -l (relative_path_to_google_play_services)/extras/google/google_play_services/libproject/google-play-services_lib/
-$> cd ../../
+Updated  project.properties
+Update local.properties
+
+//Make sure there is a build.xml in the directory.
+$> ls
+AndroidManifest.xml  build.xml    libs     local.properties
+proguard-project.txt proguard.txt project.properties README.txt
+res    src
+
+//Go back to your project directory
 ```
 
 ###4. _(Only for Android)_ Displaying the debug certificate fingerprint
