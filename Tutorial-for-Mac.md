@@ -17,8 +17,8 @@ $> which ant
 $> which android
 /android-sdk/tools/android
 
-$> which curl
-/opt/local/bin/curl
+$> which git
+/opt/local/bin/git
 
 $> which unzip
 /usr/bin/unzip
@@ -134,30 +134,32 @@ See [the official document: Obtaining an API Key](https://developers.google.com/
 
 
 ###6. Download the plugin
-Download the plugin code from here: https://github.com/wf9a5m75/phonegap-googlemaps-plugin/archive/master.zip
-
-And extract it under your project directory.
+Clone this repository under your project directory.
 ```bash
 $> cd HelloMap/
 $> git clone https://github.com/wf9a5m75/phonegap-googlemaps-plugin.git
-
 ```
 
-###6. _(Only for iOS)_ Download the Google Maps SDK for iOS
+###7. _(Only for iOS)_ Download the Google Maps SDK for iOS
 You need to get the latest version of the Google Maps SDK for iOS.
 The SDK is found in this page.
 https://developers.google.com/maps/documentation/ios/start#getting_the_google_maps_sdk_for_ios
 
 ```bash
-$> cd HelloMap/phonegap-googlemaps-plugin
+$> cd phonegap-googlemaps-plugin/GoogleMaps-SDK
+$> curl -L -o GoogleMaps-iOS-1.7.2.zip https://dl.google.com/geosdk/GoogleMaps-iOS-1.7.2.zip
+$> unzip GoogleMaps-iOS-1.7.2.zip
+$> mv GoogleMaps-iOS-1.7.2/GoogleMaps.framework/ ./
+$> cd ../../
 ```
 
-###7. Install this plugin
+###8. Install this plugin
 ```bash
-$> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxxx
+$> cordova plugin add phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=<YOUR_ANDROID_API_KEY_IS_HERE> --variable API_KEY_FOR_IOS=<YOUR_IOS_API_KEY_IS_HERE>
 ```
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step7.gif)
 
-###8. Change the www/index.html
+###9. Change the www/index.html
 ```html
 <!DOCTYPE html>
 <html>
@@ -185,7 +187,7 @@ $> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --v
 ```
 
 
-###9. Copy & build
+###10. Copy & build
 ```bash
 
 // Copy the www/* into the platforms/(android | ios)/www
@@ -194,7 +196,7 @@ $> cordova prepare
 $> cordova build
 ```
 
-###10. Run the code on your device
+###11. Run the code on your device
 ```bash
 //For Android
 $> cordova run android
