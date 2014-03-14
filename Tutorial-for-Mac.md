@@ -29,8 +29,8 @@ bash-3.2$ which unzip
 bash-3.2$ echo $JAVA_HOME
 /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
 
-bash-3.2$ which keytool
-/usr/bin/keytool
+bash-3.2$ cordova -v
+3.4.0-0.1.3
 ```
 
 Also you should install the latest versions.
