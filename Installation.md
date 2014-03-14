@@ -55,8 +55,8 @@ Link to the Google-Play-Services library.
 Remember, you need to specify the location using **relative path**.
 ```bash
 $> android update -p . -l ../../(relative_path_to_google_play_services)/extras/google/google_play_services/libproject/google-play-services_lib/
-Updated  project.properties
-Update local.properties
+Updated project.properties
+Updated local.properties
 ```
 
 Make sure there is a build.xml in the directory.
