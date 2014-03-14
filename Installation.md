@@ -13,3 +13,4 @@ $> cordova plugin add phonegap-googlemaps-plugin/ --variable API_KEY_FOR_ANDROID
 
 ##Tutorials
 * [Tutorial for Windows](./Tutorial-for-Windows)
+* [Tutorial for Mac/Linux](./Tutorial-for-Mac)
