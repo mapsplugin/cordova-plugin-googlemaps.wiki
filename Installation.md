@@ -11,6 +11,11 @@ Before installing the plugin first time, please follow the tutorial.
 $> cordova plugin add phonegap-googlemaps-plugin/ --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxx
 ```
 
-##Tutorials
+###Tutorials
 * [Tutorial for Windows](./Tutorial-for-Windows)
 * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
+
+##Manual Installation
+I strongly recommend you to use "Automatic Installation", 
+but in some case you want to install by your hand.
+In the case, please follow the [Manual-Installation](./Manual-Installation)
