@@ -34,7 +34,7 @@ bash-3.2$ which keytool
 ```
 
 Also you should install the latest versions.
-![the latest versions of Android SDK platform-tools and Android SDK build-tools](https://f.cloud.github.com/assets/167831/2423701/b7ebbcc6-ab9d-11e3-9431-47d7c6432ca2.JPG)
+![the latest versions of Android SDK platform-tools and Android SDK build-tools](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step0.gif)
 
 ###1. Create a project
 ```bash
