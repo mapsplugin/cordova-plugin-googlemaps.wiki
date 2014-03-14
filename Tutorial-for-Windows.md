@@ -19,31 +19,28 @@ Also you should install the latest versions of **Android SDK Platform-tools** an
 
 ###1. Create a project
 ```bash
-$> cordova create HelloMap com.example.myapp HelloMap
+C:\> mkdir C:\test
+C:\> cd test
+C:\test> cordova create HelloMap com.example.myapp HelloMap
 ```
 
 ###2. Add platforms
 ```bash
-$> cd HelloMap/
-$> cordova platform add android
-$> cordova platform add ios (You need to run on Mac OS X)
+C:\test> cd HelloMap
+C:\test\HelloMap> cordova platform add android
 ```
 
 ###3. Link the project with Google Play Services library
 ```bash
-$> cd $(your_android_sdk_path)/extras/google/google_play_services/libproject/google-play-services_lib/
+C:\test\HelloMap> cd $(your_android_sdk_path)/extras/google/google_play_services/libproject/google-play-services_lib/
 ```
 
 Confirm your available targets
 ```bash
 $> android list target
-Available Android targets:
--------------
-id: 1 or "android-8"
-    Name: Android 2.2
-    Type: Platform
-.....
 ```
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step3.gif)
+
 
 Update the Google-Play-Services library. You might need to specify the target with the ID.
 ```bash
