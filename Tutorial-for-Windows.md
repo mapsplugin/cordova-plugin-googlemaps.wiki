@@ -159,7 +159,7 @@ go to ``$(your_android_sdk_path)/extras/google/google_play_services/libproject/g
 C:\test\HelloMap> cd $(your_android_sdk_path)/extras/google/google_play_services/libproject/google-play-services_lib/
 C:\...\google-play-services_lib> ant clean
 ```
-Then go back to your project directory, and try compiling again.
+Then go back to your project directory, and try to compile your project again.
 
 ###9. Run the code on your device
 ```shell
