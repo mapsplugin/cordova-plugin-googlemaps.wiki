@@ -11,25 +11,25 @@ Before getting start this tutorial, please confirm your environment.
 * Install [Apache Ant](http://ant.apache.org/)
 * Set the JAVA_HOME to the environment path
 ```bash
-bash-3.2$ which ant
+$> which ant
 /usr/local/bin/ant
 
-bash-3.2$ which android
+$> which android
 /android-sdk/tools/android
 
-bash-3.2$ which git
+$> which git
 /opt/local/bin/git
 
-bash-3.2$ which curl
+$> which curl
 /opt/local/bin/curl
 
-bash-3.2$ which unzip
+$> which unzip
 /usr/bin/unzip
 
-bash-3.2$ echo $JAVA_HOME
+$> echo $JAVA_HOME
 /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
 
-bash-3.2$ cordova -v
+$> cordova -v
 3.4.0-0.1.3
 ```
 
@@ -93,10 +93,12 @@ res    src
 ###4. _(Only for Android)_ Displaying the debug certificate fingerprint
 * Find the **keytool**.
  * OS X and Linux: ~/.android/
+
 *Display the SHA-1 fingerprint
 ```bash
 keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
 ```
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step4.gif)
 
 ###5a. Obtain the Google Maps API Key for Android
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
