@@ -107,9 +107,15 @@ See [the official document: Get an Android certificate and the Google Maps API k
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step5.gif)
 
 ##6. Install this plugin
+Download the plugin code from here: https://github.com/wf9a5m75/phonegap-googlemaps-plugin/archive/master.zip
+
+And extract it under your project directory.
+
+Then execute the below command.
 ```bash
-C:\test\HelloMap> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=abcdef
+C:\test\HelloMap> cordova plugin add ..\phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=<YOUR_API_KEY_IS_HERE> --variable API_KEY_FOR_IOS=abcdef
 ```
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step6.gif)
 
 ###7. Change the www/index.html
 ```html
