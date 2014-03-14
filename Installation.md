@@ -21,7 +21,8 @@ $> cordova create HelloMap com.example.myapp HelloMap
 ###2. Add platforms
 ```bash
 $> cd HelloMap/
-$> cordova platform add android ios
+$> cordova platform add android
+$> cordova platform add ios (You need to run on Mac OS X)
 ```
 
 ###3. _(Only for Android)_ Link the project with Google Play Services library
