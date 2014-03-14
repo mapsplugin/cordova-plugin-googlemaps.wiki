@@ -17,9 +17,6 @@ $> which ant
 $> which android
 /android-sdk/tools/android
 
-$> which git
-/opt/local/bin/git
-
 $> which curl
 /opt/local/bin/curl
 
@@ -136,13 +133,23 @@ See [the official document: Obtaining an API Key](https://developers.google.com/
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step5.gif)
 
 
+###6. Download the plugin
+Download the plugin code from here: https://github.com/wf9a5m75/phonegap-googlemaps-plugin/archive/master.zip
+
+And extract it under your project directory.
+```bash
+$> cd HelloMap/
+$> git clone https://github.com/wf9a5m75/phonegap-googlemaps-plugin.git
+
+```
+
 ###6. _(Only for iOS)_ Download the Google Maps SDK for iOS
 You need to get the latest version of the Google Maps SDK for iOS.
 The SDK is found in this page.
 https://developers.google.com/maps/documentation/ios/start#getting_the_google_maps_sdk_for_ios
 
 ```bash
-
+$> cd HelloMap/phonegap-googlemaps-plugin
 ```
 
 ###7. Install this plugin
