@@ -6,8 +6,9 @@ The below tutorial is explanation how to obtain the keys, and how to install thi
 Please follow the each steps.
 
 ##Automatic Installation
+Before installing the plugin first time, please follow the tutorial.
 ```bash
-$> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxx
+$> cordova plugin add phonegap-googlemaps-plugin/ --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxx
 ```
 
 ##Tutorials
