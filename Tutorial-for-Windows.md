@@ -118,7 +118,7 @@ C:\test\HelloMap> cordova plugin add ..\phonegap-googlemaps-plugin --variable AP
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step6.gif)
 
 ###7. Change the www/index.html
-```shell
+```html
 <!DOCTYPE html>
 <html>
   <head>
