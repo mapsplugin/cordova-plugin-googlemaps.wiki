@@ -6,17 +6,16 @@ But you **can not** create iOS application on Windows.
 
 The below tutorial explains how to create an Android application, and obtain a Google Maps API Key.
 
-##Automatic Installation
-```bash
-$> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=xxx --variable API_KEY_FOR_IOS=xxx
-```
 
-##Tutorial
-Tutorial code: https://github.com/wf9a5m75/phonegap-googlemaps-plugin/tree/master/example/HelloMap
+###0. Make sure 
+Before getting start this tutorial, please confirm your environment.
+* Set the environment path to the **Android SDK Platform-tools* and **Android SDK Build-tools**
+* Install [Apache Ant](http://ant.apache.org/)
+* Set the JAVA_HOME to the environment path
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step0.gif)
 
-
-###0. Make sure
-
+Also you should install the latest versions of **Android SDK Platform-tools** and **Android SDK Build-tools**.
+![the latest versions of Android SDK platform-tools and Android SDK build-tools](https://f.cloud.github.com/assets/167831/2423701/b7ebbcc6-ab9d-11e3-9431-47d7c6432ca2.JPG)
 
 ###1. Create a project
 ```bash
