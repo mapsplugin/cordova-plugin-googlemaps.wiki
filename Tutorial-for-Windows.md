@@ -85,18 +85,14 @@ target=android-19
 android.library.reference.2=..\\..\\..\\..\\Program Files (x86)\\Android\\android-sdk\\extras\\google\\google_play_services\\libproject\\google-play-services_lib
 ```
 
-###4. _(Only for Android)_ Displaying the debug certificate fingerprint
-* Find the **keytool**.
- * OS X and Linux: ~/.android/
+###4. Displaying the debug certificate fingerprint
+* Find the **keytool**
  * Windows Vista and Windows 7: C:\Users\your_user_name\.android\
 *Display the SHA-1 fingerprint
 ```bash
-//OS X and Linux
-keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
-
-//Windows Vista and Windows 7
-keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -storepass android -keypass android
+C:\test\HelloMap\platforms\android> keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -storepass android -keypass android
 ```
+![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step4.gif)
 
 ###5a. Obtain the Google Maps API Key for Android
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
