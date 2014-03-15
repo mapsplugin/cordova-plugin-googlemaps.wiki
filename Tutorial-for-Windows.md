@@ -165,3 +165,5 @@ Then go back to your project directory, and try to compile your project again.
 ```shell
 C:\test\HelloMap> cordova run android
 ```
+
+![demo](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/7jc0t.gif)
