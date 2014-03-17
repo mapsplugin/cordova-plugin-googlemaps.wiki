@@ -187,20 +187,21 @@ $> cordova plugin add phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=
 ```
 
 
-###10. Copy & build
+###10. Build and Run
+For Android, just type these commands:
 ```bash
-
-// Copy the www/* into the platforms/(android | ios)/www
-$> cordova prepare
-
-$> cordova build
+$> cordova build android
+$> cordova run android
 ```
 
-###11. Run the code on your device
+For iOS, you need to install Node.js modules once before running.
 ```bash
-//For Android
-$> cordova run android
+$> npm -g install ios-sim ios-deploy
+```
 
-//For iOS
+then type these commands:
+```bash
+$> cordova build ios
 $> cordova run ios
 ```
+![preview](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/5a03761b88fb80893c6aafa010f9eed6132f0f62/installation_mac/preview.gif)
