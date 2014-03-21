@@ -105,7 +105,7 @@ map.moveCamera({
   map.showDialog();
 });
 ```
-![camera](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/camera.png)
+![camera](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/camera.gif)
 
 ###Move the camera within the specified duration time
 The **animateCamera()** acepts the duration time for animating with **duration** option.
