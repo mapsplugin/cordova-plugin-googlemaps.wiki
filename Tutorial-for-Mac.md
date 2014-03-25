@@ -76,7 +76,7 @@ Link to the Google-Play-Services library.
 Remember, you need to specify the location using **relative path**.
 ```bash
 
-$> android update -p . -l google-play-services_lib
+$> android update project -p . -l google-play-services_lib
 Updated project.properties
 Updated local.properties
 ```
