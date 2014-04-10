@@ -58,7 +58,7 @@ And extract it under your project directory.
 
 Then execute the below command.
 ```shell
-C:\test\HelloMap> cordova plugin add ..\phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=<YOUR_API_KEY_IS_HERE>
+C:\test\HelloMap> cordova plugin add ..\phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID="YOUR_API_KEY_IS_HERE"
 ```
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step6.gif)
 
