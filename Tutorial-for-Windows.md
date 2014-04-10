@@ -90,15 +90,7 @@ C:\test\HelloMap> cordova plugin add ..\phonegap-googlemaps-plugin --variable AP
 ```
 
 
-###8. Copy & build
-```shell
-// Copy the www/* into the platforms/android/www
-C:\test\HelloMap> cordova prepare
-
-C:\test\HelloMap> cordova build
-```
-
-###9. Run the code on your device
+###8. Run the code on your device
 ```shell
 C:\test\HelloMap> cordova run android
 ```
