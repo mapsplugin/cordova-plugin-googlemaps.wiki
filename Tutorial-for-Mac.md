@@ -146,4 +146,4 @@ then type these commands:
 $> cordova build ios
 $> cordova run ios
 ```
-![preview](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/5a03761b88fb80893c6aafa010f9eed6132f0f62/installation_mac/preview.gif)
+![preview](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/7jc0t.gif)
