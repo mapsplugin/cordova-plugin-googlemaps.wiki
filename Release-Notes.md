@@ -1,5 +1,7 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The changelog will list releases by date and will include any new features and bug fixes.
+## - April 2014
+* Fix the issue #8:Unable to add other Cordova plugin
 
 ## Version 1.0.2 - January 2014
 * Add feature: addEventListenerOnce() and once() methods for event listening only one time.
