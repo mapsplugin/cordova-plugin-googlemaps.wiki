@@ -1,7 +1,13 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The changelog will list releases by date and will include any new features and bug fixes.
-## - April 2014
-* Fix the issue #8:Unable to add other Cordova plugin
+## Version 1.0.3 - April 2014
+* Bug fix [#8](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/8): Unable to add other Cordova plugin
+* Bug fix [#6](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/6): iOS - Compilation error for /platforms/ios/HelloMap/Plugins/plugin.google.maps/GoogleMaps.m
+* Bug fix [#5](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/5): Back button on Android closes the whole app after map init
+* Bug fix [#4](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/4): Don't install in android
+* Bug fix [#3](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/3): (Android)Progress bar is not shown before the license dialog is show
+* Change: The map dialog now is displayed as full screen.
+* Bug fix: small bugs
 
 ## Version 1.0.2 - January 2014
 * Add feature: addEventListenerOnce() and once() methods for event listening only one time.
