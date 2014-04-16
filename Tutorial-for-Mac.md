@@ -74,34 +74,13 @@ See [the official document: Get an Android certificate and the Google Maps API k
 See [the official document: Obtaining an API Key](https://developers.google.com/maps/documentation/ios/start#obtaining_an_api_key)
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step5.gif)
 
-
-###5. Download the plugin
-Clone this repository under your project directory.
+###5. Install this plugin
 ```bash
-$> cd HelloMap/
-$> git clone https://github.com/wf9a5m75/phonegap-googlemaps-plugin.git
-```
-
-###6. _(Only for iOS)_ Download the Google Maps SDK for iOS
-You need to get the latest version of the Google Maps SDK for iOS.
-The SDK is found in this page.
-https://developers.google.com/maps/documentation/ios/start#getting_the_google_maps_sdk_for_ios
-
-```bash
-$> cd phonegap-googlemaps-plugin/GoogleMaps-SDK
-$> curl -L -o GoogleMaps-iOS-1.7.2.zip https://dl.google.com/geosdk/GoogleMaps-iOS-1.7.2.zip
-$> unzip GoogleMaps-iOS-1.7.2.zip
-$> mv GoogleMaps-iOS-1.7.2/GoogleMaps.framework/ ./
-$> cd ../../
-```
-
-###7. Install this plugin
-```bash
-$> cordova plugin add phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
+$> cordova plugin add plugin.google.maps --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
 ```
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step7.gif)
 
-###8. Change the www/index.html
+###6. Change the www/index.html
 ```html
 <!DOCTYPE html>
 <html>
@@ -129,7 +108,7 @@ $> cordova plugin add phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID=
 ```
 
 
-###9. Build and Run
+###7. Build and Run
 For Android, just type these commands:
 ```bash
 $> cordova run android
