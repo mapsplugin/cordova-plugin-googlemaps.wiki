@@ -11,7 +11,7 @@ snippet | String | The snippet of the infoWindow.
 position | [LatLng](./LatLng) | The position of the marker.
 visible | Boolean | false if you want to hide the ground overlay.
 anchor |[x, y] | Specify the anchor.
-draggable | Boolean | Set true if you want to enable to drag the marker.
+draggable | Boolean | Set true if you want to enable to drag the marker._**Important! Drag starts after long pressed on the marker.**_
 flat | Boolean | Set true if you want to use a flat marker.
 rotation | Number | Set rotation angle.
 visible | Boolean | Set false if you want to hide.
