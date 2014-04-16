@@ -183,6 +183,7 @@ map.addMarker({
   'draggable': true
 });
 ```
+![marker](https://cloud.githubusercontent.com/assets/167831/2723884/d5b0b584-c599-11e3-803b-e35dced2ca26.gif)
 
 Or you can enable with marker.setDraggable(true/false);
 ```js
