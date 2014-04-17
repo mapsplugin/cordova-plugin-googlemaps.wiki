@@ -64,3 +64,9 @@ Welcome to the phonegap-googlemaps-plugin!
   * CameraPosition Class Reference
 * [Location](./Location) class
   * Location Class Reference
+
+***
+
+#Snippet
+
+* [How to detect the map dialog is closed.] (https://gist.github.com/wf9a5m75/10995158) 
