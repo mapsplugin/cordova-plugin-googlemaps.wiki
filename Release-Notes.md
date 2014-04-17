@@ -1,5 +1,9 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
-The changelog will list releases by date and will include any new features and bug fixes.
+The change log will list releases by date and will include any new features and bug fixes.
+## Version 1.0.4 - April 2014
+* Add: [#11] Map_CLOSE event will be fired when the map is closed.
+* Change: Google Maps SDK for iOS version 1.7.2 will be installed automatically. You don't need to download Google Maps SDK for iOS manually anymore.
+
 ## Version 1.0.3 - April 2014
 * Bug fix [#8](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/8): Unable to add other Cordova plugin
 * Bug fix [#6](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/6): iOS - Compilation error for /platforms/ios/HelloMap/Plugins/plugin.google.maps/GoogleMaps.m
