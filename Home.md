@@ -66,7 +66,5 @@ Welcome to the phonegap-googlemaps-plugin!
   * Location Class Reference
 
 ***
-
-#Snippet
-
+###Snippet
 * [How to detect the map dialog is closed.] (https://gist.github.com/wf9a5m75/10995158) 
