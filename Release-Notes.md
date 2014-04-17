@@ -1,5 +1,8 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
+## Version 1.0.5 - April 2014
+* Bug fix [#15](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/15): RemoveListener does not work correctly.
+
 ## Version 1.0.4 - April 2014
 * Add: [#11](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/11) Map_CLOSE event will be fired when the map is closed.
 * Change: Google Maps SDK for iOS version 1.7.2 will be installed automatically. You don't need to download Google Maps SDK for iOS manually anymore.
