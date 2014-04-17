@@ -57,12 +57,12 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Geocode](./Geocode)
   * Geocoding
   * Reverse geocoding
-* [LatLng](./LatLng) class
+* [LatLng](./LatLng)
   * Create a LatLng object
   * LatLng Class Reference
-* [CameraPosition](./CameraPosition) class
+* [CameraPosition](./CameraPosition)
   * CameraPosition Class Reference
-* [Location](./Location) class
+* [Location](./Location)
   * Location Class Reference
 
 ***
