@@ -1,5 +1,10 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
+## Version 1.0.6 - April 2014
+* Bug fix [#17](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/17): Can not remove polygon
+* Change: Geocoder of reverse geocoding in iOS uses Google's one.
+* Add: [map.kmlOverlay()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/KmlOverlay)
+
 ## Version 1.0.5 - April 2014
 * Bug fix [#15](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/15): RemoveListener does not work correctly.
 
