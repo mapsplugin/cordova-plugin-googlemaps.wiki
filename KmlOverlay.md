@@ -17,6 +17,7 @@ map.addKmlOverlay({
 ```
 ![image](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/kml-polygon.gif)
 
+## Example [example/addKmlOverlay](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/tree/master/example/addKmlOverlay)
 
 ***
 # KmlOverlay Class Reference
