@@ -1,0 +1,25 @@
+###Add a KmlOverlay
+The **map.addKmlOverlay()** method takes a single overlay options object literal, specifying the initial properties of the kml overlay.
+
+The following fields are available when constructing a ground overlay:
+
+Field Name | Type | Description
+----|------|----
+url | String | The url of the kml file (File path or network url)
+
+```js
+
+map.addKmlOverlay({
+  'url': "www/polygon.kml"
+}, function(kmlOverlay) {
+  map.showDialog();
+});
+```
+![image](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/kml-polygon.gif)
+
+
+***
+# KmlOverlay Class Reference
+Method | Return value | Description
+----|------|----
+remove() | void  | Remove the kml overlay.
