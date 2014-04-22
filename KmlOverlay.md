@@ -5,7 +5,7 @@ The following fields are available when constructing a ground overlay:
 
 Field Name | Type | Description
 ----|------|----
-url | String | The url of the kml file (File path or network url)
+url | String | The url of the kml file (file path or network url)
 
 ```js
 
