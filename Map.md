@@ -108,6 +108,19 @@ map.moveCamera({
 ```
 ![camera](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/camera.gif)
 
+`target`
+![img](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/target.gif)
+
+`zoom`
+![img](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/zoom.gif)
+
+`tilt`
+![img](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/tilt.gif)
+
+`bearing`
+![img](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/bearing.gif)
+
+
 ###Move the camera within the specified duration time
 The **animateCamera()** acepts the duration time for animating with **duration** option.
 If you want to animate slowly, you can specify the duration in millisecond.
