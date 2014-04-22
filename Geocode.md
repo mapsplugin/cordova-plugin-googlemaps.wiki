@@ -23,8 +23,7 @@ map.geocode(request, function(results) {
 
 
 ###Reverse geocoding
-This plugin also supports reverse geocoding. 
-In Android, this plugin uses Google Play Services feature, while in iOS this plugin uses iOS feature (not Google).
+This plugin also supports reverse geocoding.
 ```js
 var request = {
   'position': GOOGLE
