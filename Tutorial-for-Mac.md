@@ -1,12 +1,12 @@
-With the phonegap-googlemaps-plugin, you can add a map into your application.
+The phonegap-googlemaps-plugin, gives you the ability to work with Native maps in your application.
 The plugin automatically handles access to Google Maps mobile SDKs.
 
 To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**.
 The below tutorial explains how to obtain the API keys, and how to install this plugin.
-Please follow the each steps.
+Please follow each steps.
 
-###0. Make sure
-Before getting start this tutorial, please confirm your environment.
+###0. Requirements
+Before getting started you need to set up your environment properly.
 * Set the environment path to the **Android SDK Platform-tools* and **Android SDK Build-tools**
 * Install [Apache Ant](http://ant.apache.org/)
 * Set the JAVA_HOME to the environment path
