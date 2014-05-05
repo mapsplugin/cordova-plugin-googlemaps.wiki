@@ -9,6 +9,7 @@ Welcome to the phonegap-googlemaps-plugin!
   * Tutorials
     * [Tutorial for Windows](./Tutorial-for-Windows)
     * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
+    * [PhoneGap Usage](./Phonegap-Usage)
 * [Map](./Map)
   * Create a map
   * Create a map with initialize options
