@@ -30,3 +30,8 @@ $> phonegap plugin list
 
 $>phonegap install android
 ```
+
+##PhoneGap Build is not available
+PhoneGap Build does not allow to use native binaries, such as jar file.
+This plugin is not available on PhoneGap build, because this plugin uses those native libraries, Google Maps Android API v2 and Google Maps iOS SDK.
+Only works on PhoneGap local build.
