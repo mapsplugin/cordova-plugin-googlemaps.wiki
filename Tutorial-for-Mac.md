@@ -5,6 +5,12 @@ To install this plugin, you need to prepare your API keys for both **Google Maps
 The below tutorial explains how to obtain the API keys, and how to install this plugin.
 Please follow each steps.
 
+**Requirement**
+Developing an application with the Google Maps SDK for iOS requires the following:
+
+Xcode 5.0 or later.
+iOS SDK 7.0 or later.
+
 ###0. Requirements
 Before getting started you need to set up your environment properly.
 * Set the environment path to the **Android SDK Platform-tools* and **Android SDK Build-tools**
