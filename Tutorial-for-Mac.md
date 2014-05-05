@@ -78,6 +78,7 @@ See [the official document: Obtaining an API Key](https://developers.google.com/
 ```bash
 $> cordova plugin add plugin.google.maps --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
 ```
+*In case of PhoneGap, you also need to use the Cordova CLI. Check out [PhoneGap Usage](./Phonegap-Usage).
 
 ###6. Change the www/index.html
 ```html
