@@ -1,5 +1,13 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
+## Version 1.0.7 - May 2014
+* Add: embeddable map ([see the example](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/tree/master/example/v1.0.7-example))
+* Add: [map.setVisible()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map)
+* Add: [map.clear()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map)
+* Add: [map.refreshLayout()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map)
+* Add: [map.toDataURL()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map)
+* Add: [map.setDiv()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map)
+
 ## Version 1.0.6 - April 2014
 * Bug fix [#17](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/17): Can not remove polygon
 * Change: Geocoder of reverse geocoding in iOS uses Google's one.
