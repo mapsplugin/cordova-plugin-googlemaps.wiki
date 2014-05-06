@@ -41,6 +41,17 @@ var map = plugin.google.maps.Map.getMap({
 ```
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map2.png)
 
+###Embed a map into a div tag
+You can also implement the map into your app design.
+Declare the container DOM (such as DIV), then specify it.
+```html
+<div id='map_canvas' style='width:300px;height:300px'></div>
+```
+```js
+var div = document.getElementById('map_canvas');
+var map = plugin.google.maps.Map.getMap();
+```
+
 ###Listen events
 You can listen several events, such as map clicked.
 Available events for Map class are the below:
@@ -186,3 +197,8 @@ addPolyline(options) | [Polyline](./Polyline) | Add a polyline on the map. See [
 addTileOverlay(options) | [TileOverlay](./TileOverlay) | Add a tile overlay on the map. See [TileOverlay](./TileOverlay) class.
 addGroundOverlay(options) | [GroundOverlay](./GroundOverlay) | Add a ground overlay on the map. See [GroundOverlay](./GroundOverlay) class.
 geocode(options, Function) | void | Geocoding. See [Geocode](./Geocode) page.
+setDiv(DOM node) | void | Embed a map into the specified DOM node.
+setVisible(boolean) | void | If set false, the map is hidden.
+clear() | void | Remove all mark-ups, such as marker.
+refreshLayout() | void | Force recalculate the map view location when the map is embedded.
+toDataURL(Function) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
