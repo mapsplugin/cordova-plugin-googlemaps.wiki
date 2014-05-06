@@ -51,6 +51,7 @@ Declare the container DOM (such as DIV), then specify it.
 var div = document.getElementById('map_canvas');
 var map = plugin.google.maps.Map.getMap();
 ```
+![embed map](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map.gif)
 
 ###Listen events
 You can listen several events, such as map clicked.
