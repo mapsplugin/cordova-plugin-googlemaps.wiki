@@ -13,6 +13,7 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Map](./Map)
   * Create a map
   * Create a map with initialize options
+  * Embed a map into a div tag
   * Change the map type
   * Move the camera
   * Move the camera within the specified duration time
