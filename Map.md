@@ -49,7 +49,7 @@ Declare the container DOM (such as DIV), then specify it.
 ```
 ```js
 var div = document.getElementById('map_canvas');
-var map = plugin.google.maps.Map.getMap();
+var map = plugin.google.maps.Map.getMap(div);
 ```
 ![embed map](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map.gif)
 
