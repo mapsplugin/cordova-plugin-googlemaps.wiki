@@ -66,21 +66,23 @@ C:\test\HelloMap> cordova plugin add plugin.google.maps --variable API_KEY_FOR_A
     <meta charset="utf-8" />
     <script type="text/javascript" src="cordova.js"></script>
     <script type="text/javascript">
+    var map;
     document.addEventListener("deviceready", function() {
       var button = document.getElementById("button");
       button.addEventListener("click", onBtnClicked, false);
+
+      var div = document.getElementById("map_canvas");
+      map = plugin.google.maps.Map.getMap(div);
     }, false);
     function onBtnClicked() {
-      var map = plugin.google.maps.Map.getMap();
-      map.addEventListener(plugin.google.maps.event.MAP_READY, onMapInit);
-    }
-    function onMapInit(map) {
       map.showDialog();
     }
     </script>
   </head>
   <body>
-    <button id="button">Init a map</button>
+    <h3>PhoneGap-GoogleMaps-Plugin</h3>
+    <div style="width:100%;height:400px" id="map_canvas"></div>
+    <button id="button">Full Screen</button>
   </body>
 </html>
 ```
@@ -91,4 +93,4 @@ C:\test\HelloMap> cordova plugin add plugin.google.maps --variable API_KEY_FOR_A
 C:\test\HelloMap> cordova run android
 ```
 
-![demo](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/7jc0t.gif)
+![demo](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map.gif)
