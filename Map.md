@@ -64,7 +64,7 @@ Available events for Map class are the below:
  * MAP_READY
  * MAP_LOADED(Android)
  * MAP_WILL_MOVE(iOS)
- * MAP_CLOSE(`since v1.0.4`)
+ * MAP_CLOSE
 
 Available events for Marker class are the below:
  * MARKER_CLICK
