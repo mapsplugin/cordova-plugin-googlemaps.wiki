@@ -139,7 +139,7 @@ map.animateCamera({
 If you want to know the camera position, just call **getCameraPosition()** method.
 ```js
 map.getCameraPosition(function(camera) {
-  var buff = ["Current camera position:\n"
+  var buff = ["Current camera position:\n",
       "latitude:" + camera.target.lat,
       "longitude:" + camera.target.lng,
       "zoom:" + camera.zoom,
