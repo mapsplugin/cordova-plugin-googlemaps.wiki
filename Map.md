@@ -72,13 +72,28 @@ Available events for Marker class are the below:
  * MARKER_DRAG
  * MARKER_DRAG_START
  * MARKER_DRAG_END
- 
+
+**example1**
 ```js
 var evtName = plugin.google.maps.event.MAP_LONG_CLICK;
 map.on(evtName, function(latLng) {
   alert("Map was long clicked.\n" +
         latLng.toUrlValue());
 });
+```
+
+**example2**
+```js
+document.addEventListener("deviceready", function()  {
+  var div = document.getElementById("map_canvas");
+  var map = plugin.google.maps.Map.getMap(div);
+
+  map.on(plugin.google.maps.event.CAMERA_CHANGE, onMapCameraChanged);
+}
+function onMapCameraChanged(position) {
+  var map = this;
+  console.log(JSON.stringify(position));
+}
 ```
 
 ###Change the map type
