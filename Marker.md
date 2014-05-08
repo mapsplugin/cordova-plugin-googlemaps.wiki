@@ -250,3 +250,5 @@ setRotation(Number) | void  | Set the marker rotation angle.
 getRotation() | Number  | Return the marker rotation angle.
 showInfoWindow() | Number  | Show the infoWindow of the marker.
 hideInfoWindow() | Number  | Hide the infoWindow of the marker.
+setPosition([LatLng](./LatLng)) | void  | Set the marker position.
+getPosition(callback) | Number  | Return the marker position.
