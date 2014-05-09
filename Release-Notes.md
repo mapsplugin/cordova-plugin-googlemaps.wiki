@@ -1,5 +1,11 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
+## Version 1.0.9 - May 2014
+* Add: navigation (https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/External-Service)
+* Add: [map.getVisibleRegion()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map)
+* Bug fix [#36](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/36): iOS 6 Closebar not fully visible
+* Bug fix [#38](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/38): Zoom to group of points
+
 ## Version 1.0.7 - May 2014
 * Add: embeddable map ([see the example](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/tree/master/example/v1.0.7-example))
 * Add: [map.setVisible()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map)
