@@ -71,6 +71,8 @@ Welcome to the phonegap-googlemaps-plugin!
   * Location Class Reference
 * [External Service](./External-Service)
   * Launch the navigation application
+
 ***
+
 ###Snippet
 * [How to detect the map dialog is closed.] (https://gist.github.com/wf9a5m75/10995158) 
