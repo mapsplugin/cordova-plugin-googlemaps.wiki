@@ -186,6 +186,24 @@ map.getMyLocation(function(location) {
 ![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/mylocation.png)
 
 
+###Get visible region
+`v1.0.10`
+```js
+map.getVisibleRegion(function(latLngBounds) {
+  alert(latLngBounds.northeast.toUrlValue() + ", " + latLngBounds.southeast.toUrlValue()); 
+});
+```
+
+###Detect in the bounds or not
+`v1.0.10`
+```js
+map.getVisibleRegion(function(latLngBounds) {
+  var point = new plugin.google.maps.LatLng(0, 0);
+  latLngBounds.contains(point, function(isContained) {
+    alert(point.toUrlValue() + " is" + (isContained ? " " : " not ") + " contained in this bounds.");
+  });
+});
+```
 ***
 #Map Class Reference
 Method | Return value | Description
