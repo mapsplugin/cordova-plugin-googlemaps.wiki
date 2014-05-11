@@ -1,5 +1,8 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
+## Version 1.0.11 - May 2014
+* Bug fix [#45](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/45): MARKER_CLICK event not firing (urgent) 
+
 ## Version 1.0.10 - May 2014
 * Change: [map.getVisibleRegion()](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Map) passes LatLngBounds to the callback.
 * Bug fix [#36](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/36): iOS 6 Closebar not fully visible
