@@ -1,0 +1,4 @@
+# Donation
+I appreciate for your donation. 
+
+[![Donation with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=SQPLZJ672HJ9N&lc=US&item_name=Phonegap%2dGoogleMaps%2dPlugin&item_number=phonegap&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
