@@ -25,6 +25,8 @@ map.addCircle({
 ```
 ![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/circle.png)
 
+---
+
 ###callback
 The **map.addCircle()** method takes a callback function as the second argument.
 The callback function is involved when the circle is created on the map.
@@ -43,6 +45,8 @@ map.addCircle({
   }, 3000);
 });
 ```
+
+---
 
 ###Remove the circle
 To remove a circle from the map, call the remove() method.
