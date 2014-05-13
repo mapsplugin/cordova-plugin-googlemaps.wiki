@@ -1,5 +1,5 @@
 ###Add a circle
-The **map.addCiecle()** method takes a single Circle options object literal, specifying the initial properties of the circle.
+The **map.addCircle()** method takes a single Circle options object literal, specifying the initial properties of the circle.
 
 The following fields are available when constructing a circle:
 
