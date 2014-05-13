@@ -134,6 +134,8 @@ map.setMapTypeId(plugin.google.maps.HYBRID);
 ```
 ![map_type](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/map_type.png)
 
+---
+
 ###Move the camera
 Google Maps for mobile has a view camera.
 You see the map via the camera, thus if you want to show a specific location, you need to move the camera.
