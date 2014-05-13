@@ -2,7 +2,7 @@ If you want to send a pull request, please use the `dev` branch instead of the `
 
 I have been developing on the `dev` branch, which has many files that not included on the `master` branch such as platforms directory.
 If you send a pull request then merge into the `dev` branch, it's going to be broken.
-I know it's not better way to use the git repository, but this way is suite for me.
+I know it's not better way to use the git repository in general, but this way is suite for me.
 
 Don't make a pull request on the `master` branch.
 
