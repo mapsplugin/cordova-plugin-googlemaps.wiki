@@ -12,6 +12,8 @@ map.addEventListener(plugin.google.maps.event.MAP_READY, function(map) {
 ```
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map1.png)
 
+----
+
 ### Create a map with initialize options
 You can initialize the camera view when the map is initialized.
 This is useful when you want to show the specific location of the map.
@@ -41,6 +43,8 @@ var map = plugin.google.maps.Map.getMap({
 ```
 ![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map2.png)
 
+----
+
 ###Embed a map into a div tag
 You can also implement the map into your app design.
 Declare the container DOM (such as DIV), then specify it.
@@ -52,6 +56,18 @@ var div = document.getElementById('map_canvas');
 var map = plugin.google.maps.Map.getMap(div);
 ```
 ![embed map](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map.gif)
+
+_important_
+You must need to understand how to work this feature.
+The plugin does not watch any effects for the DOM element, such as CSS position changing, dead or alive.
+It means you can just tell the size and the position of the DOM element when you run `map.setDiv()`.
+If you want to change the position of the map with the DOM element,
+you need to call `map.refreshLayout()` (Don't too much).
+
+Also, the map draws in the native view over the HTML browser view.
+This means you can not overlay any HTMLs above the map.
+
+----
 
 ###Listen events
 You can listen several events, such as map clicked.
@@ -96,6 +112,8 @@ function onMapCameraChanged(position) {
 }
 ```
 
+----
+
 ###Change the map type
 You can choose the map type using **setMapTypeId()** method.
 Available map types are `ROADMAP`, `SATELLITE`, `HYBRID`, `TERRAIN` and `NONE`.
@@ -134,6 +152,7 @@ map.moveCamera({
 ```
 ![camera](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/camera.gif)
 
+----
 
 ###Move the camera within the specified duration time
 The **animateCamera()** acepts the duration time for animating with **duration** option.
@@ -150,6 +169,8 @@ map.animateCamera({
 
 ![map.animateCamera](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/animateCamera.gif)
 
+----
+
 ###Get the camera position
 If you want to know the camera position, just call **getCameraPosition()** method.
 ```js
@@ -163,6 +184,8 @@ map.getCameraPosition(function(camera) {
   alert(buff);
 });
 ```
+
+----
 
 ###Get my location
 If you want to know where you are, just call **getMyLocation()** method.
@@ -185,17 +208,22 @@ map.getMyLocation(function(location) {
 ```
 ![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/mylocation.png)
 
+----
 
-###Get visible region
-`v1.0.10`
+###Get the visible region
+If you want to know the coordinates of the corners (Left/Top and Right/Bottom), call the `map.getVisibleRegion()`.
 ```js
 map.getVisibleRegion(function(latLngBounds) {
   alert(latLngBounds.northeast.toUrlValue() + ", " + latLngBounds.southeast.toUrlValue()); 
 });
 ```
 
+----
+
 ###Detect in the bounds or not
-`v1.0.10`
+If you want to know the coordinate is in the region, use `contains` method of the `LatLngBounds`.
+The `LatLngBounds` object returns only with the `map.getVisibleRegion()` currently.
+(Sorry for your inconvenience)
 ```js
 map.getVisibleRegion(function(latLngBounds) {
   var point = new plugin.google.maps.LatLng(0, 0);
