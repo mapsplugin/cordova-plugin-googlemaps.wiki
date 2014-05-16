@@ -237,7 +237,7 @@ getHashCode() | String  | Return the marker hash code.
 remove() | void  | Remove the marker completely.
 setAlpha(alpha) | void  | Change the marker opacity.
 getAlpha() | Number  | Return the marker opacity.
-~~setAnchor()~~ | ~~void~~  | ~~Change the marker's anchor.~~ **This method will be deprecated in v1.0.12**
+setAnchor() | void  | Change the marker's anchor.
 setDraggable(Boolean) | void  | Set true if you allows all users to drag the marker.
 isDraggable() | Boolean  | Return true if the marker drag is enabled.
 setFlat(Boolean) | void  | Set true if you want to be flat marker.
