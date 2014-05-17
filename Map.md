@@ -86,13 +86,13 @@ You can listen several events, such as map clicked.
 Available events for Map class are the below:
  * MAP_CLICK
  * MAP_LONG_CLICK
- ~~* MY_LOCATION_CHANGE(Android)~~ Deprecated
  * MY_LOCATION_BUTTON_CLICK
  * CAMERA_CHANGE 
  * MAP_READY
  * MAP_LOADED(Android)
  * MAP_WILL_MOVE(iOS)
  * MAP_CLOSE
+ * ~~MY_LOCATION_CHANGE(Android)~~ Deprecated
 
 Available events for Marker class are the below:
  * MARKER_CLICK
