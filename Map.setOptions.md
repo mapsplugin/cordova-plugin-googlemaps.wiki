@@ -5,6 +5,8 @@ You can change the camera view and the UIs.
 This is useful when you want to show the specific location of the map.
 Available options are `mapType`, `controls`, `gestures`, and `camera`.
 
+---
+
 ###Code
 ```js
 var GORYOKAKU_JAPAN = new plugin.google.maps.LatLng(41.796875,140.757007);
