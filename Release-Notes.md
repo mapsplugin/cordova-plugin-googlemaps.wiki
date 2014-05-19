@@ -2,6 +2,7 @@ I will update this changelog with each new release of the phonegap-googlemaps-pl
 The change log will list releases by date and will include any new features and bug fixes.
 
 ## Version 1.1.0 - May 2014
+* Add [#42](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/42): Camera_IDLE event support?
 * Bug fix [#51](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/51): "map is null" - Cordova 3.4.1
 * Add [#52](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/52): Map is not hidden when the DOM element is destroyed
 * Add [#53](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/53): disableTilt, disableScroll and disableZoom methods?
@@ -14,6 +15,7 @@ The change log will list releases by date and will include any new features and 
 * Bug fix [#68](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/68): Different behaviors of Marker.setAnchor on Android and iOS
 * Bug fix [#69](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/69): Marker.setAnchor is broken on Android
 * Bug fix [#70](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/70): (Android) Can't parcel a recycled bitmap 
+* Add [LatLngBounds](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/LatLngBounds) class.
 
 ## Version 1.0.11 - May 2014
 * Bug fix [#45](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/45): MARKER_CLICK event not firing (urgent) 
