@@ -275,6 +275,7 @@ addGroundOverlay(options) | [GroundOverlay](./GroundOverlay) | Add a ground over
 geocode(options, Function) | void | Geocoding. See [Geocode](./Geocode) page.
 [setDiv(DOM node)](./Map.setDiv()) | void | Embed a map into the specified DOM node.
 setVisible(boolean) | void | If set false, the map is hidden.
+[setOptions(options)](./Map.setOptions) | void | Set the attributions of the map
 clear() | void | Remove all mark-ups, such as marker.
 [refreshLayout()](./Map.refreshLayout()) | void | Force recalculate the map view location when the map is embedded.
 [toDataURL(Function)](./Map.toDataURL()) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
