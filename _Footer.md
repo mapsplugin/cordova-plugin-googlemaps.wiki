@@ -1,7 +1,7 @@
 ### Do you have a question or feature request?
 Feel free to ask me on [the issues tracker](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues).
 
-### Buy me a beer!
+### Please support this project.
 I put in plenty of time for this project. I appreciate if you donate some money for a beer.
 Thank you for your encouragement to this project. 
 
