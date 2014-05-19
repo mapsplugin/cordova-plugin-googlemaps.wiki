@@ -6,6 +6,7 @@ Google Maps Android API version 2 uses these libraries.
 It means the OS do not have the library, Google Maps Android API do not work, thus this plugin do not work.
 
 In case of iOS, this method is stub, because the Google Maps iOS SDK contains all files.
+
 -----
 
 ###code
