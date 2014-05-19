@@ -82,6 +82,13 @@ One of the common questions is `How to slide the map with CSS?`.
 This plugin does not watch the CSS positions and the above reason,
 you need to take care the map position by yourself.
 
-One solution is the hiding and showing.
-See more the detailed explain in the [#50](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/50)
-![issue #50](https://cloud.githubusercontent.com/assets/167831/2947196/87f03036-d9f3-11e3-84cb-712a703fc6de.gif)
+One solution is that if your Javascript can detect when the div slides, you can generate an image data using [Map.toDataURL()](./Map.toDataURL()). You can pass it to &lt;img&gt; tag.
+It means:
+(1) generate the image using toDataURL()
+(2) then insert the map div, and hide the map
+(3) the sliding start
+(4) show the map, and remove the image when the sliding is finished.
+
+However [Map.toDataURL()](./Map.toDataURL()) takes a few time (how long is depends on device).
+As far as my test, Android works good with this idea, but iPhone takes the time longer.
+![Slide bar](https://cloud.githubusercontent.com/assets/167831/2947196/87f03036-d9f3-11e3-84cb-712a703fc6de.gif)
