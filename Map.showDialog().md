@@ -8,6 +8,7 @@ The `MAP_CLOSE` event raises when the map dialog is closed.
 The [Map.setVisible()](./Map.setVisible()) method is ignored when the map is full screen.
 
 If you call the `Map.showDialog()` from the embedded map, the map goes back to the same position when the dialog is closed.
+
 -----
 
 ###code
