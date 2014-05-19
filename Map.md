@@ -278,5 +278,5 @@ setVisible(boolean) | void | If set false, the map is hidden.
 clear() | void | Remove all mark-ups, such as marker.
 refreshLayout() | void | Force recalculate the map view location when the map is embedded.
 toDataURL(Function) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
-getVisibleResion(Function) | void | Get the latitude and longitude coordinates of the corner of the map.
+getVisibleResion(Function) | void | Get the latitude and longitude coordinates of the corner of the map as [LatLngBounds](./LatLngBounds).
 
