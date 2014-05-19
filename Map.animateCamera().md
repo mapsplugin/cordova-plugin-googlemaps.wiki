@@ -6,6 +6,8 @@ The map view is modeled as a camera looking down on a flat plane. The position o
 When you change the camera, you have the option of animating the resulting camera movement. The animation interpolates between the current camera attributes and the new camera attributes. 
 Default animation time of animateCamera() method is 5 seconds.
 
+---
+
 ###Code
 ```js
 map.animateCamera({
