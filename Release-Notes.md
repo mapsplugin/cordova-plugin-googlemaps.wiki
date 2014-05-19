@@ -19,6 +19,7 @@ The change log will list releases by date and will include any new features and 
 * Change [Marker](./Marker): The `anchor` property is now `infoWindowAnchor`.
 * Add [Marker](./Marker): The `setInfoWindowAnchor`, `setIconAnchor` methods.
 * Add [Map](./Map): The `isAvailable` method
+* Bug fix: some internal errors.
 
 ## Version 1.0.11 - May 2014
 * Bug fix [#45](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/45): MARKER_CLICK event not firing (urgent) 
