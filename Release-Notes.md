@@ -1,5 +1,20 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
+
+## Version 1.1.0 - May 2014
+* Bug fix [#51](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/51): "map is null" - Cordova 3.4.1
+* Add [#52](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/52): Map is not hidden when the DOM element is destroyed
+* Add [#53](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/53): disableTilt, disableScroll and disableZoom methods?
+* Add [#55](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/55): Setting marker icon 'anchor'
+* Add [#59](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/59): Extend LatLngBounds and map.fitBounds()
+* Bug fix [#61](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/61): NSInvalidArgumentException in Geocoder.m
+* Bug fix [#64](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/64): com.google.android.gms.R$string
+* Bug fix [#66](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/66): map.geocode() callback fail
+* Bug fix [#67](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/67): Problem with installing plugin
+* Bug fix [#68](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/68): Different behaviors of Marker.setAnchor on Android and iOS
+* Bug fix [#69](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/69): Marker.setAnchor is broken on Android
+* Bug fix [#70](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/70): (Android) Can't parcel a recycled bitmap 
+
 ## Version 1.0.11 - May 2014
 * Bug fix [#45](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/45): MARKER_CLICK event not firing (urgent) 
 
