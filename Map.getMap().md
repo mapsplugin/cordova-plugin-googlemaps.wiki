@@ -5,7 +5,7 @@ The `Map.getMap()` method returns an instance of the map class.
 The plugin initializes the native SDK and other thing, it takes a few second.
 The `MAP_READY` event is fired when the map is ready to go.
 
-This plugin generates **only one map instance** using `map.getMap()` method.
+This plugin generates **only one map instance** using `Map.getMap()` method.
 In general, you may want to create multiple maps, but this plugin is not possible.
 
 ###Code
@@ -21,7 +21,7 @@ map.addEventListener(plugin.google.maps.event.MAP_READY, function onMapInit(map)
 ----
 
 ### Create a map with initialize options
-You can initialize the camera view when the map is initialized.
+You can intialize the map status with options.
 This is useful when you want to show the specific location of the map.
 ```js
 const GORYOKAKU_JAPAN = new plugin.google.maps.LatLng(41.796875,140.757007);
@@ -66,9 +66,9 @@ var map = plugin.google.maps.Map.getMap(div);
 #### _important_
 You must need to understand how to work this feature.
 The plugin does not watch any effects for the DOM element, such as CSS position changing, dead or alive.
-It means you can just tell the size and the position of the DOM element when you run `map.setDiv()`.
+It means you can just tell the size and the position of the DOM element when you run [Map.setDiv()](./Map.setDiv()).
 If you want to change the position of the map with the DOM element,
-you need to call `map.refreshLayout()` (Don't too much).
+you need to call [Map.refreshLayout()](./Map.refreshLayout()) (Don't too much).
 
 Also, the map draws in the native view over the HTML browser view.
 This means you can not overlay any HTMLs above the map.
