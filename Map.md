@@ -235,9 +235,8 @@ map.getVisibleRegion(function(latLngBounds) {
 ----
 
 ###Detect in the bounds or not
-If you want to know the coordinate is in the region, use `contains` method of the `LatLngBounds`.
-The `LatLngBounds` object returns only with the `map.getVisibleRegion()` currently.
-(Sorry for your inconvenience)
+If you want to know the coordinate is in the region, use `contains` method of the [LatLngBounds](./LatLngBounds).
+The [LatLngBounds](./LatLngBounds) object returns only with the `map.getVisibleRegion()` currently.
 ```js
 map.getVisibleRegion(function(latLngBounds) {
   var point = new plugin.google.maps.LatLng(0, 0);
