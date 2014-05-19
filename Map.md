@@ -258,7 +258,7 @@ Method | Return value | Description
 [setZoom(Number)](./Map.setZoom()) | void  | Set the camera zoom.
 [setMapTypeId(String)](./Map.setMapTypeId()) | void  | Change the map type. 
 [setTilt(Number)](./Map.setTilt()) | void  | Change the angle of the camera view.
-animateCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _with_ animation.
+[animateCamera(CameraPosition)](./Map.animateCamera()) | void  | Change the camera position _with_ animation.
 moveCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _without_ animation.
 setMyLocationEnabled(Boolean) | void  | Set true if you want to show the MyLocation button.
 setIndoorEnabled(Boolean) | void  | Set true if you want to show the indoor map.
