@@ -249,7 +249,7 @@ map.getVisibleRegion(function(latLngBounds) {
 #Map Class Reference
 Method | Return value | Description
 ----|------|----
-getMap() | Map | Return the instance of a Map class. Plugin does not make multiple maps.
+[getMap()](Map.getMap()) | Map | Return the instance of a Map class. Plugin does not make multiple maps.
 [isAvailable(Function)](./Map.isAvailable()) | Map | Check the availability of Google Maps Android API v2
 showDialog() | void  | Open the map dialog.
 closeDialog() | void  | Hide the map dialog.
