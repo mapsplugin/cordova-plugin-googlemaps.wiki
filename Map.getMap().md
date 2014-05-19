@@ -84,11 +84,13 @@ you need to take care the map position by yourself.
 
 One solution is that if your Javascript can detect when the div slides, you can generate an image data using [Map.toDataURL()](./Map.toDataURL()). You can pass it to &lt;img&gt; tag.
 It means:
-(1) generate the image using toDataURL()
-(2) then insert the map div, and hide the map
-(3) the sliding start
-(4) show the map, and remove the image when the sliding is finished.
+
+1. generate the image using toDataURL()
+2. then insert the map div, and hide the map
+3. the sliding start
+4. show the map, and remove the image when the sliding is finished.
 
 However [Map.toDataURL()](./Map.toDataURL()) takes a few time (how long is depends on device).
 As far as my test, Android works good with this idea, but iPhone takes the time longer.
+
 ![Slide bar](https://cloud.githubusercontent.com/assets/167831/2947196/87f03036-d9f3-11e3-84cb-712a703fc6de.gif)
