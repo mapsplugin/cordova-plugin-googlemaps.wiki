@@ -16,7 +16,7 @@ map.animateCamera({
   'tilt': 60,
   'zoom': 18,
   'bearing': 140,
-  'duration': 50000 // = 5 sec.
+  'duration': 5000 // = 5 sec.
 }, function() {
   console.log("The animation is done");
 });
