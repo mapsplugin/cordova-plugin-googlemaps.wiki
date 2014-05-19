@@ -256,7 +256,7 @@ Method | Return value | Description
 [getLicenseInfo(Function)](./Map.getLicenseInfo()) | void  | Return the license text of the Google Maps SDK.
 [setCenter(LatLng)](./Map.setCenter()) | void  | Set the center position of the camera view.
 [setZoom(Number)](./Map.setZoom()) | void  | Set the camera zoom.
-[setMapTypeId(String)](./Map.setMapTypeId()) | void  | Change the map type. Available map types are MAP_TYPE_HYBRID, MAP_TYPE_SATELLITE, MAP_TYPE_TERRAIN, MAP_TYPE_NORMAL, MAP_TYPE_NONE
+[setMapTypeId(String)](./Map.setMapTypeId()) | void  | Change the map type. 
 [setTilt(Number)](./Map.setTilt()) | void  | Change the angle of the camera view.
 animateCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _with_ animation.
 moveCamera([CameraPosition](./CameraPosition)) | void  | Change the camera position _without_ animation.
