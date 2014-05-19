@@ -10,7 +10,7 @@ title | String | The content of the infoWindow.
 snippet | String | The snippet of the infoWindow.
 position | [LatLng](./LatLng) | The position of the marker.
 visible | Boolean | false if you want to hide the ground overlay.
-anchor |[x, y] | Specify the anchor of the InfoWindow **This name will be changed in v1.0.12**
+infoWindowAnchor |[x, y] | Specify the anchor of the InfoWindow
 draggable | Boolean | Set true if you want to enable to drag the marker._**Important! Drag starts after long pressed on the marker.**_
 flat | Boolean | Set true if you want to use a flat marker.
 rotation | Number | Set rotation angle.
@@ -237,7 +237,8 @@ getHashCode() | String  | Return the marker hash code.
 remove() | void  | Remove the marker completely.
 setAlpha(alpha) | void  | Change the marker opacity.
 getAlpha() | Number  | Return the marker opacity.
-~~setAnchor()~~ | ~~void~~  | ~~Change the marker's anchor.~~ **This method will be deprecated in v1.0.12**
+setIconAnchor(x, y) | void  | Change the info window anchor. This defaults to 50% from the left of the image and at the bottom of the image.
+setInfoWindowAnchor(x, y) | void  | Change the info window anchor. This defaults to 50% from the left of the image and at the top of the image.
 setDraggable(Boolean) | void  | Set true if you allows all users to drag the marker.
 isDraggable() | Boolean  | Return true if the marker drag is enabled.
 setFlat(Boolean) | void  | Set true if you want to be flat marker.
