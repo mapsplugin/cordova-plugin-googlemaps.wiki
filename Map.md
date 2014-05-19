@@ -88,11 +88,11 @@ Available events for Map class are the below:
  * MAP_LONG_CLICK
  * MY_LOCATION_BUTTON_CLICK
  * CAMERA_CHANGE 
+ * CAMERA_IDLE(iOS) 
  * MAP_READY
  * MAP_LOADED(Android)
  * MAP_WILL_MOVE(iOS)
  * MAP_CLOSE
- * ~~MY_LOCATION_CHANGE(Android)~~ Deprecated
 
 Available events for Marker class are the below:
  * MARKER_CLICK
