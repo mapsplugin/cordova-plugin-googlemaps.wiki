@@ -2,7 +2,7 @@ I will update this changelog with each new release of the phonegap-googlemaps-pl
 The change log will list releases by date and will include any new features and bug fixes.
 
 ## Version 1.1.0 - May 2014
-* Add [#42](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/42): Camera_IDLE event support?
+* Add [#48](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/48): Map idle event?
 * Bug fix [#51](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/51): "map is null" - Cordova 3.4.1
 * Add [#52](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/52): Map is not hidden when the DOM element is destroyed
 * Add [#53](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/53): disableTilt, disableScroll and disableZoom methods?
