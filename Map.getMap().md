@@ -8,6 +8,7 @@ The `MAP_READY` event is fired when the map is ready to go.
 This plugin generates **only one map instance** using `map.getMap()` method.
 In general, you may want to create multiple maps, but this plugin is not possible.
 
+###Code
 ```js
 var map = plugin.google.maps.Map.getMap();
 map.addEventListener(plugin.google.maps.event.MAP_READY, function onMapInit(map) {
