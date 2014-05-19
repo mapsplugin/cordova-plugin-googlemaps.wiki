@@ -134,20 +134,3 @@ $> cordova run ios
 ![preview](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map_ios.gif)
 
 
-### If you get "map is null!" error...
-This issues occurs because Google Maps Android API v2 uses Google Play Services library which provides as isolated APK.
-
-Install the below apk.
-https://play.google.com/store/apps/details?id=com.google.android.gms
-
-For more detail, refer the stack overflow
-[Running Google Maps v2 on the Android emulator](http://stackoverflow.com/questions/14040185/running-google-maps-v2-on-the-android-emulator)
-
-### If you get the blow Java Error...
-Example:
-```
-Java Error
-The meta-data tag in your app's AndroidManifest.xml does not have the right value.  Expected 4323000 but found 4323030.  You must have the following declaration within the <application> element:     <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
-```
-
-Your Google Play Services apk is old. Please update to the latest version.
