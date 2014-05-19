@@ -273,10 +273,10 @@ addPolyline(options) | [Polyline](./Polyline) | Add a polyline on the map. See [
 addTileOverlay(options) | [TileOverlay](./TileOverlay) | Add a tile overlay on the map. See [TileOverlay](./TileOverlay) class.
 addGroundOverlay(options) | [GroundOverlay](./GroundOverlay) | Add a ground overlay on the map. See [GroundOverlay](./GroundOverlay) class.
 geocode(options, Function) | void | Geocoding. See [Geocode](./Geocode) page.
-setDiv(DOM node) | void | Embed a map into the specified DOM node.
+[setDiv(DOM node)](./Map.setDiv()) | void | Embed a map into the specified DOM node.
 setVisible(boolean) | void | If set false, the map is hidden.
 clear() | void | Remove all mark-ups, such as marker.
-refreshLayout() | void | Force recalculate the map view location when the map is embedded.
+[refreshLayout()](./Map.refreshLayout()) | void | Force recalculate the map view location when the map is embedded.
 [toDataURL(Function)](./Map.toDataURL()) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
 getVisibleResion(Function) | void | Get the latitude and longitude coordinates of the corner of the map as [LatLngBounds](./LatLngBounds).
 
