@@ -252,8 +252,8 @@ Method | Return value | Description
 [getMap()](Map.getMap()) | Map | Return the instance of a Map class. Plugin does not make multiple maps.
 [isAvailable(Function)](./Map.isAvailable()) | Map | Check the availability of Google Maps Android API v2
 [showDialog()](./Map.showDialog()) | void  | Open the map dialog.
-closeDialog() | void  | Hide the map dialog.
-getLicenseInfo() | String  | Return the license text of the Google Maps SDK.
+[closeDialog()](./Map.closeDialog()) | void  | Hide the map dialog.
+[getLicenseInfo()](./Map.getLicenseInfo()) | String  | Return the license text of the Google Maps SDK.
 setCenter([LatLng](./LatLng)) | void  | Set the center position of the camera view.
 setZoom(Number) | void  | Set the camera zoom.
 setMapTypeId(String) | void  | Change the map type. Available map types are MAP_TYPE_HYBRID, MAP_TYPE_SATELLITE, MAP_TYPE_TERRAIN, MAP_TYPE_NORMAL, MAP_TYPE_NONE
