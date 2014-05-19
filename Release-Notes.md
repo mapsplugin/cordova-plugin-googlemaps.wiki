@@ -16,6 +16,9 @@ The change log will list releases by date and will include any new features and 
 * Bug fix [#69](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/69): Marker.setAnchor is broken on Android
 * Bug fix [#70](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/70): (Android) Can't parcel a recycled bitmap 
 * Add [LatLngBounds](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/LatLngBounds) class.
+* Change [Marker](./Marker): The `anchor` property is now `infoWindowAnchor`.
+* Add [Marker](./Marker): The `setInfoWindowAnchor`, `setIconAnchor` methods.
+* Add [Map](./Map): The `isAvailable` method
 
 ## Version 1.0.11 - May 2014
 * Bug fix [#45](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/45): MARKER_CLICK event not firing (urgent) 
