@@ -10,6 +10,7 @@ Default animation time of animateCamera() method is 5 seconds.
 
 ###Code
 ```js
+var GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
 map.animateCamera({
   'target': GOOGLE,
   'tilt': 60,
