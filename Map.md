@@ -141,7 +141,7 @@ Google Maps for mobile has a view camera.
 You see the map via the camera, thus if you want to show a specific location, you need to move the camera.
 To do that, this plugin provides **animateCamera()** and **moveCamera()** methods.
 The **animateCamera()** moves the camera with animation, while the other hand without animation.
-Default animation time of **animateCamera()** method is 4 seconds.
+Default animation time of **animateCamera()** method is 5 seconds.
 ```js
 map.animateCamera({
   'target': GOOGLE,
