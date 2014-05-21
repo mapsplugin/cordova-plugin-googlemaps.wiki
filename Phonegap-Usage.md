@@ -1,5 +1,5 @@
-The phonegap-googlemaps-plugin installation requires the "--variables" parameter to embed the Google Maps API key into your project.
-However, the PhoneGap CLI does not accept the --variable parameter.
+The phonegap-googlemaps-plugin installation requires the `--variable` parameter to embed the Google Maps API key into your project.
+However, the PhoneGap CLI does not accept the `--variable` parameter.
 ```bash
 $> phonegap create MapTest com.example.map MapTest
 
