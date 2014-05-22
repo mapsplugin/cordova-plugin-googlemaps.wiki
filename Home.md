@@ -79,4 +79,4 @@ Welcome to the phonegap-googlemaps-plugin!
 
 ###Tips
 * [How to detect the map dialog is closed.] (https://gist.github.com/wf9a5m75/10995158) 
-* [Using this plugin with Ionic](http://forum.ionicframework.com/t/using-google-maps-cordova-plugin/4456/5)
+* [Using this plugin with Ionic](http://forum.ionicframework.com/t/using-google-maps-cordova-plugin/4456/5) ![](https://developer.valvesoftware.com/w/skins/vector/images/external-link-ltr-icon.png)
