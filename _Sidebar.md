@@ -9,6 +9,29 @@ Thank you for your encouragement to this project.
 [![Donation with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=SQPLZJ672HJ9N&lc=US&item_name=Phonegap%2dGoogleMaps%2dPlugin&item_number=phonegap&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
 ---
+### Jump to...
+
+* [Installation] (./Installation)
+  * Automatic Installation
+  * Tutorials
+    * [Tutorial for Windows](./Tutorial-for-Windows)
+    * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
+    * [PhoneGap Usage](./Phonegap-Usage)
+* [Map](./Map)
+* [Marker](./Marker)
+* [Circle](./Circle)
+* [Polyline](./Polyline)
+* [Polygon](./Polygon)
+* [Tile Overlay](./TileOverlay)
+* [Ground Overlay](./GroundOverlay)
+* [Kml Overlay](./KmlOverlay)
+* [Geocode](./Geocode)
+* [LatLng](./LatLng) class
+* [LatLngBounds](./LatLngBounds) class
+* [CameraPosition](./CameraPosition) class
+* [Location](./Location) class
+* [External Service](./External-Service)
+---
 
 <a href="http://www.amazon.com/gp/product/1782160981/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1782160981&linkCode=as2&tag=googmapsplay-20&linkId=MLNAT4X4SU7MBNWE"><img border="0" src="http://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=1782160981&Format=_SL250_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=googmapsplay-20" ></a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=googmapsplay-20&l=as2&o=1&a=1782160981" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
 
