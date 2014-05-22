@@ -31,6 +31,7 @@ Thank you for your encouragement to this project.
 * [CameraPosition](./CameraPosition) class
 * [Location](./Location) class
 * [External Service](./External-Service)
+
 ---
 
 <a href="http://www.amazon.com/gp/product/1782160981/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1782160981&linkCode=as2&tag=googmapsplay-20&linkId=MLNAT4X4SU7MBNWE"><img border="0" src="http://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=1782160981&Format=_SL250_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=googmapsplay-20" ></a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=googmapsplay-20&l=as2&o=1&a=1782160981" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
