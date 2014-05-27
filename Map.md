@@ -240,9 +240,8 @@ The [LatLngBounds](./LatLngBounds) object returns only with the `map.getVisibleR
 ```js
 map.getVisibleRegion(function(latLngBounds) {
   var point = new plugin.google.maps.LatLng(0, 0);
-  latLngBounds.contains(point, function(isContained) {
-    alert(point.toUrlValue() + " is" + (isContained ? " " : " not ") + " contained in this bounds.");
-  });
+  var isContained = latLngBounds.contains(point);
+  alert(point.toUrlValue() + " is" + (isContained ? " " : " not ") + " contained in this bounds.");
 });
 ```
 ***
