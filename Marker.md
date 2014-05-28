@@ -235,8 +235,8 @@ isVisible() | Boolean  | Return true if the marker is visible
 setVisible(Boolean) | void  | Set false if you want to hide the marker.
 getHashCode() | String  | Return the marker hash code.
 remove() | void  | Remove the marker completely.
-setAlpha(alpha) | void  | Change the marker opacity.
-getAlpha() | Number  | Return the marker opacity.
+setOpacity(alpha) | void  | Change the marker opacity.
+getOpacity() | Number  | Return the marker opacity.
 setIconAnchor(x, y) | void  | Change the info window anchor. This defaults to 50% from the left of the image and at the bottom of the image.
 setInfoWindowAnchor(x, y) | void  | Change the info window anchor. This defaults to 50% from the left of the image and at the top of the image.
 setDraggable(Boolean) | void  | Set true if you allows all users to drag the marker.
