@@ -1,6 +1,17 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
+## Version 1.1.1 - May 2014 (bug fix) - [Milestone](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?milestone=8&page=1&state=closed)
+* Bug fix [#78](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/78): MY_LOCATION_BUTTON_CLICK does not fire on iOS
+* Bug fix [#82](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/82): Marker click not triggered on iOS
+* Bug fix [#85](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/85): Info box snippets lose line-feed characters on Android
+* Bug fix [#87](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/87): Markers on Android without infoWindow contents still display an infoWindow on Android
+* Bug fix [#89](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/89): Marker click not triggered
+* Bug fix [#90](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/90): Android plugin, Circle.setVisible not implemented
+* Bug fix [#91](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/91): Android plugin, Circle.setRadius doesn't seem to work
+* Bug fix [#92](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/92): Some methods are not defined
+* Bug fix [#93](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/93): Marker icons on Base64 does not apply the size property (iOS)
+
 ## Version 1.1.0 - May 2014
 * Add [#48](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/48): Map idle event? **(Only for iOS)**
 * Bug fix [#51](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/51): "map is null" - Cordova 3.4.1
