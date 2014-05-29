@@ -1,7 +1,7 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
-## Version 1.1.1 - May 2014 (bug fix) - [Milestone](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?milestone=8&page=1&state=closed)
+## Version 1.1.1 - May 2014 (bug fix)
 * Bug fix [#78](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/78): MY_LOCATION_BUTTON_CLICK does not fire on iOS
 * Bug fix [#82](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/82): Marker click not triggered on iOS
 * Bug fix [#85](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/85): Info box snippets lose line-feed characters on Android
