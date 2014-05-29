@@ -90,6 +90,7 @@ C:\test\HelloMap> cordova plugin add plugin.google.maps --variable API_KEY_FOR_A
 
 ###7. Run the code on your device
 ```shell
+C:\test\HelloMap> cordova build android
 C:\test\HelloMap> cordova run android
 ```
 
