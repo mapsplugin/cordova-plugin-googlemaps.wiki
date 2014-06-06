@@ -2,7 +2,7 @@ I will update this changelog with each new release of the phonegap-googlemaps-pl
 The change log will list releases by date and will include any new features and bug fixes.
 
 ## Version 1.1.2 - Jun 2014
-* Add [#94](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/94): `zoom` property for the Map.setOptions
+* Add [#94](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/94): `zoom` property for the Map.setOptions, and add `Map.setAllGesturesEnabled(boolean)`
 * Bug fix [#95](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/95): iOS7 unsigned long type conversion fix
 * Bug fix [#102](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/102): polyline.setPoints() causes line to disappear
 
