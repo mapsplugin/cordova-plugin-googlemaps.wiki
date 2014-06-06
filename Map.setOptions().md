@@ -21,7 +21,8 @@ map.setOptions({
   'gestures': {
     'scroll': false,  //Disable scrolling
     'tilt': false,    //Disable changing the tilt
-    'rotate': false   //Disable changing the bearing
+    'rotate': false,  //Disable changing the bearing
+    'zoom': false     //Disable changing the zoom
   },
   'camera': {
     'latLng': GORYOKAKU_JAPAN,
