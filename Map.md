@@ -31,7 +31,8 @@ var map = plugin.google.maps.Map.getMap({
   'gestures': {
     'scroll': true,
     'tilt': true,
-    'rotate': true
+    'rotate': true,
+    'zoom': true
   },
   'camera': {
     'latLng': GORYOKAKU_JAPAN,
@@ -263,6 +264,7 @@ setMyLocationEnabled(Boolean) | void  | Set true if you want to show the MyLocat
 setIndoorEnabled(Boolean) | void  | Set true if you want to show the indoor map.
 setTrafficEnabled(Boolean) | void  | Set true if you want to show the traffic layer.
 setCompassEnabled(Boolean) | void  | Set true if you want to show the compass button.
+setAllGesturesEnabled(Boolean) | void  | Sets the preference for whether all gestures should be enabled or disabled.
 [getMyLocation(Function)](./Map.getMyLocation()) | void | The callback function will be involved with current your location as  [Location](./Location) data.
 [getCameraPosition(Function)](./Map.getCameraPosition()) | void | The callback function will be involved with current camera position as  [CameraPosition](./CameraPosition) data.
 addMarker(options) | [Marker](./Marker) | Add a marker on the map. See [Marker](./Marker) class
@@ -279,4 +281,3 @@ setVisible(boolean) | void | If set false, the map is hidden.
 [refreshLayout()](./Map.refreshLayout()) | void | Force recalculate the map view location when the map is embedded.
 [toDataURL(Function)](./Map.toDataURL()) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
 [getVisibleRegion(Function)](./Map.getVisibleRegion()) | void | Get the latitude and longitude coordinates of the corner of the map as [LatLngBounds](./LatLngBounds).
-
