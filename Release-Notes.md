@@ -1,6 +1,11 @@
 I will update this changelog with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
+## Version 1.1.2 - Jun 2014
+* Add [#94](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/94): `zoom` property for the Map.setOptions
+* Bug fix [#95](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/95): iOS7 unsigned long type conversion fix
+* Bug fix [#102](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/102): polyline.setPoints() causes line to disappear
+
 ## Version 1.1.1 - May 2014 (bug fix)
 * Bug fix [#78](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/78): MY_LOCATION_BUTTON_CLICK does not fire on iOS
 * Bug fix [#82](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/82): Marker click not triggered on iOS
