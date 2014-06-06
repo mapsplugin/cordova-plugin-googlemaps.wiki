@@ -11,6 +11,7 @@ Welcome to the phonegap-googlemaps-plugin!
     * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
     * [PhoneGap Usage](./Phonegap-Usage)
   * Upgrade
+    * [How to upgrade the Google Maps SDK for iOS to the latest version?](./How-to-upgrade-the-Google-Maps-SDK-for-iOS-to-the-latest-version%3F)
 * [Map](./Map)
   * Create a map
   * Create a map with initialize options
