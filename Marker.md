@@ -98,6 +98,8 @@ However, you can change the style using some options:
 * font-style = normal , italic
 * font-weight = normal , bold
 * color = red, #ccffcc, rgb(90, 32 100), etc
+
+The text-align property effects to the snippet as well as the title.
 ```js
 map.addMarker({
   'position': latLng,
