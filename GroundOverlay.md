@@ -39,4 +39,11 @@ map.addGroundOverlay({
 # GroundOverlay Class Reference
 Method | Return value | Description
 ----|------|----
+setBearing(Number) | void | Set the bearing of the ground overlay (the direction that the vertical axis of the ground overlay points) in degrees clockwise from north.
+getBearing() | Number | Return the bearing of the ground overlay in degrees clockwise from north.
+setOpacity(Number) | void | Change the marker opacity. (0.0 - 1.0)
+getOpacity() | Number | Return the marker opacity.
+setVisible(Boolean) | void  | Set false if you want to hide the ground overlay.
+getVisible() | Boolean  | Return true if the ground overlay is visible
+setImage(String) | void  | Change the image url of the ground overlay.
 remove() | void  | Remove the ground overlay.
