@@ -34,6 +34,27 @@ map.addGroundOverlay({
 ```
 ![image](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/ground_overlay.png)
 
+###Bearing
+You can change the bearing using **setBearing()** method
+```js
+map.addGroundOverlay({
+  'url': "http://www.lib.utexas.edu/maps/historical/newark_nj_1922.jpg",
+  'bounds': bounds
+}, function(groundOverlay) {
+  
+  // Add event listener
+  map.on("BEARING_CHANGE", function(value) {
+    groundOverlay.setBearing(value);
+  });
+
+});
+
+$("#bearingRange").change(function() {
+  var value = $(this).val();
+  map.trigger("BEARING_CHANGE", value);
+});
+```
+![img](https://googledrive.com/host/0B1ECfqTCcLE8alg1SmZBZzVjWDg/rotation.gif)
 
 ***
 # GroundOverlay Class Reference
