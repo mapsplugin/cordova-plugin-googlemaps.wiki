@@ -5,7 +5,7 @@ In Android, this plugin uses Google Play Services feature, while in iOS this plu
 var request = {
   'address': "Kyoto, Japan"
 };
-Geocoder.geocode(request, function(results) {
+plugin.google.maps.Geocoder.geocode(request, function(results) {
   if (results.length) {
     map.showDialog();
     var result = results[0];
@@ -28,7 +28,7 @@ This plugin also supports reverse geocoding.
 var request = {
   'position': GOOGLE
 };
-Geocoder.geocode(request, function(results) {
+plugin.google.maps.Geocoder.geocode(request, function(results) {
   if (results.length) {
     var result = results[0];
     var position = result.position; 
