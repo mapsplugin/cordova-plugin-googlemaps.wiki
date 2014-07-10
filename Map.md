@@ -273,7 +273,6 @@ addPolygon(options) | [Polygon](./Polygon) | Add a polygon on the map. See [Poly
 addPolyline(options) | [Polyline](./Polyline) | Add a polyline on the map. See [Polyline](./Polyline) class.
 addTileOverlay(options) | [TileOverlay](./TileOverlay) | Add a tile overlay on the map. See [TileOverlay](./TileOverlay) class.
 addGroundOverlay(options) | [GroundOverlay](./GroundOverlay) | Add a ground overlay on the map. See [GroundOverlay](./GroundOverlay) class.
-geocode(options, Function) | void | Geocoding. See [Geocode](./Geocode) page.
 [setDiv(DOM node)](./Map.setDiv()) | void | Embed a map into the specified DOM node.
 setVisible(boolean) | void | If set false, the map is hidden.
 [setOptions(options)](./Map.setOptions()) | void | Set the attributions of the map
