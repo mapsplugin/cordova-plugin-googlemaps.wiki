@@ -27,8 +27,10 @@ map.addTileOverlay({
 Method | Return value | Description
 ----|------|----
 getVisible() | Boolean  | Return true if the tile overlay is visible.
-setVisible(Boolean) | Boolean  | Set false if you want to hide.
-setZIndex(Number) | void  | Set the zIndex of the tile overlay.
+setVisible(Boolean) | void  | Set false if you want to hide.
+getFadeIn() | Boolean  | Get whether the tiles should fade in.
+setFadeIn(Boolean) | void  | Set whether the tiles should fade in.
 getZIndex() | Number  | Return the zIndex of the tile overlay.
+setZIndex(Number) | void  | Set the zIndex of the tile overlay.
 clearTileCache() | void  | Remove the tile cache.
 remove() | void  | Remove the tile overlay.
