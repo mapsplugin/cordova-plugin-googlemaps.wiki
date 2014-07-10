@@ -3,16 +3,16 @@ The change log will list releases by date and will include any new features and 
 
 ## Version 1.1.3 - Jul 2014
 * Bug fix [#86](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/86): Marker infoWindow alignment inconsistency
-* Add [#105](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/105): Add BaseClass
+* Add [#105](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/105): Add [BaseClass](./BaseClass)
 * Bug fix [#112](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/112): can't access to camera.target
-* Change [#116](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/116): map.geocode() is deprecated. Use Geocoder.geocode() instead.
+* Change [#116](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/116): map.geocode() is deprecated. Use [Geocoder](./Geocoder).geocode() instead.
 * Bug fix [#119](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/119): marker.visible property does not work.
-* Add [#125](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/125): setVisible() for GroundOverlay
-* Add [#126](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/126): setImage() for GroundOverlay
-* Add [#127](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/127): Add setBounds() for GroundOverlay
-* Add [#128](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/128): setOpacity() for GroundOverlay
-* Bug fix [#129](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/129): The bearing option of GroundOverlay does not effect in iOS
-* Add [#130](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/130): setBearing() for GroundOverlay
+* Add [#125](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/125): setVisible() for [GroundOverlay](./GroundOverlay)
+* Add [#126](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/126): setImage() for [GroundOverlay](./GroundOverlay)
+* Add [#127](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/127): Add setBounds() for [GroundOverlay](./GroundOverlay)
+* Add [#128](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/128): setOpacity() for [GroundOverlay](./GroundOverlay)
+* Bug fix [#129](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/129): The bearing option of [GroundOverlay](./GroundOverlay) does not effect in iOS
+* Add [#130](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/130): setBearing() for [GroundOverlay](./GroundOverlay)
 * Add: setFadeIn() for TileOverlay
 
 ## Version 1.1.2 - Jun 2014
