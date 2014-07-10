@@ -22,7 +22,7 @@ map.addMarker({
   'title': "Hello GoogleMap for Cordova!"
 });
 ```
-![marker0](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker0.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker0.png)
 
 
 ###Show InfoWindow
@@ -38,13 +38,13 @@ The Phonegap-GoogleMaps-Plugin accepts the strings which include multiple line.
 ```js
 map.addMarker({
   'position': GOOGLE_NY,
-  'title': ["Hello Google Map", "for", "Cordova!"].join("\n"),
+  'title': ["Hello Google Map for", "Cordova!"].join("\n"),
   'snippet': "This plugin is awesome!"
 }, function(marker) {
   marker.showInfoWindow();
 });
 ```
-![marker3](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker3.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker1.gif)
 
 ###callback
 The **map.addMarker()** method takes a callback function as the second argument.
@@ -58,7 +58,7 @@ map.addMarker({
   marker.showInfoWindow();
 });
 ```
-![marker1](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker1.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker2.png)
 
 ###Simple Icon
 In the most basic case, an icon can simply indicate an image to use instead of the default Google Maps pushpin icon. To specify such an icon, set the marker's icon property to the URL of an image. The Google Maps API will size the icon automatically.
@@ -69,7 +69,7 @@ map.addMarker({
   'icon': 'www/images/google_tokyo_icon.png'
 });
 ```
-![marker2](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker2.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker3.png)
 
 ###Scaled Icon
 You may want to specify scale of the icon to emphasize the marker.
@@ -88,23 +88,46 @@ map.addMarker({
   }
 });
 ```
-![marker2b](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker2b.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker4.png)
 
 ###Base64 Encoded Icon
 The marker's icon and title properties accept base64 encoded image strings.
 You can generate the base64 encoded strings using HTML5's Canvas object.
 This means you are able to create marker image programmatically.
 ```js
-var canvas = document.getElementById("canvas");
+var icon = "data:image/png;base64,iVBORw0KGgo...CC";
+var canvas = document.createElement('canvas');
+canvas.width = 120;
+canvas.height = 40;
+var context = canvas.getContext('2d');
+
+var img = new Image();
+img.src = "./images/google_logo.gif";
+img.onload = function() {
+  context.drawImage(img, 0, 0);
+  
+  context.font = '15pt Calibri';
+  context.fillStyle = 'blue';
+  context.fillText('Google', 40, 15);
+  context.fillText('Tokyo!', 60, 35);
+  
+  map.addMarker({
+    'position': latLng,
+    'title': canvas.toDataURL(),
+    'icon': icon
+  }, function(marker) {
+    marker.showInfoWindow();
+  });
+};
 map.addMarker({
-  'position': GOOGLE_TOKYO,
+  'position': latLng,
   'title': canvas.toDataURL(),
-  'icon': "data:image/png;base64,iVBORw0KGgoA...",
+  'icon': icon
 }, function(marker) {
   marker.showInfoWindow();
 });
 ```
-![marker_base64](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker_base64.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker5.gif)
 
 ###Remove the marker
 To remove a marker from the map, call the remove() method.
@@ -170,7 +193,7 @@ map.addMarker({
   }
 });
 ```
-![marker_click](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker_click.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_click.png)
 
 ###Create a marker draggable
 To allow users to drag a marker to a different location on the map, set draggable to true in the marker options.
@@ -182,7 +205,6 @@ map.addMarker({
   'draggable': true
 });
 ```
-![marker](https://cloud.githubusercontent.com/assets/167831/2723884/d5b0b584-c599-11e3-803b-e35dced2ca26.gif)
 
 Or you can enable with marker.setDraggable(true/false);
 ```js
@@ -192,7 +214,7 @@ map.addMarker({
   marker.setDraggable(true);
 });
 ```
-![marker_drag](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag.gif)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_drag.gif)
 
 ###Drag Events
 The phonegap-googlemaps-plugin fires MARKER_DRAG_START, MARKER_DRAG and MARGER_DRAG_END events when the marker starts drag, during dragging, and ends drag.
@@ -211,7 +233,7 @@ map.addMarker({
   });
 });
 ```
-![marker_drag_end](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-drag-end.gif)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_drag_event.gif)
 
 ###Create a flat marker
 The flat option of map.addMarker() indicates whether this marker should be flat against the map true or a billboard facing the camera false. If the marker is flat against the map, it will remain stuck to the map as the camera rotates and tilts but will still remain the same size as the camera zooms, unlike a GroundOverlay. If the marker is a billboard, it will always be drawn facing the camera and will rotate and tilt with the camera. The default value is false.
@@ -222,7 +244,7 @@ map.addMarker({
   'flat': true
 });
 ```
-![marker_flat](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/marker-flat.gif)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_flat.gif)
 
 
 ***
