@@ -13,7 +13,6 @@ The change log will list releases by date and will include any new features and 
 * Add [#128](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/128): setOpacity() for GroundOverlay
 * Bug fix [#129](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/129): The bearing option of GroundOverlay does not effect in iOS
 * Add [#130](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/130): setBearing() for GroundOverlay
-* Add [#131](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/130): setBearing() for GroundOverlay
 * Add: setFadeIn() for TileOverlay
 
 ## Version 1.1.2 - Jun 2014
