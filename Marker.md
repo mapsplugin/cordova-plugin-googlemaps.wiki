@@ -90,6 +90,34 @@ map.addMarker({
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker4.png)
 
+###Text Styling
+As of version 1.1.3, the infoWindow displays the text with left-align by default both on Android and iOS.
+However, you can change the style using some options:
+
+* text-align = left, center, right
+* font-style = normal , italic
+* font-weight = normal , bold
+* color = red, #ccffcc, rgb(90, 32 100), etc
+```js
+map.addMarker({
+  'position': latLng,
+  'title': "You can change the text-align specifying by the 'text-align' property.\n" + 
+           "This text is where you will see the result of the selected text-align property.",
+
+  'snippet': 'The text-align property also effects to the snippet.',
+  'styles' : {
+    'text-align': 'center',
+    'font-style': 'italic',
+    'font-weight': 'bold',
+    'color': 'red'
+  }
+}, function(marker) {
+  marker.showInfoWindow();
+});
+```
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_text_styling.png)
+
+
 ###Base64 Encoded Icon
 The marker's icon and title properties accept base64 encoded image strings.
 You can generate the base64 encoded strings using HTML5's Canvas object.
