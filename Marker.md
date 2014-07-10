@@ -15,6 +15,7 @@ flat | Boolean | Set true if you want to use a flat marker.
 rotation | Number | Set rotation angle.
 visible | Boolean | Set false if you want to hide.
 zIndex | Number | Specify the zIndex.
+styles | Object | Specify the options for title. See the [description](#text-styling).
 
 ```js
 map.addMarker({
