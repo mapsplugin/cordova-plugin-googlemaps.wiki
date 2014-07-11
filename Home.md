@@ -61,7 +61,7 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Kml Overlay](./KmlOverlay)
   * Add a kml overlay
   * KmlOverlay Class Reference
-* [Geocode](./Geocode)
+* [Geocoder](./Geocoder)
   * Geocoding
   * Reverse geocoding
 * [LatLng](./LatLng)
