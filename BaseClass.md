@@ -1,18 +1,24 @@
 The BaseClass constructor is guaranteed to be an empty function, and so you may inherit from BaseClass by simply writing MySubclass.prototype = new plugin.google.maps.BaseClass();. Unless otherwise noted, this is not true of other classes in the API, and inheriting from other classes in the API is not supported.
 
 ###Example
+First, create MyClass inherited BaseClass.
 ```js
 var MyClass = function() {
   plugin.google.maps.BaseClass.apply(this);
 };
 MyClass.prototype = new plugin.google.maps.BaseClass();
 ```
+
+Second, create an instance of MyClass; "myObject".
+The myObject watches "BUTTON_CLICK" event.
 ```js
 var myObject = new MyClass();
 myObject.addEventListener("BUTTON_CLICK", function(buttonId) {
   alert("BUTTON_CLICK: " + buttonId);
 });
 ```
+
+You can trigger your custom event using `trigger`.
 ```js
 var button = document.getElementById("button");
 button.addEventListener("click", function() {
@@ -20,7 +26,9 @@ button.addEventListener("click", function() {
 });
 ```
 
-## addEventListener() and removeEventListener()
+[Map](./Map), [Marker](./Marker), [Circle](./Circle), [Polyline](./Polyline), [Polygon](./Polygon), [Tile Overlay](./TileOverlay), [Ground Overlay](./GroundOverlay) and [Kml Overlay](./KmlOverlay) classes inherit BaseClass.
+
+### addEventListener() and removeEventListener()
 In order to watch an event, you need to add an event listener.
 ```js
 map.addEventListener(plugin.google.maps.event.MAP_CLICK, onMapClicked);
