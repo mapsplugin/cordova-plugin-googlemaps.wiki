@@ -1,5 +1,7 @@
 The BaseClass constructor is guaranteed to be an empty function, and so you may inherit from BaseClass by simply writing MySubclass.prototype = new plugin.google.maps.BaseClass();. Unless otherwise noted, this is not true of other classes in the API, and inheriting from other classes in the API is not supported.
 
+[Map](./Map), [Marker](./Marker), [Circle](./Circle), [Polyline](./Polyline), [Polygon](./Polygon), [Tile Overlay](./TileOverlay), [Ground Overlay](./GroundOverlay) and [Kml Overlay](./KmlOverlay) classes inherit BaseClass.
+
 ###Example
 First, create MyClass inherited BaseClass.
 ```js
@@ -25,8 +27,6 @@ button.addEventListener("click", function() {
   myObject.trigger("BUTTON_CLICK", button.id);
 });
 ```
-
-[Map](./Map), [Marker](./Marker), [Circle](./Circle), [Polyline](./Polyline), [Polygon](./Polygon), [Tile Overlay](./TileOverlay), [Ground Overlay](./GroundOverlay) and [Kml Overlay](./KmlOverlay) classes inherit BaseClass.
 
 ### addEventListener() and removeEventListener()
 In order to watch an event, you need to add an event listener.
@@ -56,9 +56,20 @@ map.removeEventListener();
 
 **on()** and **off()** are the same as **addEventListener()** and **removeEventListener()**.
 
+### set() and get()
+You can set your value for own purpose using `set()` method.
+```js
+map.set("message", "Hello");
+```
+
+Then you can get the value.
+```js
+alert(map.get("message"));
+```
 
 # Base Class Reference
-Property | Return value | Description
+
+Method | Return value | Description
 ----|------|----
 addListener(eventName:string, handler:Function) | void | Adds the given listener function to the given event name.
 get(key:string) | * | Gets a value.
