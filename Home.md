@@ -74,8 +74,6 @@ Welcome to the phonegap-googlemaps-plugin!
   * CameraPosition Class Reference
 * [Location](./Location)
   * Location Class Reference
-* [Geocoder](./Geocoder)
-  * Geocoder Class Reference
 * [BaseClass](./BaseClass)
   * BaseClass Reference
 * [External Service](./External-Service)
