@@ -62,7 +62,7 @@ map.animateCamera({
 ---
 
 ### original features
-Also phonegap-googlemaps-plugin has some original features:
+phonegap-googlemaps-plugin has some original features:
 
 [Multiple lines in InfoWindow](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Marker#add-a-marker-with-multiple-line)<br>
 ![img](https://camo.githubusercontent.com/224b16562b52625f3d06e15cc4e7a28701f77b4e/68747470733a2f2f676f6f676c6564726976652e636f6d2f686f73742f304231454366715443634c45384c557855576d6873516d67785656552f6d61726b6572312e676966)
