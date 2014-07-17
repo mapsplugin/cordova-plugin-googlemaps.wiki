@@ -131,7 +131,7 @@ function onMapCameraChanged(position) {
 You can choose the map type using **setMapTypeId()** method.
 Available map types are `ROADMAP`, `SATELLITE`, `HYBRID`, `TERRAIN` and `NONE`.
 ```js
-map.setMapTypeId(plugin.google.maps.HYBRID);
+map.setMapTypeId(plugin.google.maps.MapTypeId.HYBRID);
 ```
 ![map_type](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/map_type.png)
 
