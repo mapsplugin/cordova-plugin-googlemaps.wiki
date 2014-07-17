@@ -25,11 +25,12 @@ Thank you for your encouragement to this project.
 * [Tile Overlay](./TileOverlay)
 * [Ground Overlay](./GroundOverlay)
 * [Kml Overlay](./KmlOverlay)
-* [Geocode](./Geocode)
+* [Geocoder](./Geocoder)
 * [LatLng](./LatLng) class
 * [LatLngBounds](./LatLngBounds) class
 * [CameraPosition](./CameraPosition) class
 * [Location](./Location) class
+* [BaseClass](./BaseClass) 
 * [External Service](./External-Service)
 
 ---
