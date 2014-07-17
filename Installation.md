@@ -15,8 +15,5 @@ $> cordova plugin add plugin.google.maps --variable API_KEY_FOR_ANDROID=xxx --va
 * [Tutorial for Windows](./Tutorial-for-Windows)
 * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
 
-##Manual Installation
-**You should not install by your hand unless if you are very familiar with Cordova framework and this plugin.**
-I strongly recommend you to use "Automatic Installation", 
-but in some case you want to install by your hand.
-In the case, please follow the [Manual-Installation](./Manual-Installation)
+If you use PhoneGap instead of Cordova, you need to read the below page.
+* [Phonegap Usage ](./Phonegap-Usage)
