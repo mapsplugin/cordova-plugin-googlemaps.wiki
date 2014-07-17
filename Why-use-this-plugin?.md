@@ -81,4 +81,5 @@ Also phonegap-googlemaps-plugin has some original features:
 ### Fuss-free
 phonegap-googlemaps-plugin takes care the all of things to use Google Maps mobile SDKs (as much as possible).
 You don't need to worry about events, caching the icon image, remove the object, something like that.
-And most features works the same behavior with the same code on Android and iOS. 
+And most features works the same behavior with the same code on Android and iOS. <br>
+![img](https://camo.githubusercontent.com/f077472201d005567ce5e32162fb9afca6ee86cd/68747470733a2f2f676f6f676c6564726976652e636f6d2f686f73742f304231454366715443634c45385a565131646a6c574e5468495345452f70686f6e656761702d676f6f676c656d6170732d706c7567696e5f736d616c6c2e706e67)
