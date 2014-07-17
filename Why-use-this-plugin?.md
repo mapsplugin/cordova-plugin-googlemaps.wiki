@@ -1,4 +1,4 @@
-phonegap-googlemaps-plugin has several benefits. Let's take a look briefly.
+phonegap-googlemaps-plugin has some features. Let's take a look briefly.
 
 ---
 ### similar code
