@@ -62,11 +62,17 @@ map.animateCamera({
 ---
 
 ### original features
-Also phonegap-googlemaps-plugin has some original features, such as [styling InfoWindow](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Marker#text-styling),
+Also phonegap-googlemaps-plugin has some original features:
 
+[styling InfoWindow](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Marker#text-styling)<br>
 ![img](https://camo.githubusercontent.com/659522346d1eca29f2463de9e2e02f1703666f5f/68747470733a2f2f676f6f676c6564726976652e636f6d2f686f73742f304231454366715443634c45384c557855576d6873516d67785656552f6d61726b65725f746578745f7374796c696e672e706e67)
 
+[loading KML file](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/KmlOverlay)<br>
 ![img](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/kml-polygon.gif)
 
-phonegap-googlemaps-plugin takes care the all of things to use Google Maps mobile SDKs.
-You don't need to worry about spending much time for native code.
+---
+
+### Fuss-free
+phonegap-googlemaps-plugin takes care the all of things to use Google Maps mobile SDKs (as much as possible).
+You don't need to worry about events, caching the icon image, remove the object, something like that.
+And most features works the same behavior with the same code on Android and iOS. 
