@@ -70,7 +70,7 @@ Also phonegap-googlemaps-plugin has some original features:
 [styling InfoWindow](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Marker#text-styling)<br>
 ![img](https://camo.githubusercontent.com/659522346d1eca29f2463de9e2e02f1703666f5f/68747470733a2f2f676f6f676c6564726976652e636f6d2f686f73742f304231454366715443634c45384c557855576d6873516d67785656552f6d61726b65725f746578745f7374796c696e672e706e67)
 
-[Base64 icon and title for Marker](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Marker#base64-encoded-icon)
+[Base64 icon and title for Marker](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Marker#base64-encoded-icon)<br>
 ![img](https://camo.githubusercontent.com/ee2658fe6364bd3d45642bfaab441124cf935d5e/68747470733a2f2f676f6f676c6564726976652e636f6d2f686f73742f304231454366715443634c45384c557855576d6873516d67785656552f6d61726b6572352e676966)
 
 [loading KML file](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/KmlOverlay)<br>
