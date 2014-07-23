@@ -22,7 +22,7 @@ button.addEventListener("click", function() {
 });
 ```
 
-##Categorize markers
+##Categorize your markers
 You can add multiple event listeners for one event.
 In the below example code, when the "category_change" event occurs, check the category property: "nozomi", "hikari" or "kodama", then if the value equals with "1", the marker is displayed.
 
