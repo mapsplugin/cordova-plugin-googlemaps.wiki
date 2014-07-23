@@ -63,7 +63,6 @@ map.addMarker({
 
 ###Simple Icon
 In the most basic case, an icon can simply indicate an image to use instead of the default Google Maps pushpin icon. To specify such an icon, set the marker's icon property to the URL of an image. The Google Maps API will size the icon automatically.
-![img](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/tokyo_icon.png)
 ```js
 map.addMarker({
   'position': GOOGLE_TOKYO,
@@ -72,6 +71,7 @@ map.addMarker({
 });
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker3.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/tokyo_icon.png)
 
 ###Scaled Icon
 You may want to specify scale of the icon to emphasize the marker.
