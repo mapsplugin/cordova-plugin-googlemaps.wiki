@@ -1,7 +1,7 @@
 This page explains how to categorize markers with event listener.
 This example uses [Marker](./Marker), but [Polyline](./Polyline), [Polygon](./Polygon), [Circle](./Circle), [GroundOverlay](./GroundOverlay), and [TileOverlay](./TileOverlay) are also worked with the same idea.
 
-##Basic Idea
+##Basic idea
 In order to categorize markers, this example uses custom event.
 The below code is simple example. The infoWindow is opened when you click a button.
 The `trigger` and `addEventListener` methods are inherited from [BaseClass](./BaseClass).
