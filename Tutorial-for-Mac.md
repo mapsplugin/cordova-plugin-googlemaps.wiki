@@ -121,7 +121,7 @@ For Android, just type these commands:
 $> cordova build android
 $> cordova run android
 ```
-![preview](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map.gif)
+![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
 
 For iOS, you need to install Node.js modules once before running.
 ```bash
@@ -133,6 +133,6 @@ then type these commands:
 $> cordova build ios
 $> cordova run ios
 ```
-![preview](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map_ios.gif)
+![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map_ios.gif)
 
 
