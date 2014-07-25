@@ -17,11 +17,11 @@ map.addKmlOverlay({
   map.showDialog();
 });
 ```
-![image](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/kml-polygon.gif)
+![image](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/kml-polygon.gif)
 
 [Example code](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/tree/master/example/addKmlOverlay)
 
-[Example apk](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/raw/Images/examples/kml.apk)
+[Example apk](https://googledrive.com/host/0B1ECfqTCcLE8TXlUQUJXMmJpNGs/kml.apk)
 ***
 # KmlOverlay Class Reference
 Method | Return value | Description
