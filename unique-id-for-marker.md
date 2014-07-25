@@ -1,0 +1,1 @@
+i have many markers in my page. how to set the unique id for marker so that whenever i revisit whether i already clicked or not. the hashcode always return undefined
