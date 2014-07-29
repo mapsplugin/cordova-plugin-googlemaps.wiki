@@ -1,0 +1,25 @@
+Some people get this error **"Blank Map"** when they tried at first time.
+
+<img src="https://cloud.githubusercontent.com/assets/2962350/3624237/23579664-0e5a-11e4-9828-e7e7a6b0eb1b.png" width="300" style="border:1px solid black">
+
+There are several reason. Check the bellow points:
+##1. Do you use Android emulator?
+Since this plugin uses Google Maps Android API v2, you need to use "Google APIs x86 (Google Inc.)".
+![](https://cloud.githubusercontent.com/assets/167831/3624079/2fe6408a-0e58-11e4-8abc-bccf1a6fceda.png)
+
+##2. Did you turn on the switches?
+You might forget turning on the switches of **Google Maps Android API v2** and **Google Maps SDK for iOS** at Google APIs Console.
+![](https://cloud.githubusercontent.com/assets/167831/3679916/e01bfd50-12a9-11e4-8b99-18cd4c9a825d.png)
+
+##3. Is your API key correct?
+You need to register your SHA-1 fingerprint to Google APIs console.
+Follow the instruction:
+
+- [Mac User](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-Mac#3-only-for-android-displaying-the-debug-certificate-fingerprint)
+- [Windows User](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-Windows#3-displaying-the-debug-certificate-fingerprint)
+
+##4. Have you register your package name with the above sign correctly?
+![img](https://cloud.githubusercontent.com/assets/167831/3547138/d1bd9d08-0891-11e4-80bd-2f500e5ff522.png)
+
+Also check for the iOS setting.
+![screen shot 2014-07-23 at 1 42 51 pm](https://cloud.githubusercontent.com/assets/167831/3679946/2cf4eee8-12aa-11e4-973a-d8e762075d98.png)
