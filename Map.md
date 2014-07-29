@@ -221,7 +221,7 @@ map.getMyLocation(function(location) {
   });
 });
 ```
-![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/mylocation.png)
+![image](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMyLocation.png)
 
 ----
 
