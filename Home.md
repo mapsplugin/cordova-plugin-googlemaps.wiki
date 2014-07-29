@@ -92,5 +92,8 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Example for Ionic Framework](https://github.com/wf9a5m75/ionic_test)
 * [Categorize your markers](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Categorize-your-markers)
 
+
+###Trouble Shooting
+* [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
 ###Session
 * [Silicon Valley Code Camp 2014](http://www.siliconvalley-codecamp.com/Session/2014/phonegap-androidios-google-maps-plugin)
