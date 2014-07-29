@@ -18,7 +18,7 @@ Follow the instruction:
 - [Mac User](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-Mac#3-only-for-android-displaying-the-debug-certificate-fingerprint)
 - [Windows User](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-Windows#3-displaying-the-debug-certificate-fingerprint)
 
-##4. Have you register your package name with the above sign correctly?
+##4. Have you registered your package name with the above sign correctly?
 ![img](https://cloud.githubusercontent.com/assets/167831/3547138/d1bd9d08-0891-11e4-80bd-2f500e5ff522.png)
 
 Also check for the iOS setting.
