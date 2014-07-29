@@ -12,7 +12,7 @@ plugin.google.maps.external.launchNavigation({
   "to": "Kyoto, Japan"
 });
 ```
-![image](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/direction.gif)
+![image](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/direction.gif)
 
 ***
 # Class Reference
