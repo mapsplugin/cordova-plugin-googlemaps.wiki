@@ -31,7 +31,9 @@ $> phonegap plugin list
 $>phonegap install android
 ```
 
+If you haven't cordova installed yet, you need to install [Node.js](http://nodejs.org/) then `$> npm -g install cordova`.
+ 
 ##PhoneGap Build is not available
 PhoneGap Build does not allow to use native binaries, such as jar file.
-This plugin is not available on PhoneGap build, because this plugin uses those native libraries, Google Maps Android API v2 and Google Maps iOS SDK.
-Only works on PhoneGap local build.
+This plugin is **_NOT available on PhoneGap build_**, because this plugin uses those native libraries, Google Maps Android API v2 and Google Maps iOS SDK.
+Only works on **_PhoneGap local build_**.
