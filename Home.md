@@ -17,6 +17,7 @@ Welcome to the phonegap-googlemaps-plugin!
     * [PhoneGap Usage](./Phonegap-Usage)
   * Upgrade
     * [How to upgrade the Google Maps SDK for iOS to the latest version?](./How-to-upgrade-the-Google-Maps-SDK-for-iOS-to-the-latest-version%3F)
+* [Terms of Services](./Terms-of-Services)
 * [Map](./Map)
   * Create a map
   * Create a map with initialize options
