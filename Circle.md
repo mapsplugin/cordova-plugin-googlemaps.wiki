@@ -55,6 +55,8 @@ To remove a circle from the map, call the remove() method.
 circle.remove();
 ```
 
+---
+
 ###Click Event
 As of version1.1.4, you can listen the click event using `OVERLAY_CLICK` event.
 ```js
