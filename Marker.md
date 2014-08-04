@@ -168,6 +168,13 @@ To remove a marker from the map, call the remove() method.
 marker.remove();
 ```
 
+###Events
+Available events for Marker class are the below:
+ * MARKER_CLICK
+ * INFO_CLICK
+ * MARKER_DRAG
+ * MARKER_DRAG_START
+ * MARKER_DRAG_END
 
 ###Click a marker
 When you click a marker, a MARKER_CLICK event will be propagated to the marker. 
