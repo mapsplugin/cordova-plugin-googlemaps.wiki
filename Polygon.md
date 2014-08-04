@@ -41,7 +41,7 @@ map.addPolygon({
   });
 });
 ```
-![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/polygon.png)
+![image](https://googledrive.com/host/0B1ECfqTCcLE8SFZRUnlhTGF6LUU/polygon.png)
 
 ###callback
 The **map.addPolygon()** method takes a callback function as the second argument.
