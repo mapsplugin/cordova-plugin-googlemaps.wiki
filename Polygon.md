@@ -68,6 +68,26 @@ To remove a polygon from the map, call the remove() method.
 polygon.remove();
 ```
 
+###Click Event
+As of version1.1.4, you can listen the click event using `OVERLAY_CLICK` event.
+
+```js
+map.addPolygon({
+  'points': GORYOKAKU_POINTS,
+  'strokeColor' : '#AA00FF',
+  'strokeWidth': 5,
+  'fillColor' : '#880000'
+}, function(polygon) {
+  
+  polygon.on(plugin.google.maps.event.OVERLAY_CLICK, function(overlay, latLng) {
+    polygon.setFillColor("blue");
+    polygon.setStrokeColor("green");
+    polygon.setStrokeWidth(10);
+  });
+
+});
+```
+
 ***
 # Polygon Class Reference
 Method | Return value | Description
