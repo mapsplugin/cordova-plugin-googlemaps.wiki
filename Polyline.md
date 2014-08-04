@@ -26,7 +26,7 @@ map.addPolyline({
   'geodesic': true
 });
 ```
-![image](https://raw2.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/polyline.png)
+![image](https://googledrive.com/host/0B1ECfqTCcLE8OEpGTVlJQ00wenM/polyline.png)
 
 ###callback
 The **map.addPolyline()** method takes a callback function as the second argument.
@@ -55,6 +55,33 @@ To remove a polyline from the map, call the remove() method.
 ```js
 polyline.remove();
 ```
+
+
+###Click Event
+As of version 1.1.4, you can listen the click event using `OVERLAY_CLICK` event.
+```js
+const HND_AIR_PORT = new plugin.google.maps.LatLng(35.548852,139.784086);
+const SFO_AIR_PORT = new plugin.google.maps.LatLng(37.615223,-122.389979);
+const HNL_AIR_PORT = new plugin.google.maps.LatLng(21.332898,-157.921418);
+
+var idx = 0;
+map.addPolyline({
+  'points': [
+    HND_AIR_PORT,
+    HNL_AIR_PORT,
+    SFO_AIR_PORT
+  ],
+  'color' : '#AA00FF',
+  'width': 10,
+  'geodesic': true
+}, function(polyline) {
+  polyline.on(plugin.google.maps.event.OVERLAY_CLICK, function() {
+    polyline.setColor(["red", "green", "blue", "orange"][idx++]);
+    idx = idx > 3 ? 0 : idx;
+  });
+});
+```
+![](https://googledrive.com/host/0B1ECfqTCcLE8OEpGTVlJQ00wenM/polyline_click.gif)
 
 ***
 # Polyline Class Reference
