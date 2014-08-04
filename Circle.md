@@ -58,7 +58,7 @@ circle.remove();
 ---
 
 ###Click Event
-As of version1.1.4, you can listen the click event using `OVERLAY_CLICK` event.
+As of version 1.1.4, you can listen the click event using `OVERLAY_CLICK` event.
 ```js
 const GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
 
