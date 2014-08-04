@@ -56,6 +56,21 @@ $("#bearingRange").change(function() {
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8alg1SmZBZzVjWDg/rotation.gif)
 
+
+###Click Event
+```js
+map.addGroundOverlay({
+  'url': "http://www.lib.utexas.edu/maps/historical/newark_nj_1922.jpg",
+  'bounds': bounds
+}, function(groundOverlay) {
+  
+  map.on(plugin.google.maps.event.OVERLAY_CLICK, function(overlay, latLng) {
+    alert("Clicked");
+  });
+
+});
+```
+
 ***
 # GroundOverlay Class Reference
 Method | Return value | Description
