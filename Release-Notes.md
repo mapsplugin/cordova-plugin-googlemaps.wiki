@@ -1,6 +1,18 @@
 I will update this change log with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
+## Version 1.1.4 - Aug 2014
+* Add [#113](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/113): Error Handler for GPS "Cannot Detect Location" error
+* Add [#123](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/123): Add in ability to click on polygons #123
+* Add [#124](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/124): Add in ability to click on polygons, circles and ground overlays
+* Bug fix [#133](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/133): Map.clear() does not remove the event listener
+* Improve [#135](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/135): Revert style of new info window to old style (with image)
+* Bug fix [#136](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/136): getMyLocation does not wait for GPS permission dialog on iOS
+* Improve [#151](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/151): Show marker after loading icon image
+* Bug fix [#152](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/152): The size property does not match Android and iOS
+* Bug fix [#153](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/153): marker locates when map.addMarker({ visible: false })
+* Add [#156](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/156): Plugin version check
+
 ## Version 1.1.3 - Jul 2014
 * Bug fix [#86](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/86): Marker infoWindow alignment inconsistency
 * Add [#105](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/105): Add [BaseClass](./BaseClass)
@@ -111,4 +123,3 @@ The change log will list releases by date and will include any new features and 
 ## Version 1.0.1 - January 2014
 * The icon property of the addMarker() method accepts both the URL as String and the URL with size property as JSON.
 * The title property of the addMarker() method accepts multiple lines.
-
