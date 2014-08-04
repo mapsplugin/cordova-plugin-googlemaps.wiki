@@ -55,6 +55,27 @@ To remove a circle from the map, call the remove() method.
 circle.remove();
 ```
 
+###Click Event
+As of version1.1.4, you can listen the click event using `OVERLAY_CLICK` event.
+```js
+const GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
+
+map.addCircle({
+  'center': GOOGLE,
+  'radius': 300,
+  'strokeColor' : '#AA00FF',
+  'strokeWidth': 5,
+  'fillColor' : '#880000'
+}, function(circle) {
+  circle.on(plugin.google.maps.event.OVERLAY_CLICK, function(overlay, latLng) {
+    circle.setFillColor("blue");
+    circle.setStrokeColor("red");
+    circle.setStrokeWidth(10);
+  });
+});
+```
+![](https://googledrive.com/host/0B1ECfqTCcLE8bTFVdEJtUGxpWm8/circle_click.gif)
+
 ***
 # Circle Class Reference
 Method | Return value | Description
