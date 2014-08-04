@@ -87,6 +87,7 @@ map.addPolygon({
 
 });
 ```
+![](https://googledrive.com/host/0B1ECfqTCcLE8SFZRUnlhTGF6LUU/polygon_click.gif)
 
 ***
 # Polygon Class Reference
