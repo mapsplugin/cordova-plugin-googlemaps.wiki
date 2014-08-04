@@ -95,13 +95,6 @@ Available events for Map class are the below:
  * MAP_WILL_MOVE(iOS)
  * MAP_CLOSE
 
-Available events for Marker class are the below:
- * MARKER_CLICK
- * INFO_CLICK
- * MARKER_DRAG
- * MARKER_DRAG_START
- * MARKER_DRAG_END
-
 **example1**
 ```js
 var evtName = plugin.google.maps.event.MAP_LONG_CLICK;
