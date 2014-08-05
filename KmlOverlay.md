@@ -14,7 +14,11 @@ url | String | The url of the kml file (file path or network url)
 map.addKmlOverlay({
   'url': "www/polygon.kml"
 }, function(kmlOverlay) {
-  map.showDialog();
+  kmlOverlay.on(plugin.google.maps.event.OVERLAY_CLICK, function(overlay, latLng) {
+    if (overlay.type == "Polygon") {
+      overlay.setFillColor("red");
+    }
+  });
 });
 ```
 ![image](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/kml-polygon.gif)
