@@ -32,7 +32,7 @@ map.addGroundOverlay({
   });
 });
 ```
-![image](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/ground_overlay.png)
+![image](https://googledrive.com/host/0B1ECfqTCcLE8ZVQ1djlWNThISEE/ground_overlay.gif)
 
 ###Bearing
 You can change the bearing using **setBearing()** method
