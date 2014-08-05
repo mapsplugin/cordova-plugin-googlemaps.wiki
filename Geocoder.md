@@ -19,7 +19,7 @@ plugin.google.maps.Geocoder.geocode(request, function(results) {
   }
 });
 ```
-![geocoding](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/geocoding.png)
+![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/geocoding.gif)
 
 
 ###Reverse geocoding
