@@ -92,7 +92,7 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Using this plugin with Ionic](http://forum.ionicframework.com/t/using-google-maps-cordova-plugin/4456/5)
 * [Example for Ionic Framework](https://github.com/wf9a5m75/ionic_test)
 * [Categorize your markers](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Categorize-your-markers)
-
+* [Android: Could not find class com.google.android.gms.location.internal.ParcelableGeofence](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android:-Could-not-find-class-com.google.android.gms.location.internal.ParcelableGeofence)
 
 ###Trouble Shooting
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
