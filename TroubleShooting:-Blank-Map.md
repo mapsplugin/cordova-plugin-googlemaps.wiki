@@ -20,6 +20,9 @@ Follow the instruction:
 $> keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
 ```
 - [Windows User](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-Windows#3-displaying-the-debug-certificate-fingerprint)
+```shell
+C:\test\HelloMap\platforms\android> keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -storepass android -keypass android
+```
 
 ##4. Have you registered your package name with the above sign correctly?
 ![img](https://cloud.githubusercontent.com/assets/167831/3547138/d1bd9d08-0891-11e4-80bd-2f500e5ff522.png)
