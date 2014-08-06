@@ -16,6 +16,9 @@ You need to register your SHA-1 fingerprint to Google APIs console.
 Follow the instruction:
 
 - [Mac User](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-Mac#3-only-for-android-displaying-the-debug-certificate-fingerprint)
+```bash
+$> keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
+```
 - [Windows User](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-Windows#3-displaying-the-debug-certificate-fingerprint)
 
 ##4. Have you registered your package name with the above sign correctly?
