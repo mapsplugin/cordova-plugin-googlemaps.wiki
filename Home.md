@@ -97,5 +97,10 @@ Welcome to the phonegap-googlemaps-plugin!
 ###Trouble Shooting
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
 
+###Debugging
+* [Debugging iOS PhoneGap Apps with Safari's Web Inspector](http://phonegap-tips.com/articles/debugging-ios-phonegap-apps-with-safaris-web-inspector.html)
+* [Debugging in PhoneGap ](https://github.com/phonegap/phonegap/wiki/Debugging-in-PhoneGap)
+* [Remote Debugging on Android with Chrome](https://developer.chrome.com/devtools/docs/remote-debugging)
+
 ###Session
 * [Silicon Valley Code Camp 2014](http://www.siliconvalley-codecamp.com/Session/2014/phonegap-androidios-google-maps-plugin)
