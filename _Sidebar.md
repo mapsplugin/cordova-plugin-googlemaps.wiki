@@ -9,9 +9,9 @@ Feel free to ask me on [the issues tracker](https://github.com/wf9a5m75/phonegap
 Or on [the official community](https://plus.google.com/u/0/communities/117427728522929652853) is also welcome!
 
 ### Please encourage this project.
-I put in plenty of time for this project. I appreciate if you donate some money for a beer.
+I put in plenty of time for this project.
+If you donate some amount, I will notify you when I test new feature, or reply your question as much as possible.
 Thank you for your encouragement to this project. 
-(By the way, I want to buy a new mac book pro)
 
 [![Donation with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=SQPLZJ672HJ9N&lc=US&item_name=Phonegap%2dGoogleMaps%2dPlugin&item_number=phonegap&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
