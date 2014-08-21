@@ -136,3 +136,7 @@ $> cordova run ios
 ![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map_ios.gif)
 
 In order to stop the app, [command] + [D]
+
+### What's next?
+There are many features! Check out the wiki page:
+https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki
