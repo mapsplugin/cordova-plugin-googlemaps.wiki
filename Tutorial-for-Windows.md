@@ -105,3 +105,7 @@ https://play.google.com/store/apps/details?id=com.google.android.gms
 
 For more detail, refer the stack overflow
 [Running Google Maps v2 on the Android emulator](http://stackoverflow.com/questions/14040185/running-google-maps-v2-on-the-android-emulator)
+
+### What's next?
+There are many features! Check out the wiki page:
+https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki
