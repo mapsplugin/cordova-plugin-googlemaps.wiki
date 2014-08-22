@@ -3,16 +3,25 @@ This plugin supports geocoding. You can convert address or landscape names to la
 In Android, this plugin uses Google Play Services feature, while in iOS this plugin uses iOS feature (not Google).
 ```js
 var request = {
-  'address': "Kyoto, Japan"
+  'address': $("#geocoder_input").val()
 };
 plugin.google.maps.Geocoder.geocode(request, function(results) {
   if (results.length) {
-    map.showDialog();
     var result = results[0];
     var position = result.position; 
     
     map.addMarker({
-      'position': position
+      'position': position,
+      'title':  JSON.stringify(result.position)
+    }, function(marker) {
+      
+      map.animateCamera({
+        'target': position,
+        'zoom': 17
+      }, function() {
+        marker.showInfoWindow();
+      });
+      
     });
   } else {
     alert("Not found");
