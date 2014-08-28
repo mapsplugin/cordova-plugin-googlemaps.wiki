@@ -96,6 +96,8 @@ C:\test\HelloMap> cordova run android
 
 ![demo](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map.gif)
 
+If you want to run this plugin on Android Emulator, please read this page.
+[Run on Android Emulator](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android-Emulator)
 
 ### If you get "map is null!" error...
 This issues occurs because Google Maps Android API v2 uses Google Play Services library which provides as isolated APK.
