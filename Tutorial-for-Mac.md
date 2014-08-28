@@ -123,6 +123,9 @@ $> cordova run android
 ```
 ![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
 
+If you want to run this plugin on Android Emulator, please read this page.
+[Run on Android Emulator](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android-Emulator)
+
 For iOS, you need to install Node.js modules once before running.
 ```bash
 $> npm -g install ios-sim ios-deploy
