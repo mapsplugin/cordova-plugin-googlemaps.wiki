@@ -273,3 +273,4 @@ setVisible(boolean) | void | If set false, the map is hidden.
 [refreshLayout()](./Map.refreshLayout()) | void | Force recalculate the map view location when the map is embedded.
 [toDataURL(Function)](./Map.toDataURL()) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
 [getVisibleRegion(Function)](./Map.getVisibleRegion()) | void | Get the latitude and longitude coordinates of the corner of the map as [LatLngBounds](./LatLngBounds).
+remove() | void | Destroy the map completely.
