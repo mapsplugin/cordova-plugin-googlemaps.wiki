@@ -100,7 +100,7 @@ Welcome to the phonegap-googlemaps-plugin!
 
 ###Trouble Shooting
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
-
+* [Error shooting: symbol(s) not found for architecture i386](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Error-shooting:-symbol(s)-not-found-for-architecture-i386)
 ###Debugging
 * [Debugging iOS PhoneGap Apps with Safari's Web Inspector](http://phonegap-tips.com/articles/debugging-ios-phonegap-apps-with-safaris-web-inspector.html)
 * [Debugging in PhoneGap ](https://github.com/phonegap/phonegap/wiki/Debugging-in-PhoneGap)
