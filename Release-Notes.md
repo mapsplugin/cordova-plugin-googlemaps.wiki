@@ -1,6 +1,10 @@
 I will update this change log with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
+## Version 1.1.5 - Aug 2014
+* Add [#169](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/169): Add `map.remove()` method to destroy the map completely.
+* Bug fix [#175](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/175): ios - No network crash
+
 ## Version 1.1.4 - Aug 2014
 * Add [#113](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/113): Error Handler for GPS "Cannot Detect Location" error
 * Add [#123](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/123): Add in ability to click on polygons #123
