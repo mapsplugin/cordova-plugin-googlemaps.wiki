@@ -21,23 +21,23 @@ The change log will list releases by date and will include any new features and 
 * Bug fix [#86](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/86): Marker infoWindow alignment inconsistency
 * Add [#105](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/105): Add [BaseClass](./BaseClass)
 * Bug fix [#112](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/112): can't access to camera.target
-* Change [#116](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/116): map.geocode() is deprecated. Use [Geocoder](./Geocoder).geocode() instead.
-* Bug fix [#119](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/119): marker.visible property does not work.
-* Add [#125](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/125): setVisible() for [GroundOverlay](./GroundOverlay)
-* Add [#126](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/126): setImage() for [GroundOverlay](./GroundOverlay)
-* Add [#127](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/127): Add setBounds() for [GroundOverlay](./GroundOverlay)
+* Change [#116](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/116): `map.geocode()` is deprecated. Use `[Geocoder](./Geocoder).geocode()` instead.
+* Bug fix [#119](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/119): `marker.visible` property does not work.
+* Add [#125](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/125): `setVisible()` for [GroundOverlay](./GroundOverlay)
+* Add [#126](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/126): `setImage()` for [GroundOverlay](./GroundOverlay)
+* Add [#127](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/127): Add `setBounds()` for [GroundOverlay](./GroundOverlay)
 * Add [#128](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/128): setOpacity() for [GroundOverlay](./GroundOverlay)
-* Bug fix [#129](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/129): The bearing option of [GroundOverlay](./GroundOverlay) does not effect in iOS
-* Add [#130](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/130): setBearing() for [GroundOverlay](./GroundOverlay)
-* Add: setFadeIn() for TileOverlay
+* Bug fix [#129](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/129): The `bearing` option of [GroundOverlay](./GroundOverlay) does not effect in iOS
+* Add [#130](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/130): `setBearing()` for [GroundOverlay](./GroundOverlay)
+* Add: `setFadeIn()` for TileOverlay
 
 ## Version 1.1.2 - Jun 2014
 * Add [#94](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/94): `zoom` property for the Map.setOptions, and add `Map.setAllGesturesEnabled(boolean)`
 * Bug fix [#95](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/95): iOS7 unsigned long type conversion fix
-* Bug fix [#102](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/102): polyline.setPoints() causes line to disappear
+* Bug fix [#102](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/102): `polyline.setPoints()` causes line to disappear
 
 ## Version 1.1.1 - May 2014 (bug fix)
-* Bug fix [#78](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/78): MY_LOCATION_BUTTON_CLICK does not fire on iOS
+* Bug fix [#78](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/78): `MY_LOCATION_BUTTON_CLICK` does not fire on iOS
 * Bug fix [#82](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/82): Marker click not triggered on iOS
 * Bug fix [#85](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/85): Info box snippets lose line-feed characters on Android
 * Bug fix [#87](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/87): Markers on Android without infoWindow contents still display an infoWindow on Android
@@ -56,10 +56,10 @@ The change log will list releases by date and will include any new features and 
 * Add [#59](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/59): Extend LatLngBounds and map.fitBounds()
 * Bug fix [#61](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/61): NSInvalidArgumentException in Geocoder.m
 * Bug fix [#64](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/64): com.google.android.gms.R$string
-* Bug fix [#66](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/66): map.geocode() callback fail
+* Bug fix [#66](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/66): `map.geocode()` callback fail
 * Bug fix [#67](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/67): Problem with installing plugin
 * Bug fix [#68](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/68): Different behaviors of Marker.setAnchor on Android and iOS
-* Bug fix [#69](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/69): Marker.setAnchor is broken on Android
+* Bug fix [#69](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/69): `Marker.setAnchor()` is broken on Android
 * Bug fix [#70](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/70): (Android) Can't parcel a recycled bitmap 
 * Add [LatLngBounds](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/LatLngBounds) class.
 * Change [Marker](./Marker): The `anchor` property is now `infoWindowAnchor`.
