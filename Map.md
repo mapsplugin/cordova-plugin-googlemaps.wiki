@@ -263,7 +263,7 @@ setIndoorEnabled(Boolean) | void  | Set true if you want to show the indoor map.
 setTrafficEnabled(Boolean) | void  | Set true if you want to show the traffic layer.
 setCompassEnabled(Boolean) | void  | Set true if you want to show the compass button.
 setAllGesturesEnabled(Boolean) | void  | Sets the preference for whether all gestures should be enabled or disabled.
-[getMyLocation(Function)](./Map.getMyLocation()) | void | The callback function will be involved with current your location as  [Location](./Location) data.
+[getMyLocation(Function, Function)](./Map.getMyLocation()) | void | The callback function will be involved with current your location as  [Location](./Location) data.
 [getCameraPosition(Function)](./Map.getCameraPosition()) | void | The callback function will be involved with current camera position as  [CameraPosition](./CameraPosition) data.
 addMarker(options) | [Marker](./Marker) | Add a marker on the map. See [Marker](./Marker) class
 addCircle(options) | [Circle](./Circle) | Add a circle on the map. See [Circle](./Circle) class.
