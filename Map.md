@@ -198,7 +198,7 @@ map.getCameraPosition(function(camera) {
 ###Get my location
 If you want to know where you are, just call **getMyLocation()** method.
 ```js
-map.getMyLocation(function(location) {
+var onSuccess = function(location) {
   var msg = ["Current your location:\n",
     "latitude:" + location.latLng.lat,
     "longitude:" + location.latLng.lng,
@@ -212,7 +212,12 @@ map.getMyLocation(function(location) {
   }, function(marker) {
     marker.showInfoWindow();
   });
-});
+};
+
+var onError = function(msg) {
+  alert("error: " + msg);
+};
+map.getMyLocation(onSuccess, onError);
 ```
 ![image](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMyLocation.png)
 
