@@ -9,6 +9,9 @@ If you get an error, feel free to ask me on the [official community](https://plu
 * [Debugging in PhoneGap ](https://github.com/phonegap/phonegap/wiki/Debugging-in-PhoneGap)
 * [Remote Debugging on Android with Chrome](https://developer.chrome.com/devtools/docs/remote-debugging)
 
+### Need more feature?
+[Requested Features & Fund Raising](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Requested-Features-&-Fund-Raising)
+
 ###Tips
 - Plugin
   * [How to detect the map dialog is closed?] (https://gist.github.com/wf9a5m75/10995158) 
