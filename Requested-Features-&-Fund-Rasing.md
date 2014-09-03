@@ -1,4 +1,5 @@
 Thank you for using PhoneGap-GoogleMaps-Plugin.
+
 As you may know, you can use this plugin into your project both free software or commercial software under the Apache License version 2.0.
 
 I put in plenty of time for this plugin.
