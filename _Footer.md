@@ -10,7 +10,7 @@ If you get an error, feel free to ask me on the [official community](https://plu
 * [Remote Debugging on Android with Chrome](https://developer.chrome.com/devtools/docs/remote-debugging)
 
 ### Need more feature?
-[Requested Features & Fund Raising](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Requested-Features-&-Fund-Raising)
+* [Requested Features & Fund Raising](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Requested-Features-&-Fund-Raising)
 
 ###Tips
 - Plugin
