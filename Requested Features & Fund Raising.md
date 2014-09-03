@@ -12,7 +12,9 @@ If you don't, please wait until the feature is released.
 
 Current list
 ----
-###[Add the marker cluster](https://www.bountysource.com/teams/phonegap-googlemaps-plugin/fundraiser) [![Bountysource](https://www.bountysource.com/badge/team?team_id=942&style=raised)](https://www.bountysource.com/teams/phonegap-googlemaps-plugin?utm_source=PhoneGap%20GoogleMaps%20Plugin&utm_medium=shield&utm_campaign=raised)
+###[Add the marker cluster](https://www.bountysource.com/teams/phonegap-googlemaps-plugin/fundraiser)
+[![Bountysource](https://www.bountysource.com/badge/team?team_id=942&style=raised)](https://www.bountysource.com/teams/phonegap-googlemaps-plugin?utm_source=PhoneGap%20GoogleMaps%20Plugin&utm_medium=shield&utm_campaign=raised) / $500
+
 Marker clustering is the technique for grouping some markers based on bounds.
 This reduces the marker on the map, and reduce the memory usage.
 
