@@ -11,4 +11,5 @@ If you don't, please wait until the feature is released.
 
 Current list
 ----
+<img src="https://googledrive.com/host/0B1ECfqTCcLE8SHVUX25xcmNIUTQ/marker_cluster.png" width="250">
 [Add the marker cluster](https://www.bountysource.com/teams/phonegap-googlemaps-plugin/fundraiser)
