@@ -8,7 +8,7 @@ Welcome to the phonegap-googlemaps-plugin!
   * [How different between JavaScritp API (web) and the mobile SDKs (native) ](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/How-different-between-JavaScritp-API-(web)-and-the-mobile-SDKs-(native))
   * [Why use this plugin?](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Why-use-this-plugin%3F)
   * [Java Objective C or JavaScript. Which one do you like?](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Java-Objective-C-or-JavaScript.-Which-one-do-you-like%3F)
-
+  * [Google Maps JS API v3 or this plugin?](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/184) (conversation from the issue list)
 * [Installation] (./Installation)
   * Automatic Installation
   * Tutorials
