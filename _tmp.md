@@ -47,7 +47,7 @@ Extract the zip file, then move the apache-ant-1.8.x directory to the "c:/Progra
 ---
 
 ###4.Set system environment variables
-
+You also need to setup the 
 
 ###
 After the installation, you need to add the environment variable **%JAVA_HOME%**.
