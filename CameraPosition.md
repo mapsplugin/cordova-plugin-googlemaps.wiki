@@ -1,7 +1,7 @@
 This class represents camera position.
 
 # CameraPosition Class Reference
-Property | Return value | Description
+Property | Type | Description
 ----|------|----
 target | [LatLng](./LatLng)<br>Array.&lt;LatLng&gt;<br>[LatLngBounds](./LatLngBounds) | The center location of the camera view.<br><img src="https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/target.gif">
 tilt | Number | View angle<br><img src="https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/tilt.gif">
