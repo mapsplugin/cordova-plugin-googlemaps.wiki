@@ -16,7 +16,7 @@ map.setOptions({
     'compass': true,
     'myLocationButton': true,
     'indoorPicker': true,
-    'zoom': true
+    'zoom': true  //Only for Android
   },
   'gestures': {
     'scroll': false,  //Disable scrolling
