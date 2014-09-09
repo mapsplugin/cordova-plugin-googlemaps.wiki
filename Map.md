@@ -26,7 +26,7 @@ var map = plugin.google.maps.Map.getMap({
     'compass': true,
     'myLocationButton': true,
     'indoorPicker': true,
-    'zoom': true
+    'zoom': true // Only for Android
   },
   'gestures': {
     'scroll': true,
