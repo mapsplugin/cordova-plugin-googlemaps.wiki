@@ -19,4 +19,8 @@ document.addEventListener("deviceready", function() {
     }
   });
 });
+
+function onMapInit(map) {
+  // The google map is available on this device.
+}
 ```
