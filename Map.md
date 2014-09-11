@@ -1,3 +1,5 @@
+* [Check the availability of the map](http://goo.gl/dvc8uw)
+
 ### Create a map
 First of all, you need to initialize the map plugin.
 Call the **getMap()** method of the Map class.
