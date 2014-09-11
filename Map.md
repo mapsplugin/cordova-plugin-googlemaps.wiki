@@ -1,4 +1,5 @@
 * [Check the availability of the map](http://goo.gl/dvc8uw)
+* [Implement the legal notice](http://goo.gl/Eq2c2p)
 
 ### Create a map
 First of all, you need to initialize the map plugin.
