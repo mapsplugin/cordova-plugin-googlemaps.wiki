@@ -10,14 +10,33 @@ This is requirement by [Google Maps Android API v2](https://developers.google.co
 
 ###code
 ```js
-var button = document.getElementById("button");
-button.addEventListener("click", function() {
+<style type="text/css">
+  #licenseView {
+    display: none;
+    height: 300px;
+    overflow: scroll;
+    background-color: #F0F0F0;
+    border: 1px solid gray;
+  }
+</style>
 
-  map.getLicenseInfo(function(txt) {
-    var div = document.getElementById("licenseView");
-    div.innerText = div;
-  });
+<b>Google Map</b>
+<button id="licenseBtn">Legal Notices</button>
+<div id="licenseView" ></div>
 
+<script type="text/javascript">
+function onDeviceReady(map) {
+  var button = document.getElementById("licenseBtn");
+  button.addEventListener("click", function() {
   
-});
+    map.getLicenseInfo(function(txt) {
+      console.log(txt);
+      var div = document.getElementById("licenseView");
+      div.innerText = txt;
+      div.style.display = "block";
+    });
+  
+  });
+}
+</script>
 ```
