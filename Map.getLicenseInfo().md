@@ -9,7 +9,7 @@ This is requirement by [Google Maps Android API v2](https://developers.google.co
 -----
 
 ###code
-```js
+```html
 <style type="text/css">
   #licenseView {
     display: none;
