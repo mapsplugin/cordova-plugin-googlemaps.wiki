@@ -29,10 +29,11 @@ function onDeviceReady(map) {
   var button = document.getElementById("licenseBtn");
   button.addEventListener("click", function() {
   
-    map.getLicenseInfo(function(txt) {
-      console.log(txt);
+    map.getLicenseInfo(function(txt, txt1) {
+      // Until v1.1.5, the plugin passes the text to txt1.
+      // As of v1.2.0, the plugin passes the text to txt.
       var div = document.getElementById("licenseView");
-      div.innerText = txt;
+      div.innerText = txt || txt1;
       div.style.display = "block";
     });
   
