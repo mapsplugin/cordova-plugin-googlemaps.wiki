@@ -11,3 +11,5 @@ This is required by [Google Maps Android API v2](https://developers.google.com/m
 
 How to implement to you app?
 Please read the [Map.getLicenseInfo()](http://goo.gl/Eq2c2p)
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/getLicenseInfo.png)
