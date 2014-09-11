@@ -40,3 +40,4 @@ function onDeviceReady(map) {
 }
 </script>
 ```
+![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/getLicenseInfo.png)
