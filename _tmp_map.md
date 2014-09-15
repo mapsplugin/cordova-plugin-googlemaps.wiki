@@ -38,9 +38,9 @@ It means the map and the browser are different view, the map is not rendered on 
 
 In order to put HTML contents on the map, the map places under the browser view.
 And HTML background color must be transparent (The plugin changes automatically).
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/mechanism.png)
-
 If you want to change the background color of your app, use `map.setBackgroundColor()`
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/mechanism.png)
 
 ----
 
