@@ -1,4 +1,3 @@
-* [Check the availability of the map](http://goo.gl/dvc8uw)
 * [Implement the legal notice](http://goo.gl/Eq2c2p)
 
 ### Create a map
@@ -18,77 +17,55 @@ document.addEventListener("deviceready", function() {
 });
 
 function onMapInit(map) {
-  // The map is shown in the map_canvas div tag.
 }
 ```
-----
 
-### Create a map with initialize options
-You can initialize the camera view when the map is initialized.
-This is useful when you want to show the specific location of the map.
-```js
-const GORYOKAKU_JAPAN = new plugin.google.maps.LatLng(41.796875,140.757007);
+![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
 
-var map = plugin.google.maps.Map.getMap({
-  'mapType': plugin.google.maps.MapTypeId.HYBRID,
-  'controls': {
-    'compass': true,
-    'myLocationButton': true,
-    'indoorPicker': true,
-    'zoom': true // Only for Android
-  },
-  'gestures': {
-    'scroll': true,
-    'tilt': true,
-    'rotate': true,
-    'zoom': true
-  },
-  'camera': {
-    'latLng': GORYOKAKU_JAPAN,
-    'tilt': 30,
-    'zoom': 15,
-    'bearing': 50
-  }
-});
-```
-![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map2.png)
+*Related pages*
+* [Create a map with initialize options](http://goo.gl/ZX2JtC)
+* [Check the availability of the map](http://goo.gl/dvc8uw)
+* [Show a map with full screen](http://goo.gl/LuKwqW)
 
 ----
 
-###Embed a map into a div tag
-You can also implement the map into your app design.
-Declare the container DOM (such as DIV), then specify it.
+###How does this map work?
+As of version 1.2.0, you can put any HTMLs on the map.
+You need to understand how this works.
+
+The map is native view, not JavaScript.
+It means the map and the browser are different view, the map is not rendered on the browser view, such as HTML.
+
+In order to put HTML contents on the map, the map places under the browser view.
+And HTML background color must be transparent (The plugin changes automatically).
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/mechanism.png)
+
+If you want to change the background color of your app, use `map.setBackgroundColor()`
+
+----
+
+###Put HTML elements on the map
+You can put any HTMLs on the map, such as button and input field.
 ```html
-<div id='map_canvas' style='width:300px;height:300px'></div>
+<div id="map_canvas">
+  <div id="searchBox">
+    <input type="text" id="query" size="30" />
+    <button id="searchBtn">Search</button>
+  </div>
+</div>
 ```
-```js
-var div = document.getElementById('map_canvas');
-var map = plugin.google.maps.Map.getMap(div);
-```
-![embed map](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/embed_map.gif)
+Example:
 
-#### _important_
-You must need to understand how to work this feature.
-The plugin does not watch any effects for the DOM element, such as CSS position changing, dead or alive.
-It means you can just tell the size and the position of the DOM element when you run `map.setDiv()`.
-If you want to change the position of the map with the DOM element,
-you need to call `map.refreshLayout()` (Don't too much).
+<img src="https://lh6.googleusercontent.com/J4rKZA661J6PJcrmNadOU5Yzvy1n5grnERNugIkEHmziz6j7uqu9xz4pb2UFWNlUR74x18z7ZDQJKqqJQhVcD1JNqmkXPcehSnZlp-iai22CmenRumt1p119fjRX5uxsKg" height="350">
 
-Also, the map draws in the native view over the HTML browser view.
-This means you can not overlay any HTMLs above the map.
+###Show a dialog on the map
+If you want to show a dialog on the map, such as jQuery UI dialog,
+you need to use `map.setClickable( false )` before display the dialog.
 
-#### _CSS transition_
-Many CSS frameworks loves CSS transition because it's easy and powerful.
-But W3C does not define the start event for CSS transition.
-It means the plugin can not detect when the CSS transition starts.
+Because the plugin watches **ONLY** under the map_canvas div, not others.
+That's why you need to call `map.setClickable( false )` before showing the dialog,
+and call `map.setClickable( true )` after closing the dialog.
 
-One of the common questions is `How to slide the map with CSS?`.
-This plugin does not watch the CSS positions and the above reason,
-you need to take care the map position by yourself.
-
-One solution is the hiding and showing.
-See more the detailed explain in the [#50](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/50)
-![issue #50](https://cloud.githubusercontent.com/assets/167831/2947196/87f03036-d9f3-11e3-84cb-712a703fc6de.gif)
 ----
 
 ###Listen events
