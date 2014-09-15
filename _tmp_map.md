@@ -39,7 +39,7 @@ It means the map and the browser are different view, the map is not rendered on 
 In order to put HTML contents on the map, the map places under the browser view.
 And HTML background color must be transparent (The plugin changes automatically).
 
-If you want to change the background color of your app, use `map.setBackgroundColor()`
+If you want to change the background color of your app, use [`map.setBackgroundColor()`](http://goo.gl/YH4CQ0)
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/mechanism.png)
 
@@ -263,6 +263,7 @@ addGroundOverlay(options) | [GroundOverlay](./GroundOverlay) | Add a ground over
 [setDiv(DOM node)](./Map.setDiv()) | void | Embed a map into the specified DOM node.
 setVisible(boolean) | void | If set false, the map is hidden.
 [setOptions(options)](./Map.setOptions()) | void | Set the attributions of the map
+[setBackgroundColor(String)](http://goo.gl/YH4CQ0) | void | Set the attributions of the map
 [clear()](./Map.clear()) | void | Remove all mark-ups, such as marker.
 [refreshLayout()](./Map.refreshLayout()) | void | Force recalculate the map view location when the map is embedded.
 [toDataURL(Function)](./Map.toDataURL()) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
