@@ -2,19 +2,25 @@
 * [Implement the legal notice](http://goo.gl/Eq2c2p)
 
 ### Create a map
-First of all, you need to initialize the map plugin.
-Call the **getMap()** method of the Map class.
-The map class raises `MAP_READY` event when the map is initialized.
-You can receive the event with either **addEventListener()** or **on()** method.
+First of all, you need to initialize the map **after the deviceready** event.
+[`plugin.google.maps.Map.getMap()`](Map.getMap()) is a static method.
+Since this plugin provides singleton map, if a map has not created, return the map, and if a map has created, return the same map instance.
+You can not create multiple maps currently.
 ```js
-var map = plugin.google.maps.Map.getMap();
-map.addEventListener(plugin.google.maps.event.MAP_READY, function(map) {
-  // The map is initialized, then show a map dialog
-  map.showDialog();
-});
-```
-![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/initialize_map1.png)
+document.addEventListener("deviceready", function() {
+  // Define a div tag with id="map_canvas"
+  var mapDiv = document.getElementById("map_canvas");
 
+  // Initialize the map plugin
+  var map = plugin.google.maps.Map.getMap(mapDiv);
+
+  map.on(plugin.google.maps.event.MAP_READY, onMapInit);
+});
+
+function onMapInit(map) {
+  // The map is shown in the map_canvas div tag.
+}
+```
 ----
 
 ### Create a map with initialize options
