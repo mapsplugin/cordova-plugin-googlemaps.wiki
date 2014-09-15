@@ -29,7 +29,7 @@ function onMapInit(map) {
 
 ----
 
-###How does this map work?
+###How does the plugin work?
 As of version 1.2.0, you can put any HTMLs on the map.
 You need to understand how this works.
 
@@ -47,6 +47,7 @@ If you want to change the background color of your app, use `map.setBackgroundCo
 
 ###Put HTML elements on the map
 You can put any HTMLs on the map, such as button and input field.
+The html elements under the map_canvas div, the plugin watches their position.
 ```html
 <div id="map_canvas">
   <div id="searchBox">
@@ -59,8 +60,9 @@ Example:
 
 <img src="https://lh6.googleusercontent.com/J4rKZA661J6PJcrmNadOU5Yzvy1n5grnERNugIkEHmziz6j7uqu9xz4pb2UFWNlUR74x18z7ZDQJKqqJQhVcD1JNqmkXPcehSnZlp-iai22CmenRumt1p119fjRX5uxsKg" height="350">
 
-###Show a dialog on the map
-If you want to show a dialog on the map, such as jQuery UI dialog,
+---
+###map.setClickable()
+If you want to show your HTML overlaying the map, such as dialog,
 you need to use `map.setClickable( false )` before display the dialog.
 
 Because the plugin watches **ONLY** under the map_canvas div, not others.
