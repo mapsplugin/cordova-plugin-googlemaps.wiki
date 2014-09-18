@@ -6,6 +6,8 @@ In this case, you can launch the external application.
 The launchNavigation method launches the Google Maps app.
 If Google Maps app is not available in iOS, Apple Maps app is launched.
 You can just pass `from` and `to` parameters.
+
+###Example1
 ```js
 plugin.google.maps.external.launchNavigation({
   "from": "Tokyo, Japan",
@@ -14,6 +16,48 @@ plugin.google.maps.external.launchNavigation({
 ```
 ![image](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/direction.gif)
 
+
+
+###Example2
+```js
+var yourLocation = null;
+map.getMyLocation(function(location) {
+  yourLocation = location.latLng;
+  
+  map.addMarker({
+    "position": yourLocation,
+    "title": "I am around here!"
+  }, function(marker) {
+    marker.showInfoWindow();
+  });
+  
+  map.moveCamera({
+    "target": yourLocation,
+    "zoom": 12
+  });
+});
+
+map.on(plugin.google.maps.event.MAP_CLICK, function(latLng) {
+  map.addMarker({
+    "position": latLng,
+    "title": "Destination"
+  }, function(marker) {
+    marker.showInfoWindow();
+    
+    setTimeout(function() {
+      
+      if (confirm("Do you want to go?")) {
+        plugin.google.maps.external.launchNavigation({
+          "from": yourLocation,
+          "to": latLng
+        });
+      }
+    }, 2000);
+  });
+});
+```
+
+![image](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.launchNavigation_b.gif)
 ***
 # Class Reference
 Method | Return value | Description
