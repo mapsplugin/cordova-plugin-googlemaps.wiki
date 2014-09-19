@@ -9,26 +9,21 @@ Available options are `mapType`, `controls`, `gestures`, and `camera`.
 
 ###Code
 ```js
-var GORYOKAKU_JAPAN = new plugin.google.maps.LatLng(41.796875,140.757007);
-map.setOptions({
-  'mapType': plugin.google.maps.MapTypeId.HYBRID,
-  'controls': {
-    'compass': true,
-    'myLocationButton': true,
-    'indoorPicker': true,
-    'zoom': true  //Only for Android
-  },
-  'gestures': {
-    'scroll': false,  //Disable scrolling
-    'tilt': false,    //Disable changing the tilt
-    'rotate': false,  //Disable changing the bearing
-    'zoom': false     //Disable changing the zoom
-  },
-  'camera': {
-    'latLng': GORYOKAKU_JAPAN,
-    'tilt': 30,
-    'zoom': 15,
-    'bearing': 50
-  }
+const GOOGLE = new plugin.google.maps.LatLng(37.422848, -122.085565);
+map.moveCamera({
+  'target': GOOGLE,
+  'tilt': 60,
+  'zoom': 18,
+  'bearing': 140
+});
+$(":checkbox").off();
+$(":checkbox").on("change", function() {
+  var optName = $(this).attr("id").replace("chk_", "");
+  var options = {
+    controls: {}
+  };
+  options.controls[optName] = $(this).is(":checked");
+  map.setOptions(options);
 });
 ```
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setOptions.gif)
