@@ -77,19 +77,29 @@ You may want to specify scale of the icon to emphasize the marker.
 You can specify the scale size to the marker's icon property using object literals.
 The icon object literal supports only "url" and "size" properties currently. 
 ```js
+var iconSize = {
+  width: 92,
+  height: 148
+};
 map.addMarker({
-  'position': GOOGLE_TOKYO,
-  'title': 'Google Tokyo!',
-  'icon': {
-    'url': 'www/images/google_tokyo_icon.png',
-    'size': {
-      'width': 74,
-      'height': 126
-    }
-  }
+  'position': latLng,
+  'icon': 'www/images/icon-yellow.png'
+}, function(marker) {
+  $("#iconPercent").off();
+  $("#iconPercent").change(function() {
+    var scale = $(this).val();
+    marker.setIcon({
+      'url': 'www/images/icon-yellow.png',
+      'size': {
+        width: Math.round(iconSize.width * scale),
+        height: Math.round(iconSize.height * scale)
+      }
+    });
+  });
+  
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker4.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker.setIcon.gif)
 
 ###Text Styling
 As of version 1.1.3, the infoWindow displays the text with left-align by default both on Android and iOS.
