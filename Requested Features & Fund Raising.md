@@ -18,5 +18,6 @@ Current list
 Marker clustering is the technique for grouping some markers based on bounds.
 This reduces the marker on the map, and reduce the memory usage.
 
+** The development will start AFTER the fund raising period is closed.**
 <img src="https://googledrive.com/host/0B1ECfqTCcLE8SHVUX25xcmNIUTQ/marker_cluster.png" width="250">
 
