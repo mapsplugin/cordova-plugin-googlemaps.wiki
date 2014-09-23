@@ -7,6 +7,6 @@ This polygon can be a trapezoid instead of a rectangle, because a camera can hav
 ###Code
 ```js
 map.getVisibleRegion(function(latLngBounds) {
-  alert(latLngBounds.northeast.toUrlValue() + ", " + latLngBounds.southeast.toUrlValue()); 
+  alert(latLngBounds.northeast.toUrlValue() + ", " + latLngBounds.southwest.toUrlValue()); 
 });
 ```
