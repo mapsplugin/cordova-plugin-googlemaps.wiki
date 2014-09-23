@@ -1,7 +1,6 @@
 If you want to know the coordinates are in the bounds,
 [LatLngBounds](./LatLngBounds).contains() method returns the value as boolean.
 
-###Usage
 Method | Return value | Description
 ----|------|----
 contains([LatLng](./LatLng)) | Boolean | Returns `true` if the given lat/lng is in this bounds.
