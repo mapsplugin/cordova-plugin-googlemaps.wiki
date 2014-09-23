@@ -2,17 +2,17 @@ I will update this change log with each new release of the phonegap-googlemaps-p
 The change log will list releases by date and will include any new features and bug fixes.
 
 ## Version 1.2.1 - Sep 2014
-* Add : `map.setDebuggable()` to confirm the touchable regions
+* Add : [map.setDebuggable()](./Map#mapsetdebuggable) to confirm the touchable regions
 * But fix: touchable regions are wrong.
 
 ## Version 1.2.0 - Sep 2014
-* Add : HTML on the map
+* Add : [HTML on the map](./Map#put-html-elements-on-the-map)
 * Add [#178](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/178): Passing Custom Variables to a Marker?
-* Add [#174](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/174): `marker.setDisableAutoPan()`, and `disableAutoPan` option for map.addMarker()
-* Add : `map.setClickable()` 
+* Add [#174](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/174): `marker.setDisableAutoPan()`, and [disableAutoPan](./Marker#disable-auto-pan) option for map.addMarker()
+* Add : [map.setClickable()](./Map#mapsetclickable)
 * Add : `map.fromLatLngToPoint()` and `map.fromPointToLatLng()`
-* Add : `map.setBackgroundColor()`, and `backgroundColor` option for `map.getMap()` and `map.setOptions()`
-* Add : `enableHighAccuracy` option for `map.getMyLocation()` to attempt to get your location with highest accuracy. 
+* Add : [map.setBackgroundColor()](./Map.setBackgroundColor()), and `backgroundColor` option for [map.getMap()](./Map.getMap()) and [map.setOptions()](./Map.setOptions())
+* Add : `enableHighAccuracy` option for [map.getMyLocation()](./Map.getMyLocation()) to attempt to get your location with highest accuracy. 
 * Change [#158](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/158): Replace LocationClient with FusedLocationProviderApi 
 * Add : [map.setPadding()](./Map.setPadding()) to define a visible region on the map.
 * Bug fix: [LatLngBounds](./LatLngBounds).getCenter() returns wrong coordinates when the bounds contain the international date line.
