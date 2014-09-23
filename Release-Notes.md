@@ -14,7 +14,7 @@ The change log will list releases by date and will include any new features and 
 * Add : `map.setBackgroundColor()`, and `backgroundColor` option for `map.getMap()` and `map.setOptions()`
 * Add : `enableHighAccuracy` option for `map.getMyLocation()` to attempt to get your location with highest accuracy. 
 * Change [#158](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/158): Replace LocationClient with FusedLocationProviderApi 
-* Add : `map.setPadding()` to define a visible region on the map.
+* Add : [map.setPadding()](./Map.setPadding()) to define a visible region on the map.
 * Bug fix: [LatLngBounds](./LatLngBounds).getCenter() returns wrong coordinates when the bounds contain the international date line.
 * Bug fix: [map.getLicenseInfo()](./Map.getLicenseInfo()) returns always null
 * Bug fix: [map.clear()](./Map) not working
