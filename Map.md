@@ -64,6 +64,7 @@ Example:
 ---
 ###map.setDebuggable()
 `map.setDebuggable( true )` allows you to confirm where is the clickable regions visually.
+
 ![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setDebuggable.gif)
 
 ---
