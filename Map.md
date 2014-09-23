@@ -68,12 +68,12 @@ Example:
 
 ---
 ###map.setClickable()
-If you want to show your HTML overlaying the map, such as dialog,
-you need to use `map.setClickable( false )` before display the dialog.
+If you want to show your HTML above the map, such as sidebar,
+you need to use `map.setClickable( false )` before showing it.
 
 Because the plugin watches **ONLY** under the map_canvas div, not others.
-That's why you need to call `map.setClickable( false )` before showing the dialog,
-and call `map.setClickable( true )` after closing the dialog.
+That's why you need to call `map.setClickable( false )` to be clickable the HTML (sidebar),
+then call `map.setClickable( true )` after closing.
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/sidebar.gif)
 ----
