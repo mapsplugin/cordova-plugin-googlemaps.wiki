@@ -2,7 +2,8 @@ I will update this change log with each new release of the phonegap-googlemaps-p
 The change log will list releases by date and will include any new features and bug fixes.
 
 ## Version 1.2.0 - Sep 2014
-Many things are changed. Please wait for a while.
+* Add : HTML on the map
+* 
 
 ## Version 1.1.5 - Aug 2014
 * Add [#169](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/169): Add `map.remove()` method to destroy the map completely.
