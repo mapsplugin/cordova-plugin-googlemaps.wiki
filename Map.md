@@ -228,18 +228,8 @@ map.getVisibleRegion(function(latLngBounds) {
 });
 ```
 
-----
-
-###Detect in the bounds or not
-If you want to know the coordinate is in the region, use `contains` method of the [LatLngBounds](./LatLngBounds).
-The [LatLngBounds](./LatLngBounds) object returns only with the `map.getVisibleRegion()` currently.
-```js
-map.getVisibleRegion(function(latLngBounds) {
-  var point = new plugin.google.maps.LatLng(0, 0);
-  var isContained = latLngBounds.contains(point);
-  alert(point.toUrlValue() + " is" + (isContained ? " " : " not ") + " contained in this bounds.");
-});
-```
+Related pages:
+* [LatLngBounds.contains()](./LatLngBounds.contains()) : Detects the given coordinates are in the bounds or not.
 
 ***
 #Map Class Reference
