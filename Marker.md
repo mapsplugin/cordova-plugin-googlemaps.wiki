@@ -294,6 +294,14 @@ map.addMarker({
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_flat.gif)
 
+###Disable auto pan
+You can disable auto panning when the marker is clicked.
+```js
+marker.addMarker({
+  disableAutoPan: true
+});
+```
+![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker.setDisableAutoPan.gif)
 
 ***
 # Marker Class Reference
