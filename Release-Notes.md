@@ -1,9 +1,19 @@
 I will update this change log with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
+## Version 1.2.1 - Sep 2014
+* Add : `map.setDebuggable()` to confirm the touchable regions
+* But fix: touchable regions are wrong.
+
 ## Version 1.2.0 - Sep 2014
 * Add : HTML on the map
 * Add [#178](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/178): Passing Custom Variables to a Marker?
+* Add [#174](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/174): `marker.setDisableAutoPan()`, and `disableAutoPan` option for map.addMarker()
+* Add : `map.setClickable()` 
+* Add : `map.fromLatLngToPoint()` and `map.fromPointToLatLng()`
+* Add : `map.setBackgroundColor()`, and `backgroundColor` for `map.getMap()` and `map.setOptions()`
+* Add : `enableHighAccuracy` option for `map.getMyLocation()` to attempt to get your location with highest accuracy. 
+* Change [#158](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/158): Replace LocationClient with FusedLocationProviderApi 
 
 ## Version 1.1.5 - Aug 2014
 * Add [#169](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/169): Add `map.remove()` method to destroy the map completely.
