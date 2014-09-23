@@ -263,6 +263,7 @@ addGroundOverlay(options) | [GroundOverlay](./GroundOverlay) | Add a ground over
 setVisible(boolean) | void | If set false, the map is hidden.
 [setOptions(options)](./Map.setOptions()) | void | Set the attributions of the map
 [setBackgroundColor(String)](http://goo.gl/YH4CQ0) | void | Set the attributions of the map
+[setPadding(top?:number, right?:number, bottom?:number, left?:number)](./Map.setPadding()) | void | Adjust the map padding
 [clear()](./Map.clear()) | void | Remove all mark-ups, such as marker.
 [refreshLayout()](./Map.refreshLayout()) | void | Force recalculate the map view location when the map is embedded.
 fromLatLngToPoint([LatLng](./LatLng)) | [x, y] | Converts latitude, longitude to pixels from left-top.
