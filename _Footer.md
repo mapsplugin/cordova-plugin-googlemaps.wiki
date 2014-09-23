@@ -3,6 +3,7 @@ If you get an error, feel free to ask me on the [official community](https://plu
 ###Trouble Shooting
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
 * [Error shooting: symbol(s) not found for architecture i386](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Error-shooting:-symbol(s)-not-found-for-architecture-i386)
+* [Problem with OnsenUI (maybe ionic too)](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/199#issuecomment-56475636)
 
 ###Debugging
 * [Debugging iOS PhoneGap Apps with Safari's Web Inspector](http://phonegap-tips.com/articles/debugging-ios-phonegap-apps-with-safaris-web-inspector.html)
