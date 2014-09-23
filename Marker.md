@@ -46,6 +46,20 @@ map.addMarker({
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker1.gif)
 
+###Add your data, and hold them
+You can set your data with other options, such as marker name.
+Because Marker class inherit [BaseClass](./BaseClass).
+BaseClass has `set()` and `get()` methods, thus, Marker also has `set()` and `get()`
+```js
+const GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
+map.addMarker({
+  'position': GOOGLE,
+  'myMsg': 'Hello'
+}, function(marker) {
+  alert(marker.get("myMsg"));
+});
+```
+
 ###callback
 The **map.addMarker()** method takes a callback function as the second argument.
 The callback function is involved when the marker is created on the map.
