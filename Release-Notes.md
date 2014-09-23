@@ -3,7 +3,7 @@ The change log will list releases by date and will include any new features and 
 
 ## Version 1.2.0 - Sep 2014
 * Add : HTML on the map
-* 
+* Add [#178](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/178): Passing Custom Variables to a Marker?
 
 ## Version 1.1.5 - Aug 2014
 * Add [#169](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/169): Add `map.remove()` method to destroy the map completely.
