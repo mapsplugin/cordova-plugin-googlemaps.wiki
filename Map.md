@@ -62,6 +62,11 @@ Example:
 <img src="https://lh6.googleusercontent.com/J4rKZA661J6PJcrmNadOU5Yzvy1n5grnERNugIkEHmziz6j7uqu9xz4pb2UFWNlUR74x18z7ZDQJKqqJQhVcD1JNqmkXPcehSnZlp-iai22CmenRumt1p119fjRX5uxsKg" height="350">
 
 ---
+###map.setDebuggable()
+`map.setDebuggable( true )` allows you to confirm where is the clickable regions visually.
+
+
+---
 ###map.setClickable()
 If you want to show your HTML overlaying the map, such as dialog,
 you need to use `map.setClickable( false )` before display the dialog.
@@ -70,6 +75,7 @@ Because the plugin watches **ONLY** under the map_canvas div, not others.
 That's why you need to call `map.setClickable( false )` before showing the dialog,
 and call `map.setClickable( true )` after closing the dialog.
 
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/sidebar.gif)
 ----
 
 ###Listen events
