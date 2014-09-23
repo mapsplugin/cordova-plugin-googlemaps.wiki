@@ -4,7 +4,7 @@ This is useful when you want to show the specific location of the map.
 
 Also you can change the camera view and the UIs.
 This is useful when you want to show the specific location of the map.
-Available options are `mapType`, `controls`, `gestures`, and `camera`.
+Available options are `mapType`, `controls`, `gestures`, `camera`, and `backgroundColor`.
 
 
 ```js
