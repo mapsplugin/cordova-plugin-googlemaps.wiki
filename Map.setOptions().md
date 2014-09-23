@@ -10,7 +10,7 @@ Available options are `mapType`, `controls`, `gestures`, `camera`, and `backgrou
 ```js
 const GORYOKAKU_JAPAN = new plugin.google.maps.LatLng(41.796875,140.757007);
 
-var map = plugin.google.maps.Map.getMap({
+map.setOptions({
   'backgroundColor': 'white',
   'mapType': plugin.google.maps.MapTypeId.HYBRID,
   'controls': {
