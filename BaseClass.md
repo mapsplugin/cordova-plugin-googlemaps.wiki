@@ -2,7 +2,8 @@ The BaseClass constructor is guaranteed to be an empty function, and so you may 
 
 [Map](./Map), [Marker](./Marker), [Circle](./Circle), [Polyline](./Polyline), [Polygon](./Polygon), [Tile Overlay](./TileOverlay), [Ground Overlay](./GroundOverlay) and [Kml Overlay](./KmlOverlay) classes inherit BaseClass.
 
-###Example
+###Create your class that inherited BaseClass
+
 First, create MyClass inherited BaseClass.
 ```js
 var MyClass = function() {
@@ -27,6 +28,8 @@ button.addEventListener("click", function() {
   myObject.trigger("BUTTON_CLICK", button.id);
 });
 ```
+
+***
 
 ### addEventListener() and removeEventListener()
 In order to watch an event, you need to add an event listener.
@@ -54,7 +57,9 @@ Or, if you want to remove all event listeners, you can omit the parameters.
 map.removeEventListener();
 ```
 
-**on()** and **off()** are the same as **addEventListener()** and **removeEventListener()**.
+`on()` and `off()` are the same as `addEventListener()` and `removeEventListener()`.
+
+***
 
 ### trigger()
 You can dispatch your event with your data.
@@ -70,6 +75,7 @@ map.on("my event", onMyEvent);
 map.trigger("my event", "Hello", "World");
 ```
 
+***
 
 ### set() and get()
 You can set your value for own purpose using `set()` method.
@@ -81,6 +87,8 @@ Then you can get the value.
 ```js
 alert(map.get("message"));
 ```
+
+***
 
 ### `_changed` event
 `(property name)_changed` event occurs when the value is changed for the property name.
