@@ -77,3 +77,5 @@ set(key:string, value:*) | void | Sets a value.
 removeEventListener(eventName?:string, callback?:function) | void | Remove the event listener. If you omit both parameters, all event listeners that added to the object are removed.
 on(eventName:string, handler:Function) | void | Alias of addListener.
 off(eventName?:string, callback?:function) | void | Alias of removeEventListener.
+empty() | void | Clear all stored values
+
