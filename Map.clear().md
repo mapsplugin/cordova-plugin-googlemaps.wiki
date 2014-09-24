@@ -34,3 +34,5 @@ $("#clearBtn").click(function() {
   map.trigger("test");
 });
 ```
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.clear().gif)
