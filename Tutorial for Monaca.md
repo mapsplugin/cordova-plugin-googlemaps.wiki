@@ -27,4 +27,4 @@ Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Pl
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/menu-cordova-plugin.png)
 
 Then import the zip files.
-
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
