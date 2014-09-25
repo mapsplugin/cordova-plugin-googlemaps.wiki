@@ -5,7 +5,7 @@ Since the map view places under the HTML, the background color of HTML (browser 
 In order to change the background color of your app, use this method.
 You can specify the color with HTML colors, such as #FFFF00, "red", rgba(255, 0, 0, 0.5), hsv(100, 100, 10)
 
-**Note that v1.2.0 and v1.2.1 does not work this method because of bug. Sorry for inconvenience.** 
+**Note that v1.2.0 and v1.2.1 does not work this method on Android, because of bug. Sorry for inconvenience.** 
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setBackgroundColor.png)
 
