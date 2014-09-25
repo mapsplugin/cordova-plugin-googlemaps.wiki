@@ -5,8 +5,31 @@ Since the map view places under the HTML, the background color of HTML (browser 
 In order to change the background color of your app, use this method.
 You can specify the color with HTML colors, such as #FFFF00, "red", rgba(255, 0, 0, 0.5), hsv(100, 100, 10)
 
-###Code
+**Note that v1.2.0 and v1.2.1 does not work this method because of bug. Sorry for inconvenience.** 
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setBackgroundColor.png)
+
+###Example
 ```js
-map.setBackgroundColor("red");
+document.addEventListener('deviceready', function() {
+  var map = plugin.google.maps.Map.getMap($("#map_canvas")[0], {
+    'backgroundColor': 'red'
+  });
+
+  var select = document.getElementById("color");
+  select.addEventListener("change", function() {
+    map.setBackgroundColor(this.value);
+  });
+});
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setBackgroundColor.png)
+
+```html
+<select id="color">
+  <option value="red">Red</option>
+  <option value="#00FF00">#00FF00</option>
+  <option value="rgba(0, 0, 255, 0.5)">rgba(0, 0, 255, 0.5)</option>
+</select>
+<div id="map_canvas" style="width:50%;height:50%;margin:10%"></div>
+```
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/background.gif)
