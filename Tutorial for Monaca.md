@@ -21,6 +21,10 @@ Download this plugin and the dependenced plugins from Github.
 * iOS
   * [googlemaps-ios-sdk-for-phonegap.zip](https://github.com/wf9a5m75/googlemaps-ios-sdk-for-phonegap/archive/master.zip)
 
-###4. Extract them, then upload to the monaca
+###4. Import the zip files to the monaca
 Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Plugin...`
+
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/menu-cordova-plugin.png)
+
+Then import the zip files.
+
