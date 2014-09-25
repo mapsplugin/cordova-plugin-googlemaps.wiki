@@ -32,7 +32,7 @@ $> echo $JAVA_HOME
 /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
 
 $> cordova -v
-3.4.0-0.1.3
+3.6.3-0.2.13
 ```
 
 Also you should install the latest versions.
