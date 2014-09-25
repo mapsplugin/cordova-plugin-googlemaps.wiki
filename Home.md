@@ -96,7 +96,6 @@ Welcome to the phonegap-googlemaps-plugin!
   * [Categorize your markers](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Categorize-your-markers)
   * [Run on Android Emulator](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android-Emulator)
 - Android
-  * [Could not find class com.google.android.gms.location.internal.ParcelableGeofence](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android:-Could-not-find-class-com.google.android.gms.location.internal.ParcelableGeofence)
   * [Obtain your SHA 1 fingerprint from your keystore](./Obtain-your-SHA-1-fingerprint-from-your-keystore)
 
 ###Trouble Shooting
