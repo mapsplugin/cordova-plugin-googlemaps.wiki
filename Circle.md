@@ -15,6 +15,7 @@ visible | Boolean | Set false if you want to hide.
 zIndex | Number | Specify the zIndex.
 
 ```js
+const GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
 map.addCircle({
   'center': GOOGLE,
   'radius': 300,
@@ -32,6 +33,7 @@ The **map.addCircle()** method takes a callback function as the second argument.
 The callback function is involved when the circle is created on the map.
 You can get the instance of the circle from the argument of the callback function.
 ```js
+const GOOGLE = new plugin.google.maps.LatLng(37.422858, -122.085065);
 map.addCircle({
   'center': GOOGLE,
   'radius': 300,
