@@ -1,7 +1,8 @@
 Force recalculate the map view location when the map is embedded.
+Also updates the touchable regions internally.
 
-###Description
-Adjust the embedded map position of the web view.
+So when you update the children size inside the map div, you should call this method.
+
 
 ###Code (with jQuery Mobile)
 ```js
