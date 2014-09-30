@@ -79,7 +79,7 @@ In the most basic case, an icon can simply indicate an image to use instead of t
 ```js
 map.addMarker({
   'position': GOOGLE_TOKYO,
-  'title': 'Google Tokyo!'
+  'title': 'Google Tokyo!',
   'icon': 'www/images/google_tokyo_icon.png'
 });
 ```
