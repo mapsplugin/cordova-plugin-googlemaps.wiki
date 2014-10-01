@@ -49,7 +49,7 @@ Go to the page from the menu `Configs > iOS Build Settings...`
 
 
 ###7. Register your app package name and SHA-1 signature
-Visit to [Google APIs Console](https://code.google.com/apis/console), then turn on *Google Maps Android API v2* and *Google Maps SDK for iOS*.
+Visit to [Google APIs Console](https://code.google.com/apis/console), then turn on **Google Maps Android API v2** and **Google Maps SDK for iOS**.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
 
 ###8. Edit the plugin.xml
@@ -92,3 +92,14 @@ You need to modify the below points:
 ```
 
 ###10. Build your app
+Finally build your app. **The plugins are installed when you build your app ONLY!**
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build.png)
+
+Select the `Debug build`, then click the [Next] button.
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_panel.png)
+
+After the building, you can install or download the APK.
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_complete.png)
