@@ -27,6 +27,7 @@ Thank you for your encouragement to this project.
     * [Tutorial for Windows](./Tutorial-for-Windows)
     * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
     * [PhoneGap Usage](./Phonegap-Usage)
+    * [Tutorial for Monaca (Cloud building service)](./Tutorial-for-Monaca)
 * [Map](./Map)
 * [Marker](./Marker)
 * [Circle](./Circle)
