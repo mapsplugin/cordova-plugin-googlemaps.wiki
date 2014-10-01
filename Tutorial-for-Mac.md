@@ -63,8 +63,6 @@ keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -sto
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
 * Register your project
 * Turn on **Google Maps Android API v2**
-![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_console.png)
-
 * Go to **API Access** page.
 * Click [Create New Android Key] button
 * In the resulting dialog, enter the SHA-1 fingerprint, then a semicolon, then your application's package name.
