@@ -107,7 +107,7 @@ Thus, you need to select **Release Build** at this time.
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build.png)
 
-Select the `Debug build`, then click the [Next] button.
+Select the `Release build` (**Don't use the Debug build**), then click the [Next] button.
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_panel.png)
 
