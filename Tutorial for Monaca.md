@@ -114,3 +114,6 @@ Select the `Release build` (**Don't use the Debug build**), then click the [Next
 After the building, you can install or download the APK.
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_complete.png)
+
+Finally you can see the map on your Android device.
+![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
