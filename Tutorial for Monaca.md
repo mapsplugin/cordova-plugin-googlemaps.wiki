@@ -29,9 +29,23 @@ Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Pl
 Then import the zip files.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
 
-###5. Download the KeyStore file (Changing now)
+###5. Import or generate your KeyStore file
+Monaca provides a default KeyStore, but the builded debug app does not use the default KeyStore for a wonder.
+Then you will get a blank map.
 
-Export the KeyStore file from the menu `Config > Android KeyStore Settings...`
+In order to prevent the error, I recommend you import your KeyStore file or generate a new KeyStore file.
+
+I explain how to generate a new KeyStore.
+
+**(1) Clear the default key**
+Open the Android Build page from the menu  `Config > Android KeyStore Settings...`.
+Then click the [Clear and Generate New...] button.
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/clear_the_default_keystore.png)
+
+**(2) Enter the KeyStore information**
+
+**(3) Export the KeyStore**
+Export the KeyStore 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/export_signature.png)
 
 Open your Terminal software or Command prompt, then type the below:
