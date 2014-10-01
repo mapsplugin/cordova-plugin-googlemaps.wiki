@@ -42,7 +42,7 @@ Export the KeyStore to obtain the SHA-1 fingerprint.
 
 Open your Terminal software or Command prompt, then type the below:
 ```bash
-keytool -list -v -keystore (KeyStore file) -alias androiddebugkey -storepass android -keypass android
+keytool -list -v -keystore (KeyStore file) -alias android -storepass android -keypass android
 ```
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/android_keystore.png)
 
@@ -99,6 +99,11 @@ You need to modify the below points:
 
 ###10. Build your app
 Finally build your app. **The plugins are installed when you build your app ONLY!**
+
+And one more trap.
+Monaca uses the imported KeyStore only for **Release Build**.
+
+Thus, you need to select **Release Build** at this time.
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build.png)
 
