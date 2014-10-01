@@ -29,7 +29,7 @@ Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Pl
 Then import the zip files.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
 
-###5. Download the KeyStore file
+###5. Download the KeyStore file (Changing now)
 
 Export the KeyStore file from the menu `Config > Android KeyStore Settings...`
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/export_signature.png)
