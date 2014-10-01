@@ -44,6 +44,7 @@ keytool -list -v -keystore (KeyStore file) -alias android -storepass android -ke
 
 In order to install your app on iOS, you need to upload the certification files.
 Go to the page from the menu `Configs > iOS Build Settings...`
+
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/ios_certificate.png)
 
 
@@ -52,5 +53,11 @@ Visit to [Google APIs Console](https://code.google.com/apis/console), then turn 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
 
 ###8. Edit the plugin.xml
+In order to install the plugin with API keys, you need to modify the `plugin.xml` of this plugin.
+You need to modify the below points:
+* Remove `<preference name="API_KEY_FOR_ANDROID" />`
+* Replace `$API_KEY_FOR_ANDROID` with your Google APIs key (Obtained at step 7)
+* Remove `<preference name="API_KEY_FOR_IOS" />`
+* Replace `$API_KEY_FOR_IOS` with your Google APIs key (Obtained at step 7)
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_xml.png)
