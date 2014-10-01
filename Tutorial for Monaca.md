@@ -111,7 +111,7 @@ Select the `Release build` (**Don't use the Debug build**), then click the [Next
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_panel.png)
 
-After the building, you can install or download the APK.
+After the building, you can install the APK.
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_complete.png)
 
