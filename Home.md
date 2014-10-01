@@ -15,6 +15,7 @@ Welcome to the phonegap-googlemaps-plugin!
     * [Tutorial for Windows](./Tutorial-for-Windows)
     * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
     * [PhoneGap Usage](./Phonegap-Usage)
+    * [Tutorial for Monaca (Cloud building service)](./Tutorial-for-Monaca)
   * Upgrade
     * [How to update the plugin?](./How-to-upgrade-the-plugin%3F)
     * [How to upgrade the Google Maps SDK for iOS to the latest version?](./How-to-upgrade-the-Google-Maps-SDK-for-iOS-to-the-latest-version%3F)
