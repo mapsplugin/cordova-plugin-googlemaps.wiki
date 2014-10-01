@@ -63,13 +63,13 @@ keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -sto
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
 * Register your project
 * Turn on **Google Maps Android API v2**
-![](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_win/step5.gif)
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_console.png)
 
 * Go to **API Access** page.
 * Click [Create New Android Key] button
 * In the resulting dialog, enter the SHA-1 fingerprint, then a semicolon, then your application's package name.
 * Write down the API Key
-See [the official document: Get an Android certificate and the Google Maps API key](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
+See [the official document: Get an Android certificate and the Google Maps API key]
 
 ###4b. Obtain the Google Maps API Key for iOS
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
@@ -79,7 +79,10 @@ See [the official document: Get an Android certificate and the Google Maps API k
 * Enter one or more bundle identifiers as listed in your application's .plist file(com.example.myapp)
 * Write down the API Key
 See [the official document: Obtaining an API Key](https://developers.google.com/maps/documentation/ios/start#obtaining_an_api_key)
-![img](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step5.gif)
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_console.png)
+
+![img](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
 
 ###5. Install this plugin
 ```bash
