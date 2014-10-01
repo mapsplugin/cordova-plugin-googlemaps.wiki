@@ -56,8 +56,8 @@ Visit to [Google APIs Console](https://code.google.com/apis/console), then turn 
 In order to install the plugin with API keys, you need to modify the `plugin.xml` of this plugin.
 You need to modify the below points:
 * Remove `<preference name="API_KEY_FOR_ANDROID" />`
-* Replace `$API_KEY_FOR_ANDROID` with your Google APIs key (Obtained at step 7)
+* Replace `$API_KEY_FOR_ANDROID` with your Google APIs key
 * Remove `<preference name="API_KEY_FOR_IOS" />`
-* Replace `$API_KEY_FOR_IOS` with your Google APIs key (Obtained at step 7)
+* Replace `$API_KEY_FOR_IOS` with your Google APIs key
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_xml.png)
