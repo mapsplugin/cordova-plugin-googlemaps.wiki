@@ -61,3 +61,34 @@ You need to modify the below points:
 * Replace `$API_KEY_FOR_IOS` with your Google APIs key
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_xml.png)
+
+###9. Change the www/index.html
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <script type="text/javascript" src="cordova.js"></script>
+    <script type="text/javascript">
+    var map;
+    document.addEventListener("deviceready", function() {
+      var button = document.getElementById("button");
+      button.addEventListener("click", onBtnClicked, false);
+
+      var div = document.getElementById("map_canvas");
+      map = plugin.google.maps.Map.getMap(div);
+    }, false);
+    function onBtnClicked() {
+      map.showDialog();
+    }
+    </script>
+  </head>
+  <body>
+    <h3>PhoneGap-GoogleMaps-Plugin</h3>
+    <div style="width:100%;height:400px" id="map_canvas"></div>
+    <button id="button">Full Screen</button>
+  </body>
+</html>
+```
+
+###10. Build your app
