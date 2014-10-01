@@ -5,10 +5,12 @@ This page explains how to build your app with this plugin on [Monaca](http://mon
 In order to use this plugin, you need to apply to the [**professional plan**](https://monaca.mobi/en/pricing).
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plan.png)
 
+---
 ###2. Add a project
 Create a new project. For the test I selected the Minimum Template.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/addProject.png)
 
+---
 ###3. Download the plugins
 Download this plugin and the dependenced plugins from Github.
 
@@ -21,6 +23,7 @@ Download this plugin and the dependenced plugins from Github.
 * iOS
   * [googlemaps-ios-sdk-for-phonegap.zip](https://github.com/wf9a5m75/googlemaps-ios-sdk-for-phonegap/archive/master.zip)
 
+---
 ###4. Import the zip files to the monaca
 Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Plugin...`
 
@@ -29,6 +32,7 @@ Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Pl
 Then import the zip files.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
 
+---
 ###5. Download the KeyStore file
 
 Export the KeyStore file from the menu `Config > Android KeyStore Settings...`
@@ -40,13 +44,16 @@ keytool -list -v -keystore (KeyStore file) -alias android -storepass android -ke
 ```
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/android_keystore.png)
 
+---
 ###6. Upload the Developer and Distribution Certifications
 
 In order to install your app on iOS, you need to upload the certification files.
 Go to the page from the menu `Configs > iOS Build Settings...`
+
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/ios_certificate.png)
 
-
+---
 ###7. Register your app package name and SHA-1 signature
 Visit to [Google APIs Console](https://code.google.com/apis/console), then turn on *Google Maps Android API v2* and *Google Maps SDK for iOS*.
 
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_console.png)
