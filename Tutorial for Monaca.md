@@ -38,19 +38,26 @@ In order to prevent the error, I recommend you import your KeyStore file or gene
 I explain how to generate a new KeyStore.
 
 **(1) Clear the default key**
+
 Open the Android Build page from the menu  `Config > Android KeyStore Settings...`.
 Then click the [Clear and Generate New...] button.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/clear_the_default_keystore.png)
 
 **(2) Enter the KeyStore information**
 
+Enter your KeyStore information.
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/generate_key.png)
+
 **(3) Export the KeyStore**
-Export the KeyStore 
+
+Export the KeyStore to obtain the SHA-1 fingerprint.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/export_signature.png)
+
+**(4) Obtain the SHA-1 fingerprint**
 
 Open your Terminal software or Command prompt, then type the below:
 ```bash
-keytool -list -v -keystore (KeyStore file) -alias android -storepass android -keypass android
+keytool -list -v -keystore (KeyStore file) -alias androiddebugkey -storepass android -keypass android
 ```
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/android_keystore.png)
 
