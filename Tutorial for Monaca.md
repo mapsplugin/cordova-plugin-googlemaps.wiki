@@ -49,4 +49,4 @@ Go to the page from the menu `Configs > iOS Build Settings...`
 
 ###7. Register your app package name and SHA-1 signature
 Visit to [Google APIs Console](https://code.google.com/apis/console), then turn on *Google Maps Android API v2* and *Google Maps SDK for iOS*.
-
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
