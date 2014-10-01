@@ -28,3 +28,20 @@ Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Pl
 
 Then import the zip files.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
+
+###5. Download the KeyStore file
+
+Export the KeyStore file from the menu `Config > Android KeyStore Settings...`
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/export_signature.png)
+
+Open your Terminal software or Command prompt, then type the below:
+```bash
+keytool -list -v -keystore (KeyStore file) -alias android -storepass android -keypass android
+```
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/android_keystore.png)
+
+###6. Upload the Developer and Distribution Certifications
+
+In order to install your app on iOS, you need to upload the certification files.
+Go to the page from the menu `Configs > iOS Build Settings...`
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/ios_certificate.png)
