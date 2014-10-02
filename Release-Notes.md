@@ -3,7 +3,7 @@ The change log will list releases by date and will include any new features and 
 
 ## Version 1.2.1 - Sep 2014
 * Add : [map.setDebuggable()](./Map#mapsetdebuggable) to confirm the touchable regions
-* But fix: touchable regions are wrong.
+* Bug fix: touchable regions are wrong.
 
 ## Version 1.2.0 - Sep 2014
 * Add : [HTML on the map](./Map#put-html-elements-on-the-map)
