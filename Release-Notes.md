@@ -1,6 +1,9 @@
 I will update this change log with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
+## Version 1.2.2 - Oct 2014
+https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2.2
+
 ## Version 1.2.1 - Sep 2014
 * Add : [map.setDebuggable()](./Map#mapsetdebuggable) to confirm the touchable regions
 * Bug fix: touchable regions are wrong.
