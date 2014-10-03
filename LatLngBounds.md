@@ -16,7 +16,7 @@ var points = [
   new plugin.google.maps.LatLng(41.79909000000001, 140.75465),
   new plugin.google.maps.LatLng(41.79883, 140.75673)
 ];
-var latLng = new plugin.google.maps.LatLngBounds(points);
+var latLngBounds = new plugin.google.maps.LatLngBounds(points);
 
 map.animateCamera({
   'target' : latLngBounds
