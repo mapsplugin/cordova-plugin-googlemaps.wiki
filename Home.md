@@ -1,9 +1,17 @@
+###Development for new features are suspended for a while (2014/10 - ) 
+
+I have stopped the development until the [issues](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues) becomes under 10, and until I've done the development of the marker cluster.
+
+You can still request the new feature on the issue list though, but it will be pending.
+
+Bug reports are welcome always.
+
+---
 Welcome to the phonegap-googlemaps-plugin!
 
 * [Release notes](./Release-Notes)
 
-***
-
+---
 * Introduction
   * [How different between JavaScritp API (web) and the mobile SDKs (native) ](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/How-different-between-JavaScritp-API-(web)-and-the-mobile-SDKs-(native))
   * [Why use this plugin?](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Why-use-this-plugin%3F)
