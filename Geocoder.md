@@ -1,5 +1,3 @@
-#Note that there is a bug in version 1.2.1, the Geocoder.geocode does not work. The bug will be fixed in version 1.2.2.
-
 ###Geocoding
 This plugin supports geocoding. You can convert address or landscape names to latitude and longitude.
 In Android, this plugin uses Google Play Services feature, while in iOS this plugin uses iOS feature (not Google).
