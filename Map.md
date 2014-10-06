@@ -271,3 +271,4 @@ fromPointToLatLng([x,y]) | [LatLng](./LatLng) | Converts pixels from left-top to
 [toDataURL(Function)](./Map.toDataURL()) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
 [getVisibleRegion(Function)](./Map.getVisibleRegion()) | void | Get the latitude and longitude coordinates of the corner of the map as [LatLngBounds](./LatLngBounds).
 remove() | void | Destroy the map completely.
+[panBy()](./map.panBy()) | void | Changes the center of the map by the given distance in pixels.
