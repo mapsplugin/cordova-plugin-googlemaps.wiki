@@ -1,16 +1,5 @@
 The callback function will be involved with current your location as Location data.
 
-###Description
-#####_Android_
-As of version 1.2.0, the plugin uses [Fused location provider](https://developer.android.com/google/play-services/location.html) for Android 3.0 and higher. This might help to save the battery.
-Android 2.3 uses [Location Client](https://developer.android.com/reference/com/google/android/gms/location/LocationClient.html).
-
-However [requestLocationUpdates](https://developer.android.com/reference/com/google/android/gms/location/FusedLocationProviderApi.html) does not return for some cases.
-If you are not satisfied, use HTML5 geolocation API.
-
-#####_iOS_
-Always use the [Core Location](https://developer.apple.com/library/ios/documentation/CoreLocation/Reference/CoreLocation_Framework/_index.html).
-
 ###enableHighAccuracy option
 As of v1.2.0, you can specify `enableHighAccuracy` option that attempt to get your location with highest accuracy. 
 ```js
