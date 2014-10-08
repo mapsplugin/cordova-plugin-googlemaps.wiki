@@ -20,7 +20,7 @@ Download this plugin and the dependenced plugins from Github.
   * [google-play-services.zip](https://github.com/MobileChromeApps/google-play-services/archive/master.zip)
   * [cordova-plugin-android-support-v4.zip](https://github.com/MobileChromeApps/cordova-plugin-android-support-v4/archive/master.zip)
 * iOS
-  * [googlemaps-ios-sdk-for-phonegap.zip](https://github.com/wf9a5m75/googlemaps-ios-sdk-for-phonegap/archive/master.zip)
+  * [googlemaps-ios-sdk-for-phonegap-modified.zip](https://googledrive.com/host/0B1ECfqTCcLE8Yng5OUZIY3djUzg/googlemaps-ios-sdk-for-phonegap-modified.zip)
 
 ###4. Import the zip files to the monaca
 Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Plugin...`
