@@ -212,6 +212,7 @@ map.addMarker({
   });
 });
 ```
+![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_click.gif)
 
 Alternatively you can also specify the click event handler to the map.addMarker()'s markerClick option.
 This is useful when you want to run just small code.
