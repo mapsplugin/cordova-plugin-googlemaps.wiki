@@ -71,12 +71,12 @@ map.addPolyline({
     HNL_AIR_PORT,
     SFO_AIR_PORT
   ],
-  'color' : '#AA00FF',
+  'color' : "red",
   'width': 10,
   'geodesic': true
 }, function(polyline) {
   polyline.on(plugin.google.maps.event.OVERLAY_CLICK, function() {
-    polyline.setColor(["red", "green", "blue", "orange"][idx++]);
+    polyline.setColor(["green", "blue", "orange", "red"][idx++]);
     idx = idx > 3 ? 0 : idx;
   });
 });
