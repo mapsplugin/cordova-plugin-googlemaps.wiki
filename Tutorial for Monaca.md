@@ -101,7 +101,7 @@ You need to modify the below points:
 </html>
 ```
 
-###10. Build your app
+###10. Build your app on Android
 Finally build your app. **The plugins are installed when you build your app ONLY!**
 
 And one more trap.
@@ -121,3 +121,7 @@ After the building, you can install the APK.
 
 Finally you can see the map on your Android device.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
+
+
+###11. Build your app on iOS
+preparing.
