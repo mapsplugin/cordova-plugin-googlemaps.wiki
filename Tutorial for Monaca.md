@@ -144,3 +144,10 @@ The file can be download from the [Apple Developer Center](https://developer.app
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_ios_provisioning.png)
 
 ![] (https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/apple_member_page.png)
+
+After the building your app, you can download the `ipa` file.
+Connect your iOS device to your Mac, then open the ipa file with iTunes.
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_ios_complete.png)
+
+This youtube video explains how to install the ipa file to your iOS device.
+https://www.youtube.com/watch?v=dcmu5vHvV50
