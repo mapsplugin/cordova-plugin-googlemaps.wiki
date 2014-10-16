@@ -102,7 +102,7 @@ You need to modify the below points:
 </html>
 ```
 
-###10. Build your app on Android
+###10. Build your app for Android
 In order to run this plugin on iOS, you need to **build** (NO DEBUGGER available).
 Select the `Build App for Android`.
 
@@ -128,7 +128,7 @@ Finally you can see the map on your Android device.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
 
 
-###11. Build your app on iOS
+###11. Build your app for iOS
 In order to run this plugin on iOS, you need to **build** (NO DEBUGGER available).
 Select the `Build App for iOS`.
 
