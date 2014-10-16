@@ -1,4 +1,5 @@
 ![Monaca](http://monaca.mobi/0513-images/logo.png) is a cloud development platform for PhoneGap / Apache Cordova.
+
 This page explains how to build your app with this plugin on [Monaca](http://monaca.mobi/en/).
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/top.png)
 
@@ -102,7 +103,10 @@ You need to modify the below points:
 ```
 
 ###10. Build your app on Android
-Finally build your app. **The plugins are installed when you build your app ONLY!**
+In order to run this plugin on iOS, you need to **build** (NO DEBUGGER available).
+Select the `Build App for Android`.
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_apps_for_android.png)
 
 And one more trap.
 Monaca uses the imported KeyStore only for **Release Build**.
@@ -120,8 +124,23 @@ After the building, you can install the APK.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_complete.png)
 
 Finally you can see the map on your Android device.
+
 ![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
 
 
 ###11. Build your app on iOS
-preparing.
+In order to run this plugin on iOS, you need to **build** (NO DEBUGGER available).
+Select the `Build App for iOS`.
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_apps_for_ios.png)
+
+Then select `Debug build`.
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_ios_debug.png)
+
+Upload your provisioning profile file.
+The file can be download from the [Apple Developer Center](https://developer.apple.com/account/ios/profile/profileList.action) page.
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/build_ios_provisioning.png)
+
+![] (https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/apple_member_page.png)
