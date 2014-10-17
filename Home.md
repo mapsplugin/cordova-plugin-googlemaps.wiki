@@ -118,7 +118,9 @@ Welcome to the phonegap-googlemaps-plugin!
 * [Remote Debugging on Android with Chrome](https://developer.chrome.com/devtools/docs/remote-debugging)
 
 ###Session
-* Sep/2014
+* Nov/2014
+ * [SoCal Code Camp at USC](http://www.socalcodecamp.com/socalcodecamp/session.aspx?sid=f33d9065-3a84-4e90-94e4-ec80e6a738d0)
+* Oct/2014
  * [Silicon Valley Code Camp 2014](http://www.siliconvalley-codecamp.com/Session/2014/phonegap-androidios-google-maps-plugin) ([Slides](https://www.bunkr.me/p/0b8d477d0841d2a3b01e66e69ab6a121))
 * Mar/2014
  * [Android Development using Cordova/PhoneGap and Google Maps Plugin](http://www.meetup.com/gdg-la/events/166247812/) ([Slides](https://docs.google.com/presentation/d/1X1Y684skZb16p9PX9XQ2oOvkIO-cCXXdb7q5jQxis18/))
