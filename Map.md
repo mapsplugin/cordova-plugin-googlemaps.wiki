@@ -266,8 +266,8 @@ setVisible(boolean) | void | If set false, the map is hidden.
 [setPadding(top?:number, right?:number, bottom?:number, left?:number)](./Map.setPadding()) | void | Adjust the map padding
 [clear()](./Map.clear()) | void | Remove all mark-ups, such as marker.
 [refreshLayout()](./Map.refreshLayout()) | void | Force recalculate the map view location when the map is embedded.
-fromLatLngToPoint([LatLng](./LatLng)) | [x, y] | Converts latitude, longitude to pixels from left-top.
-fromPointToLatLng([x,y]) | [LatLng](./LatLng) | Converts pixels from left-top to latitude, longitude.
+fromLatLngToPoint([LatLng](./LatLng), function([x, y]) {}) | void | Converts latitude, longitude to pixels from left-top.
+fromPointToLatLng([x,y], function([LatLng](./LatLng)) {}) | void | Converts pixels from left-top to latitude, longitude.
 [toDataURL(Function)](./Map.toDataURL()) | void | Generate the map screen capture image as base64 encoded data, like HTML5's Canvas.
 [getVisibleRegion(Function)](./Map.getVisibleRegion()) | void | Get the latitude and longitude coordinates of the corner of the map as [LatLngBounds](./LatLngBounds).
 remove() | void | Destroy the map completely.
