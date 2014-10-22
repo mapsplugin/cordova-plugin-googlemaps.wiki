@@ -6,7 +6,7 @@ $> cordova plugin add plugin.google.maps --variable API_KEY_FOR_ANDROID=
 $> cordova plugin list
 ```
 
-###iOS
+###iOS (method 1)
 ```
 $> cordova -v
 3.6.3-0.2.13
@@ -19,3 +19,8 @@ $> cordova restore plugins  --experimental
 $> cordova plugin add plugin.google.maps --variable API_KEY_FOR_IOS=
 $> cordova plugin list
 ```
+
+###iOS (method 2)
+@Hirbod figured out a better way to update the plugin. (Thank you so much! :100: )
+Check this out!
+https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/215
