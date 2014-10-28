@@ -1,4 +1,14 @@
-If you want to run this plugin with an Android Emulator, you need to use `Google APIs x86 (Google Inc.) - API Level 19)`
+If you want to run your application with this plugin on Android emulator, I recommend you use [Genymotion](http://www.genymotion.com/).
 
-Because this plugin uses Google Maps Android API v2 which includes Google APIs, does not include AOSP.
-![img](https://cloud.githubusercontent.com/assets/167831/3624079/2fe6408a-0e58-11e4-8abc-bccf1a6fceda.png)
+Genymotion is very high performance Android Emulator, works on Windows and Mac OS X, and it's free.
+![](https://googledrive.com/host/0B1ECfqTCcLE8Qk1wcl9kcjF2Zjg/top.png)
+
+### 1. Download a Genymotion for your platform.
+
+### 2. Install the Genymotion with Virtual Box.
+
+### 3. Follow this tutorial
+http://www.techrepublic.com/article/pro-tip-install-google-play-services-on-android-emulator-genymotion/
+
+### 4. Your app should work!
+
