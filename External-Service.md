@@ -6,6 +6,7 @@ In this case, you can launch the external application.
 The launchNavigation method launches the Google Maps app.
 If Google Maps app is not available in iOS, Apple Maps app is launched.
 You can just pass `from` and `to` parameters.
+
 As of version 1.2.3, you can also specify the `travelMode` parameter.
 
 **travelMode**
