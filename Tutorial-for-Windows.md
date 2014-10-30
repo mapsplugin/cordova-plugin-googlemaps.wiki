@@ -1,3 +1,8 @@
+<b>Cordova v4.0.1 does not install the dependency plugins not at all. Please use Cordova v3.6.</b>
+
+-----
+
+
 With the phonegap-googlemaps-plugin, you can add a map into your application.
 The plugin automatically handles access to Google Maps mobile SDKs.
 
