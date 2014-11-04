@@ -16,4 +16,4 @@ $> keytool -list -v -keystore test_keystore -alias test
 ```
 ![](https://googledrive.com/host/0B1ECfqTCcLE8WWxFMjJzVW1Rd1k/sign.png)
 
-###3. Register your SHA-1 signature to Google Developers Console
+![](https://googledrive.com/host/0B1ECfqTCcLE8WWxFMjJzVW1Rd1k/sign_fail.png)
