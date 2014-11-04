@@ -2,9 +2,11 @@ The phonegap-googlemaps-plugin uses [Google Maps SDK](https://developers.google.
 It is installed together with the googlemaps-plugin as `com.googlemaps.ios` package.
 
 You may want to upgrade [Google Maps SDK](https://developers.google.com/maps/documentation/ios/), but the Cordova-CLI does not support the update mechanism.
-Thus, you have to upgrade by your hand.
 
+The following instruction explains how to upgrade the Google Maps SDK for iOS by your hand.
 Please follow the instruction.
+Be careful, you need to replace **(your project name)** with your project name.
+
 ```bash
 $> cd (your project directory)
 $> mkdir work
