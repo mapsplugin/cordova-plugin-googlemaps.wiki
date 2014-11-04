@@ -15,6 +15,7 @@ $> curl -OL https://github.com/wf9a5m75/googlemaps-ios-sdk-for-phonegap/archive/
 $> unzip master.zip
 $> cp -R googlemaps-ios-sdk-for-phonegap-master/* ../plugins/com.googlemaps.ios/
 $> cp -R googlemaps-ios-sdk-for-phonegap-master/* ../platforms/ios/(your project name)/Plugins/com.googlemaps.ios/
+$> cp -R googlemaps-ios-sdk-for-phonegap-master/GoogleMaps.framework/Resources/GoogleMaps.bundle/ ../platforms/ios/(your project name)/Resources/GoogleMaps.bundle/
 $> cd ..
 $> rm -rf work
 ```
