@@ -3,8 +3,8 @@ In order to publish your App with this plugin on Google Play Store, you need to 
 Important thing is sign with `SHA1withRSA` not `SHA256withRSA`.
 
 ###1. Generate your keystore
-Executes the below command.
-Replaces `<keystore file path>` and `<alias name>`.
+Execute the below command.
+Replace `<keystore file path>` and `<alias name>`.
 ```
 $> keytool -genkey -v -keyalg RSA -keystore <keystore file path> -alias <alias name> -sigalg SHA1withRSA
 ```
