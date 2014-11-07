@@ -1,6 +1,9 @@
 I will update this change log with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
+## Version 1.2.4 - Oct 2014
+https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2.4+is%3Aclosed
+
 ## Version 1.2.3 - Oct 2014
 https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2.3+is%3Aclosed
 
