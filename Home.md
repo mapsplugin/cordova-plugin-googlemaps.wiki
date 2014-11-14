@@ -122,7 +122,8 @@ Welcome to the phonegap-googlemaps-plugin!
 
 ###Session
 * Nov/2014
- * [SoCal Code Camp at USC](http://www.socalcodecamp.com/socalcodecamp/session.aspx?sid=f33d9065-3a84-4e90-94e4-ec80e6a738d0)
+ * [SoCal Code Camp 2014 at USC](http://www.socalcodecamp.com/socalcodecamp/session.aspx?sid=f33d9065-3a84-4e90-94e4-ec80e6a738d0)
+ * [Android Studio Primer / PhoneGap-Google Maps Plugin at GDG Los Angeles]([Youtube](https://www.youtube.com/watch?v=Vx8UHajedD0)) ([Slide](https://www.bunkr.me/wf9a5m75/phonegap-android-ios-google-maps-plugin-copie))
 * Oct/2014
  * [Silicon Valley Code Camp 2014](http://www.siliconvalley-codecamp.com/Session/2014/phonegap-androidios-google-maps-plugin) ([Slides](https://www.bunkr.me/p/0b8d477d0841d2a3b01e66e69ab6a121))
 * Mar/2014
