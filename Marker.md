@@ -142,7 +142,7 @@ map.addMarker({
   marker.showInfoWindow();
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/styleInfoWindow.png)
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_text_styling.png)
 
 
 ###Base64 Encoded Icon
