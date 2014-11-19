@@ -107,6 +107,8 @@ Welcome to the phonegap-googlemaps-plugin!
   * [Run on Android Emulator](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android-Emulator)
 - Android
   * [Obtain your SHA 1 fingerprint from your keystore](./Obtain-your-SHA-1-fingerprint-from-your-keystore)
+- Meteor Cordova
+  * [How to install this plugin for Meteor cordova project?](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/307)
 
 ###Trouble Shooting
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
