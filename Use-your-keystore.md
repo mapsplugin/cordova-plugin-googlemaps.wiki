@@ -12,7 +12,7 @@ $> keytool -genkey -v -keyalg RSA -keystore <keystore file path> -alias <alias n
 ###2. Confirm the keystore
 After generating the keystore file, confirm your file.
 ```
-$> keytool -list -v -keystore test_keystore -alias <alias name>
+$> keytool -list -v -keystore <keystore file path> -alias <alias name>
 ```
 ![](https://googledrive.com/host/0B1ECfqTCcLE8WWxFMjJzVW1Rd1k/sign.png)
 
