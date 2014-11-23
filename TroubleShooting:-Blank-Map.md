@@ -1,4 +1,4 @@
-Some people get this error **"Blank Map"** when they tried at first time.
+Some people get this error **"Blank Map"** when they try for the first time.
 
 <img src="https://cloud.githubusercontent.com/assets/2962350/3624237/23579664-0e5a-11e4-9828-e7e7a6b0eb1b.png" width="300" style="border:1px solid black">
 
