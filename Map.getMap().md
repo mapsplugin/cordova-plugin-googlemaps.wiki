@@ -2,11 +2,11 @@ The `Map.getMap()` is a static method. You can grab a map instance.
 
 ###Description
 The `Map.getMap()` method returns an instance of the map class.
-The plugin initializes the native SDK and other thing, it takes a few second.
+The plugin initializes the native SDK and other things, which takes a few seconds.
 The `MAP_READY` event is fired when the map is ready to go.
 
-This plugin generates **only one map instance** using `Map.getMap()` method.
-In general, you may want to create multiple maps, but this plugin is not possible.
+This plugin generates **only one map instance** using the `Map.getMap()` method.
+In general, you may want to create multiple maps, but this plugin doesn't allow it.
 
 ###Code
 ```js
