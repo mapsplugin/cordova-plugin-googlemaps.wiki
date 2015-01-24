@@ -8,6 +8,12 @@ The `MAP_READY` event is fired when the map is ready to go.
 This plugin generates **only one map instance** using the `Map.getMap()` method.
 In general, you may want to create multiple maps, but this plugin doesn't allow it.
 
+###Parameters
+```js
+Map.getMap(div, params);
+```
+The first parameter is checked to see if it's a dom element. If it is not a dom element it will be treated as map initialization options and the second value will be ignored. If it is a dom element it will be used and the params parameter will be set as map initialization options.
+
 ###Code
 ```js
 var map = plugin.google.maps.Map.getMap();
