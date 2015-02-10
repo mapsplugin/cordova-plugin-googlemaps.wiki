@@ -44,7 +44,8 @@ var map = plugin.google.maps.Map.getMap({
   'gestures': {
     'scroll': true,
     'tilt': true,
-    'rotate': true
+    'rotate': true,
+    'zoom': true
   },
   'camera': {
     'latLng': GORYOKAKU_JAPAN,
