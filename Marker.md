@@ -334,7 +334,7 @@ setInfoWindowAnchor(x, y) | void  | Change the info window anchor. This defaults
 setDraggable(Boolean) | void  | Set true if you allows all users to drag the marker.
 isDraggable() | Boolean  | Return true if the marker drag is enabled.
 setFlat(Boolean) | void  | Set true if you want to be flat marker.
-setIcon(String) | void  | Change icon url.
+setIcon(Object) | void  | Change icon url and/or size (See the [example](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Marker#scaled-icon)).
 setTitle(String) | void  | Change title of the infoWindow.
 getTitle() | String  | Return the title strings.
 setSnippet(String) | void  | Change snippet of the infoWindow.
