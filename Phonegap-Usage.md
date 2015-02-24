@@ -113,6 +113,7 @@ $> phonegap local plugin add (path to the plugin)/phonegap-googlemaps-plugin-mas
 <html>
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <script type="text/javascript" src="cordova.js"></script>
     <script type="text/javascript">
     var map;
