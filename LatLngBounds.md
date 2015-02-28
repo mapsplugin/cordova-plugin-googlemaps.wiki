@@ -24,7 +24,7 @@ map.animateCamera({
 ```
 
 ***
-# LatLng Class Reference
+# LatLngBounds Class Reference
 Method | Return value | Description
 ----|------|----
 toString() | String  | Converts to string.
