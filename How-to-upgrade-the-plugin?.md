@@ -32,6 +32,8 @@ See this simple video:
 [![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/upgrade.png)](
 https://www.youtube.com/watch?v=gr0QrEShPbQ)
 
+https://www.youtube.com/watch?v=gr0QrEShPbQ
+
 **upgrade steps**
 
 1. Open plugins
