@@ -24,3 +24,5 @@ $> cordova plugin list
 @Hirbod figured out a better way to update the plugin. (Thank you so much! :100: )
 Check this out!
 https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/215
+
+See this simple video: https://www.youtube.com/watch?v=gr0QrEShPbQ&feature=youtu.be (Open plugins -> sort by type -> mark all .m files -> toggle "target membership" active. Do the same for the frameworks. You're done! Will work for all CDVPlugin not Found bugs.
