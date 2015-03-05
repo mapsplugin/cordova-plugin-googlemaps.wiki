@@ -21,4 +21,4 @@ map.animateCamera({
   console.log("The animation is done");
 });
 ```
-![Map.animateCamera()](https://camo.githubusercontent.com/1db156e2601c881c2ce22cb5f95d3fcf63f8d17b/68747470733a2f2f7261772e6769746875622e636f6d2f77663961356d37352f70686f6e656761702d676f6f676c656d6170732d706c7567696e2f496d616765732f73637265656e636170747572652f616e696d61746543616d6572612e676966)
+![Map.animateCamera()](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.animateCamera.gif)
