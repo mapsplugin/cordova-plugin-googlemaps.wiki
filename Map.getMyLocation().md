@@ -33,4 +33,4 @@ var onError = function(msg) {
 };
 map.getMyLocation(onSuccess, onError);
 ```
-![](https://camo.githubusercontent.com/92278e832cfbf64e0849da16e33e0cc4a4f45a63/68747470733a2f2f726177322e6769746875622e636f6d2f77663961356d37352f70686f6e656761702d676f6f676c656d6170732d706c7567696e2f496d616765732f73637265656e636170747572652f6d796c6f636174696f6e2e706e67)
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMyLocation.png)
