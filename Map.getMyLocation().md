@@ -12,25 +12,16 @@ map.getMyLocation(opts, onSuccess, onError);
 ---
 ###Code
 ```js
-var onSuccess = function(location) {
-  var msg = ["Current your location:\n",
-    "latitude:" + location.latLng.lat,
-    "longitude:" + location.latLng.lng,
-    "speed:" + location.speed,
-    "time:" + location.time,
-    "bearing:" + location.bearing].join("\n");
-  
-  map.addMarker({
-    'position': location.latLng,
-    'title': msg
-  }, function(marker) {
-    marker.showInfoWindow();
-  });
+var option = {
+    enableHighAccuracy: true      // Force GPS
 };
+map.getMyLocation(option, onLocationSuccess, onLocationError);
 
-var onError = function(msg) {
-  alert("error: " + msg);
-};
-map.getMyLocation(onSuccess, onError);
+function onLocationSuccess( result ) {
+    alert(JSON.stringify( result, null, 4 ));
+}
+function onLocationError( error_msg ) {
+    alert( error_msg );
+}
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMyLocation.png)
+![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMyLocation2.png)
