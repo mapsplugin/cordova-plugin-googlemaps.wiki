@@ -36,7 +36,7 @@ var bounds = [
       ...
   new plugin.google.maps.LatLng(...)
 ];
-map.animateCamera({
+map.moveCameraCamera({
   'target': bounds,
   'tilt': 40,   // ignored
   'zoom': 18,   // ignored
