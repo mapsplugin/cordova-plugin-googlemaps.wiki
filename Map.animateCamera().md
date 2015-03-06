@@ -22,3 +22,29 @@ map.animateCamera({
 });
 ```
 ![Map.animateCamera()](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.animateCamera.gif)
+
+
+-----
+
+###Fit camera to multiple points
+This plugin accepts multiple LatLng points to the `target` property.
+You can pass either Array.<LatLng> or LatLngBounds.
+If set, the plugin ignores `tilt`, `zoom` and `bearing` properties.
+(Because Google Maps does not accept that values)
+
+```js
+var bounds = [
+  new plugin.google.maps.LatLng(...),
+  new plugin.google.maps.LatLng(...),
+      ...
+  new plugin.google.maps.LatLng(...)
+];
+map.animateCamera({
+  'target': bounds,
+  'tilt': 40,   // ignored
+  'zoom': 18,   // ignored
+  'bearing': 0  // ignored
+}, function() {
+
+});
+```
