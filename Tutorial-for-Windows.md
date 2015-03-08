@@ -68,12 +68,20 @@ C:\test\HelloMap> cordova plugin add plugin.google.maps --variable API_KEY_FOR_A
     <script type="text/javascript">
     var map;
     document.addEventListener("deviceready", function() {
+      var div = document.getElementById("map_canvas");
+
+      // Initialize the map view
+      map = plugin.google.maps.Map.getMap(div);
+
+      // Wait until the map is ready status.
+      map.addEventListener(plugin.google.maps.event.MAP_READY, onMapReady);
+    }, false);
+
+    function onMapReady() {
       var button = document.getElementById("button");
       button.addEventListener("click", onBtnClicked, false);
+    }
 
-      var div = document.getElementById("map_canvas");
-      map = plugin.google.maps.Map.getMap(div);
-    }, false);
     function onBtnClicked() {
       map.showDialog();
     }
