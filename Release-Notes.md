@@ -2,7 +2,7 @@ I will update this change log with each new release of the phonegap-googlemaps-p
 The change log will list releases by date and will include any new features and bug fixes.
 
 ## Version 1.2.5 - Mar 2015
-https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2.4+is%3Aclosed
+https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2.5+is%3Aclosed
 * Add : [#191](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/191) The `opacity` and `tileSize` properties has been added to `map.addTileOverlay()`
 * Update : [#196](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/196) The `icon` property of `map.addMarker()` accepts color strings, such as `red` or `#ccff33`
 * Add : [#208](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/208) Add marker animations: `DROP` and `BOUNCE`
