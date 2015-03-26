@@ -6,7 +6,7 @@ https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2
 * Add : [#191](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/191) The `opacity` and `tileSize` properties has been added to `map.addTileOverlay()`
 * Update : [#196](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/196) The `icon` property of `map.addMarker()` accepts color strings, such as `red` or `#ccff33`
 * Add : [#208](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/208) Add marker animations: `DROP` and `BOUNCE`
-* Add : [#219](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/219) &amp; [#442](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/219) Add `INDOOR_BUILDING_FOCUSED` &amp; `INDOOR_LEVEL_ACTIVATED` events for indoor map events.
+* Add : [#219](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/219) & [#442](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/219) Add `INDOOR_BUILDING_FOCUSED` & `INDOOR_LEVEL_ACTIVATED` events for indoor map events.
 * Bug fix : [#291](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/291) Launch External Navigation Issue : Problem with URLdecoded origin and destination
 * Bug fix : [#297](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/297) Google Map not getting close in android
 * Bug fix : [#303](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/303) Plugin forces splashscreen hiding
@@ -14,18 +14,18 @@ https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2
 * Bug fix : [#311](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/311) [#327](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/327) [#348](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/348) [#350](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/350) The remove function doesn't work properly
 * Bug fix : [#312](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/312) Small bug in Cordova 3.7.0
 * Bug fix : [#313](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/313) Add option for custom watchDog timer interval
-* Add : [#314](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/314) Add `plugin.google.maps.geometry.encoding.decodePath()` &amp; `plugin.google.maps.geometry.encoding.encodePath()`
+* Add : [#314](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/314) Add `plugin.google.maps.geometry.encoding.decodePath()` & `plugin.google.maps.geometry.encoding.encodePath()`
 * Update : v1.2.5 uses Google Play Services version 23.
 * Bug fix : [#337](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/337) Urgent: map stop working with many remote markers in iOS
 * Bug fix : [#345](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/345) LocationClient cannot be resolved error
 * Bug fix : [#358](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/358) prevent multiple class names / smarter add/remove methods
 * Add : [#367](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/367): Added settings for watchdogtimer / complete rewrite of remote marker downloads 
-* Add : [#368](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/368): The `icon` property of the `map.addMarker()` accepts `file://` &amp; `cdvfile://` protocol, and also the absolute file path.
+* Add : [#368](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/368): The `icon` property of the `map.addMarker()` accepts `file://` & `cdvfile://` protocol, and also the absolute file path.
 * Bug fix : [#386](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/386) `getLicenseInfo() not working before initializing the map
 * Bug fix : [#390](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/390) can't pass float value for zoom
 * Bug fix : [#399](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/399) marker.setIcon (*base64Image*) crashes ios version
 * Bug fix : [#403](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/403) Map markers don't display for some icons
-* Add : [#405](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/405) Loading KML files from file://` &amp; `cdvfile://` protocol.
+* Add : [#405](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/405) Loading KML files from file://` & `cdvfile://` protocol.
 * Bug fix: [#413](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/413) Temporary scrollbar on map
 * Bug fix: [#414](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/414) Inconsistent KML parsing on Android and iOS
 * Bug fix: [#418](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/418) Weird crash on addGroundOverlay
