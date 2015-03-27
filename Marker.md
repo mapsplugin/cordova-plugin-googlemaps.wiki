@@ -18,9 +18,25 @@ styles | Object | Specify the options for title. See the [description](#text-sty
 animation | String | Which animation to play when marker is added to a map.
 
 ```js
-map.addMarker({
-  'position': GOOGLE,
-  'title': "Hello GoogleMap for Cordova!"
+document.addEventListener("deviceready", function() {
+  var mapDiv = document.getElementById("map_canvas");
+
+  const GOOGLE = new plugin.google.maps.LatLng(37.422476,-122.08425);
+  var map = plugin.google.maps.Map.getMap(mapDiv, {
+    'camera': {
+      'latLng': GOOGLE
+      'zoom': 17
+    }
+  });
+
+  map.addEventListener(plugin.google.maps.event.MAP_READY, function() {
+
+    map.addMarker({
+      'position': GOOGLE,
+      'title': "Hello GoogleMap for Cordova!"
+    });
+
+  });
 });
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker0.png)
