@@ -40,3 +40,4 @@ getOpacity() | Number  | Return the opacity of the tile overlay.
 setOpacity(Number) | void  | Set the opacity of the tile overlay.
 clearTileCache() | void  | Remove the tile cache.
 remove() | void  | Remove the tile overlay.
+getMap() | [Map](./Map)  | Return the map instance.
