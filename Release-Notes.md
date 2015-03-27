@@ -14,7 +14,7 @@ https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues?q=milestone%3Av1.2
 * Bug fix : [#311](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/311) [#327](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/327) [#348](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/348) [#350](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/350) The remove function doesn't work properly
 * Bug fix : [#312](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/312) Small bug in Cordova 3.7.0
 * Bug fix : [#313](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/313) Add option for custom watchDog timer interval
-* Add : [#314](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/314) Add `plugin.google.maps.geometry.encoding.decodePath()` & `plugin.google.maps.geometry.encoding.encodePath()`
+* Add : [#317](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/317) Add `plugin.google.maps.geometry.encoding.decodePath()` & `plugin.google.maps.geometry.encoding.encodePath()`
 * Update : v1.2.5 uses Google Play Services version 23.
 * Bug fix : [#337](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/337) Urgent: map stop working with many remote markers in iOS
 * Bug fix : [#345](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/345) LocationClient cannot be resolved error
