@@ -5,7 +5,7 @@ The following fields are particularly important and commonly set when constructi
 
 Field Name | Type | Description
 ----|------|----
-icon | String | The url of the icon image.
+icon | String &#124; Object | The url of the icon image or properties. Also you can use HTML color values.
 title | String | The content of the infoWindow.
 snippet | String | The snippet of the infoWindow.
 position | [LatLng](./LatLng) | The position of the marker.
@@ -15,6 +15,7 @@ flat | Boolean | Set true if you want to use a flat marker.
 rotation | Number | Set rotation angle.
 visible | Boolean | Set false if you want to hide.
 styles | Object | Specify the options for title. See the [description](#text-styling).
+animation | String | Which animation to play when marker is added to a map.
 
 ```js
 map.addMarker({
@@ -76,11 +77,12 @@ map.addMarker({
 
 ###Simple Icon
 In the most basic case, an icon can simply indicate an image to use instead of the default Google Maps pushpin icon. To specify such an icon, set the marker's icon property to the URL of an image. The Google Maps API will size the icon automatically.
+You can use one of the following protocol: `http`, `https`, `file`, `cdvfile` and the file absolute path. (Android also accepts `file:///android_asset/`)
 ```js
 map.addMarker({
   'position': GOOGLE_TOKYO,
   'title': 'Google Tokyo!',
-  'icon': 'www/images/google_tokyo_icon.png'
+  'icon': 'images/google_tokyo_icon.png'
 });
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker3.png)
@@ -97,13 +99,13 @@ var iconSize = {
 };
 map.addMarker({
   'position': latLng,
-  'icon': 'www/images/icon-yellow.png'
+  'icon': 'images/icon-yellow.png'
 }, function(marker) {
   $("#iconPercent").off();
   $("#iconPercent").change(function() {
     var scale = $(this).val();
     marker.setIcon({
-      'url': 'www/images/icon-yellow.png',
+      'url': 'images/icon-yellow.png',
       'size': {
         width: Math.round(iconSize.width * scale),
         height: Math.round(iconSize.height * scale)
