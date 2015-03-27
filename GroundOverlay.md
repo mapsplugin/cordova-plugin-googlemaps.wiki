@@ -10,7 +10,6 @@ url | String | The url of the image. You can use one of the following protocol: 
 bounds | Array.[LatLng](./LatLng) | Array of LatLng for display the ground overlay.
 visible | Boolean | false if you want to hide the ground overlay. (Default: true)
 opacity | Number | Opacity of the ground overlay. Specify the number between 0.0 - 1.0  (Default: 1.0)
-anchor | [x, y] | The anchor of the image. You need to specify this field with **width** and **height**. (Default [0, 0])
 bearing | Number | The angle of the image. (Default: 0)
 zIndex | Number | Specify the zIndex. (Default: 1)
 
