@@ -81,3 +81,4 @@ setVisible(Boolean) | void  | Set false if you want to hide the ground overlay.
 getVisible() | Boolean  | Return true if the ground overlay is visible
 setImage(String) | void  | Change the image url of the ground overlay.
 remove() | void  | Remove the ground overlay.
+getMap() | [Map](./Map)  | Return the map instance.
