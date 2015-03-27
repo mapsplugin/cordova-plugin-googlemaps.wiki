@@ -345,3 +345,4 @@ showInfoWindow() | Number  | Show the infoWindow of the marker.
 hideInfoWindow() | Number  | Hide the infoWindow of the marker.
 setPosition([LatLng](./LatLng)) | void  | Set the marker position.
 getPosition(callback) | Number  | Return the marker position.
+getMap() | [Map](./Map)  | Return the map instance.
