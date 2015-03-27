@@ -1,4 +1,4 @@
-You can specify HTML color values for [Marker](./Marker), [Polyline](./Polyline), [Polygon](./Polygon), and `backgroundColor` of [Map](./Map) classes.
+You can specify HTML color values for [Marker](./Marker), [Polyline](./Polyline), [Polygon](./Polygon), [Circle](./Circle), and `backgroundColor` of [Map](./Map) classes.
 
 These are available values:
 - #RGB
