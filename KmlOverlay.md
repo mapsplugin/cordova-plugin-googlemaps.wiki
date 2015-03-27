@@ -38,4 +38,4 @@ Method | Return value | Description
 ----|------|----
 getMap() | [Map](./Map)  | Return the map instance.
 remove() | void  | Remove the kml overlay.
-getOverlays() | Array.<[Polyline](./Polyline)|[Polygon](./Polygon)|[Marker](./Marker)> | Return the overlays that loaded from KML file.
+getOverlays() | Array.&lt;[Polyline](./Polyline) | [Polygon](./Polygon) | [Marker](./Marker)&gt; | Return the overlays that loaded from KML file.
