@@ -126,8 +126,33 @@ map.addMarker({
 });
 ```
 
+###Color Icon
+As of v1.2.5, you can specify animation for marker.
+
+Available values:
+- plugin.google.maps.Animation.DROP
+- plugin.google.maps.Animation.BOUNCE
+
+** Although the DROP animation bounces in iOS, Android does not bounce. **
+
+```js
+map.addMarker({
+  position: new plugin.google.maps.LatLng(35, 137),
+  icon: "http://www.google.com/intl/en_us/mapfiles/ms/icons/blue-dot.png",
+  animation: plugin.google.maps.Animation.DROP
+}, function(marker) {
+
+  var button = document.getElementById("button");
+  button.addEventListener("click", function() {
+    marker.setAnimation(plugin.google.maps.Animation.BOUNCE);
+  });
+});
+```
+
+![animation_marker](https://cloud.githubusercontent.com/assets/167831/6519177/880291e8-c365-11e4-89c5-71f0f0dab24e.gif)
+
 ###Text Styling
-As of version 1.1.3, the infoWindow displays the text with left-align by default both on Android and iOS.
+The infoWindow displays the text with left-align by default both on Android and iOS.
 However, you can change the style using some options:
 
 * text-align = left, center, right
