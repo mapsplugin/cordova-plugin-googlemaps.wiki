@@ -95,6 +95,7 @@ Welcome to the phonegap-googlemaps-plugin!
 * [External Service](./External-Service)
   * Launch the navigation application
 
+* [Available HTML colors](./Available-HTML-colors)
 ***
 
 ###Tips
