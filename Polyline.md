@@ -100,3 +100,4 @@ setWidth(Number) | void | Set the border width.
 setVisible(Boolean) | void | Set false if you want to hide.
 setZIndex(Number) | void | Set the zIndex.
 setGeodesic(Boolean) | void | Set true if you want to draw the polyline as geodesic.
+getMap() | [Map](./Map)  | Return the map instance.
