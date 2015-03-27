@@ -382,3 +382,4 @@ hideInfoWindow() | Number  | Hide the infoWindow of the marker.
 setPosition([LatLng](./LatLng)) | void  | Set the marker position.
 getPosition(callback) | Number  | Return the marker position.
 getMap() | [Map](./Map)  | Return the map instance.
+setAnimation(String) | void | Specify the animation either `plugin.google.maps.Animation.DROP` or `plugin.google.maps.Animation.BOUNCE`.
