@@ -8,9 +8,9 @@ Field Name | Type | Description
 center | [LatLng](./LatLng) | The center position.
 visible | Boolean | false if you want to hide.
 radius | Number | Specify the radius in meter.
-strokeColor | String | Specify the border color of the circle. You can specify the [HTML colors](http://www.w3schools.com/html/html_colors.asp)
+strokeColor | String | Specify the border color of the circle. You can specify the [HTML colors](./Available-HTML-colors)
 strokeWidth | Number | The width of border.
-fillColor | String | Specify the inside color of the circle. You can specify the [HTML colors](http://www.w3schools.com/html/html_colors.asp)
+fillColor | String | Specify the inside color of the circle. You can specify the [HTML colors](./Available-HTML-colors)
 visible | Boolean | Set false if you want to hide.
 zIndex | Number | Specify the zIndex.
 
