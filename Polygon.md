@@ -8,9 +8,9 @@ Field Name | Type | Description
 points | Array.[LatLng](./LatLng) | The array of LatLng position.
 visible | Boolean | false if you want to hide.
 geodesic | Boolean | Indicates whether the segments of the polygon should be drawn as geodesics, as opposed to straight lines on the Mercator projection.
-strokeColor | String | Specify the border color of the polygon. You can specify the [HTML colors]
+strokeColor | String | Specify the border color of the polygon. You can specify the [HTML colors](./Available-HTML-colors)
 strokeWidth | Number | The width of border.
-fillColor | String | Specify the inside color of the polygon. You can specify the [HTML colors]
+fillColor | String | Specify the inside color of the polygon. You can specify the [HTML colors](./Available-HTML-colors)
 visible | Boolean | Set false if you want to hide. (Default: true)
 zIndex | Number | Specify the zIndex. (Default: 2)
 
