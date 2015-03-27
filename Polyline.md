@@ -14,17 +14,28 @@ visible | Boolean | Set false if you want to hide.
 zIndex | Number | Specify the zIndex. (Default: 4)
 
 ```js
-const HND_AIR_PORT = new plugin.google.maps.LatLng(35.548852,139.784086);
-const SFO_AIR_PORT = new plugin.google.maps.LatLng(37.615223,-122.389979);
-map.addPolyline({
-  points: [
-    HND_AIR_PORT,
-    SFO_AIR_PORT
-  ],
-  'color' : '#AA00FF',
-  'width': 10,
-  'geodesic': true
+
+document.addEventListener("deviceready", function() {
+  var mapDiv = document.getElementById("map_canvas");
+  var map = plugin.google.maps.Map.getMap(mapDiv);
+
+  map.addEventListener(plugin.google.maps.event.MAP_READY, function() {
+
+      const HND_AIR_PORT = new plugin.google.maps.LatLng(35.548852,139.784086);
+      const SFO_AIR_PORT = new plugin.google.maps.LatLng(37.615223,-122.389979);
+      map.addPolyline({
+        points: [
+          HND_AIR_PORT,
+          SFO_AIR_PORT
+        ],
+        'color' : '#AA00FF',
+        'width': 10,
+        'geodesic': true
+      });
+
+  });
 });
+
 ```
 ![image](https://googledrive.com/host/0B1ECfqTCcLE8OEpGTVlJQ00wenM/polyline.png)
 
