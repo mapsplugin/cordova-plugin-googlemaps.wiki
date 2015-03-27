@@ -69,7 +69,7 @@ polyline.remove();
 
 
 ###Click Event
-As of version 1.1.4, you can listen the click event using `OVERLAY_CLICK` event.
+You can listen the click event using `OVERLAY_CLICK` event.
 ```js
 const HND_AIR_PORT = new plugin.google.maps.LatLng(35.548852,139.784086);
 const SFO_AIR_PORT = new plugin.google.maps.LatLng(37.615223,-122.389979);
