@@ -1,14 +1,19 @@
 ###Add a TileOverlay
-A tile overlay is an image that is fixed to a map. To add an image, call addTileOverlay() method.
+A Tile Overlay is a set of images which are displayed on top of the base map tiles.
+These tiles are displayed like the base map tiles, but you can set the opacity of the tiles.
+
+To add a tileOverlay, call `addTileOverlay()` method.
 The **map.addTileOverlay()** method takes a single overlay options object literal, specifying the initial properties of the tile overlay.
 
-The following fields are available when constructing a ground overlay:
+The following properties are available when constructing a TileOverlay:
 
 Field Name | Type | Description
 ----|------|----
-url | String | The url of the tile image. You must include `<x>`,`<y>` and `<zoom>` strings into your URL.
+tileUrlFormat | String | The url of the tile images. You must include `<x>`,`<y>` and `<zoom>` strings into the URL format.
 visible | Boolean | false if you want to hide the ground overlay.
-zIndex | Number | Specify the zIndex.
+zIndex | Number | Specify the zIndex. (Default: 0)
+tileSize | Number | Specify the tile image size. (Default: 256)
+
 
 
 ```js
