@@ -147,8 +147,12 @@ The alpha value is ignored.
 
 ```js
 map.addMarker({
-  'position': GOOGLE_TOKYO,
-  'icon': 'blue' 
+  position: new plugin.google.maps.LatLng(0, 0),
+  icon: 'blue',
+  'title': "Hello World!\nThis plugin is very awesome!",
+  'snippet': "Tap here!"
+}, function( marker ) {
+  marker.showInfoWindow();
 });
 ```
 ![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_icon-color.png)
