@@ -11,8 +11,8 @@ geodesic | Boolean | Indicates whether the segments of the polygon should be dra
 strokeColor | String | Specify the border color of the polygon. You can specify the [HTML colors]
 strokeWidth | Number | The width of border.
 fillColor | String | Specify the inside color of the polygon. You can specify the [HTML colors]
-visible | Boolean | Set false if you want to hide.
-zIndex | Number | Specify the zIndex.
+visible | Boolean | Set false if you want to hide. (Default: true)
+zIndex | Number | Specify the zIndex. (Default: 2)
 
 ```js
 document.addEventListener("deviceready", function() {
