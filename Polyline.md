@@ -8,10 +8,10 @@ Field Name | Type | Description
 points | Array.[LatLng](./LatLng) | The array of LatLng position.
 visible | Boolean | false if you want to hide.
 geodesic | Boolean | Indicates whether the segments of the polyline should be drawn as geodesics, as opposed to straight lines on the Mercator projection.
-color | String | Specify the border color of the polyline. You can specify the [HTML colors]
+color | String | Specify the border color of the polyline. You can specify the [HTML colors](./Available-HTML-colors)
 width | Number | The width of border.
 visible | Boolean | Set false if you want to hide.
-zIndex | Number | Specify the zIndex.
+zIndex | Number | Specify the zIndex. (Default: 4)
 
 ```js
 const HND_AIR_PORT = new plugin.google.maps.LatLng(35.548852,139.784086);
