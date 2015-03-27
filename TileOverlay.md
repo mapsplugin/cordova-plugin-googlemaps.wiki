@@ -10,11 +10,10 @@ The following properties are available when constructing a TileOverlay:
 Field Name | Type | Description
 ----|------|----
 tileUrlFormat | String | The url of the tile images. You must include `<x>`,`<y>` and `<zoom>` strings into the URL format.
-visible | Boolean | false if you want to hide the ground overlay.
+visible | Boolean | false if you want to hide the ground overlay. (Default: true)
 zIndex | Number | Specify the zIndex. (Default: 0)
-tileSize | Number | Specify the tile image size. (Default: 256)
-
-
+tileSize | Number | Specify the tile image size. Values less than the equivalent of 128 points (e.g. 256 pixels on retina devices) may not perform well and are not recommended. (Default: 256)
+opacity | Number | Specify the tile opacity from 0.0 to 1.0 (Default: 1)
 
 ```js
 map.addTileOverlay({
@@ -37,5 +36,7 @@ getFadeIn() | Boolean  | Get whether the tiles should fade in.
 setFadeIn(Boolean) | void  | Set whether the tiles should fade in.
 getZIndex() | Number  | Return the zIndex of the tile overlay.
 setZIndex(Number) | void  | Set the zIndex of the tile overlay.
+getOpacity() | Number  | Return the opacity of the tile overlay.
+setOpacity(Number) | void  | Set the opacity of the tile overlay.
 clearTileCache() | void  | Remove the tile cache.
 remove() | void  | Remove the tile overlay.
