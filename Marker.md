@@ -10,10 +10,10 @@ title | String | The content of the infoWindow.
 snippet | String | The snippet of the infoWindow.
 position | [LatLng](./LatLng) | The position of the marker.
 infoWindowAnchor |[x, y] | Specify the anchor of the InfoWindow
-draggable | Boolean | Set true if you want to enable to drag the marker. _**Important! Drag starts after long pressed on the marker.**_
-flat | Boolean | Set true if you want to use a flat marker.
-rotation | Number | Set rotation angle.
-visible | Boolean | Set false if you want to hide.
+draggable | Boolean | Set true if you want to enable to drag the marker. (Default: false) _**Important! Drag starts after long pressed on the marker.**_
+flat | Boolean | Set true if you want to use a flat marker. (Default: false)
+rotation | Number | Set rotation angle.  (Default: 0)
+visible | Boolean | Set false if you want to hide.  (Default: true)
 styles | Object | Specify the options for title. See the [description](#text-styling).
 animation | String | Which animation to play when marker is added to a map.
 
