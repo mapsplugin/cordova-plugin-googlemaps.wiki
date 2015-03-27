@@ -130,10 +130,10 @@ map.addMarker({
 As of v1.2.5, you can specify animation for marker.
 
 Available values:
-- plugin.google.maps.Animation.DROP
+- plugin.google.maps.Animation.DROP (*Although the DROP animation bounces in iOS, Android does not bounce.*)
 - plugin.google.maps.Animation.BOUNCE
 
-** Although the DROP animation bounces in iOS, Android does not bounce. **
+
 
 ```js
 map.addMarker({
