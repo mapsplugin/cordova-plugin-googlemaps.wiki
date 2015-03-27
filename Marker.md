@@ -117,6 +117,15 @@ map.addMarker({
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker.setIcon.gif)
 
+###Color Icon
+As of v1.2.5, you can specify HTML color as icon.
+```js
+map.addMarker({
+  'position': GOOGLE_TOKYO,
+  'icon': '#CCFFDD' // also rgb(), hsv(), red/green/blue... are acceptable. The alpha value is ignored.
+});
+```
+
 ###Text Styling
 As of version 1.1.3, the infoWindow displays the text with left-align by default both on Android and iOS.
 However, you can change the style using some options:
