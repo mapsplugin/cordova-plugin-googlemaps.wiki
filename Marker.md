@@ -148,18 +148,17 @@ The alpha value is ignored.
 ```js
 map.addMarker({
   'position': GOOGLE_TOKYO,
-  'icon': '#CCFFDD' 
+  'icon': 'blue' 
 });
 ```
+![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_icon-color.png)
 
-###Color Icon
+###Marker Animation
 As of v1.2.5, you can specify animation for marker.
 
 Available values:
 - plugin.google.maps.Animation.DROP (*Although the DROP animation bounces in iOS, Android does not bounce.*)
 - plugin.google.maps.Animation.BOUNCE
-
-
 
 ```js
 map.addMarker({
