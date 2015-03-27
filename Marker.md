@@ -5,7 +5,7 @@ The following fields are particularly important and commonly set when constructi
 
 Field Name | Type | Description
 ----|------|----
-icon | String &#124; Object | The icon [image url](#simple-icon) or [properties](#scaled-icon). Also you can use HTML color values.
+icon | String &#124; Object | The icon [image url](#simple-icon) or [properties](#scaled-icon). Also you can specify [HTML Color values](#color-icon).
 title | String | The content of the infoWindow.
 snippet | String | The snippet of the infoWindow.
 position | [LatLng](./LatLng) | The position of the marker.
