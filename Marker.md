@@ -112,6 +112,10 @@ map.addMarker({
 You may want to specify scale of the icon to emphasize the marker.
 You can specify the scale size to the marker's icon property using object literals.
 The icon object literal supports only "url" and "size" properties currently. 
+
+**Although this plugin provides the size option, I recommend you should resize your icon image before loading.
+It is effect to reduce the memory usage, and improve your application performance.**
+
 ```js
 var iconSize = {
   width: 92,
