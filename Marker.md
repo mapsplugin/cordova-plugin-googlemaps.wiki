@@ -138,11 +138,13 @@ map.addMarker({
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker.setIcon.gif)
 
 ###Color Icon
-As of v1.2.5, you can specify HTML color as icon.
+As of v1.2.5, you can specify [HTML color](./Available-HTML-colors) as icon.
+The alpha value is ignored.
+
 ```js
 map.addMarker({
   'position': GOOGLE_TOKYO,
-  'icon': '#CCFFDD' // also rgb(), hsv(), red/green/blue... are acceptable. The alpha value is ignored.
+  'icon': '#CCFFDD' 
 });
 ```
 
