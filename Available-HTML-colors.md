@@ -12,8 +12,8 @@ These are available values:
 - color names
 
 Following color names are available:
+
 color name | value
--------------------
 alideblue | #f0f8ff
 antiquewhite | #faebd7
 aqua | #00ffff
