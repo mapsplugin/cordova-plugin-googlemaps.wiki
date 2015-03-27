@@ -34,6 +34,10 @@ document.addEventListener("deviceready", function() {
     map.addMarker({
       'position': GOOGLE,
       'title': "Hello GoogleMap for Cordova!"
+    }, function(marker) {
+
+      marker.showInfoWindow();
+
     });
 
   });
