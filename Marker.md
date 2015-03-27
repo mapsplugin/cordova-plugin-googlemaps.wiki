@@ -58,7 +58,7 @@ marker.showInfoWindow();
 The Phonegap-GoogleMaps-Plugin accepts the strings which include multiple line.
 ```js
 map.addMarker({
-  'position': GOOGLE_NY,
+  'position': new plugin.google.maps.LatLng(0, 0),
   'title': ["Hello Google Map for", "Cordova!"].join("\n"),
   'snippet': "This plugin is awesome!"
 }, function(marker) {
