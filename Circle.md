@@ -97,3 +97,4 @@ setStrokeWidth(Number) | void | Set the border width.
 setVisible(Boolean) | void | Set false if you want to hide.
 setZIndex(Number) | void | Set the zIndex.
 setRadius(Number) | void | Set the radius in meter.
+getMap() | [Map](./Map)  | Return the map instance.
