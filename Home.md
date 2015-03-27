@@ -1,12 +1,3 @@
-###Development for new features are suspended for a while (2014/10 - ) 
-
-I have stopped the development until the [issues](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues) becomes under 10, and until I've done the development of the marker cluster.
-
-You can still request the new feature on the issue list though, but it will be pending.
-
-Bug reports are welcome always.
-
----
 Welcome to the phonegap-googlemaps-plugin!
 
 * [Release notes](./Release-Notes)
