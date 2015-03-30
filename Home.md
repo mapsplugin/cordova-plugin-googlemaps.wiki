@@ -2,6 +2,8 @@ Welcome to the phonegap-googlemaps-plugin!
 
 * [Release notes](./Release-Notes)
 
+* [Before bug reporting, please read here](./Before-bug-reporting)
+
 ---
 * Introduction
   * [How different between JavaScritp API (web) and the mobile SDKs (native) ](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/How-different-are-the-JavaScript-APIs-%28web%29-and-the-mobile-SDKs-%28native%29/)
