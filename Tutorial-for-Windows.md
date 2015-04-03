@@ -32,7 +32,7 @@ C:\test\HelloMap> cordova platform add android
 
 ###3. Displaying the certificate fingerprint
 
-**Remember**: In the following example, we are displaying the **debug** certificate. Be sure to do the same for the keystore you use to sign your app before publishing it to the Play Store.
+**Remember**: In the following example, we are displaying the **debug** certificate. Be sure to do the same for the keystore you use to sign your app before publishing it.
 
 * Find the **keytool**
  * Windows Vista and Windows 7: C:\Users\your_user_name\.android\
