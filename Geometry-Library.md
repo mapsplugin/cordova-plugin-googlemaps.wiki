@@ -1,8 +1,8 @@
-##Encoding Methods
+## Encode / decode the path
 
 Paths within the PhoneGap-GoogleMaps-Plugin are often specified as an Array of [LatLng](./LatLng) objects.
 However, passing around such an array is often bulky.
-You may instead use Google's polyline encoding algorithm to compress a given path, which you can later decompress through decoding.
+You may instead use Google's [polyline encoding algorithm](https://developers.google.com/maps/documentation/utilities/polylinealgorithm) to compress a given path, which you can later decompress through decoding.
 
 The geometry library contains an encoding namespace for geometry to encode and decode polylines.
 
