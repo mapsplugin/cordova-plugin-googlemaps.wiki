@@ -6,7 +6,7 @@ You may instead use Google's polyline encoding algorithm to compress a given pat
 
 The geometry library contains an encoding namespace for geometry to encode and decode polylines.
 
-The static method encodePath() encodes the given path. You may pass either an array of LatLngs.
+The static method encodePath() encodes the given path. You can pass an array of LatLngs.
 
 To decode an encoded path, simply call decodePath() passing the method the encoded string.
 
@@ -34,11 +34,11 @@ alert(encodedPath);
 ### Example: decodePath()
 ```js
 var encodedPolygon = "uyb~FupbzYqAoK|H{@~FaFjCxInFdGkBlEn@|FeEPmA|EaGsDiIUr@_L";
-var precision = 5;
+var precision = 5; //option
 map.addPolygon({
-        'points': plugin.google.maps.geometry.encoding.decodePath(encodedPolygon, precision),
-        'strokeColor' : '#AA00FF',
-        'strokeWidth': 5,
-        'fillColor' : '#880000'
-}, onPolygonAdded);
+    'points': plugin.google.maps.geometry.encoding.decodePath(encodedPolygon, precision),
+    'strokeColor' : '#AA00FF',
+    'strokeWidth': 5,
+    'fillColor' : '#880000'
+});
 ```
