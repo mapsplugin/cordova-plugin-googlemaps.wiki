@@ -10,4 +10,6 @@ If your manifest file keeps getting overwritten with the debug key, you can use 
 
 `grep -rnw 'directory' -e 'YOUR_GOOGLE_MAPS_KEY'`
 
+directory would be your current directory, './'
+
 Good luck.
