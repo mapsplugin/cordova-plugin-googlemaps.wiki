@@ -69,7 +69,7 @@ $> cd HelloMap/
 $> plugman install --platform android --project . https://github.com/wf9a5m75/phonegap-googlemaps-plugin#test --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE"
 ```
 
-###5. Change the AndroidManifest.xml and MainActivity.java
+###5. Change the AndroidManifest.xml and HelloMap.java
 
 In order to change the background color of the WebView as transparent, you need to modify the application settings **by your hand**.
 
@@ -77,6 +77,21 @@ Open `AndroidManifest.xml`, find `android:theme="@android:style/Theme.Black.NoTi
 ![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/change_theme.png)
 
 
+After that, open `src/com/example/myapp/HelloMap.java`, then add the following two lines like the below image.
+```java
+@Override
+protected void onXWalkReady() {
+    XWalkPreferences.setValue(XWalkPreferences.ANIMATABLE_XWALK_VIEW, false);  // <!-- Add this line
+
+    super.init();
+
+    this.appView.setZOrderOnTop(true);  // <!-- Add this line
+
+    // Set by <content src="index.html" /> in config.xml
+    loadUrl(launchUrl);
+}
+```
+![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/add_two_lines.png)
 
 
 ###6. Change the assets/www/index.html
@@ -124,25 +139,4 @@ For Android, just type these commands:
 $> cd HelloMap/
 $> ./cordova/run android
 ```
-![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
-
-If you want to run this plugin on Android Emulator, please read this page.
-[Run on Android Emulator](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android-Emulator)
-
-For iOS, you need to install Node.js modules once before running.
-```bash
-$> npm -g install ios-sim ios-deploy
-```
-
-then type these commands:
-```bash
-$> cordova build ios
-$> cordova run ios
-```
-![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map_ios.gif)
-
-In order to stop the app, [command] + [D]
-
-### What's next?
-There are many features! Check out the wiki page:
-https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki
+![preview](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/crosswalk-map.png)
