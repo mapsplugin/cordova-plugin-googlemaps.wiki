@@ -11,6 +11,10 @@ It means there might be some bugs in the plugin.
 
 To use this plugin with Crosswalk Project, please follow the below instructions.
 
+###0. Requirement
+```bash
+$> npm install -g plugman
+```
 
 ###1. Download Crosswalk and initialize
 
@@ -30,21 +34,13 @@ $> cd crosswalk-cordova-14.42.329.0-arm/
 $> mv ../crosswalk-webview-14.42.329.0-arm xwalk_core_library  
 ```
 
-###2. Link to 
-
-
-###1. Create a project
+###2. Create a project
 ```bash
-$> cordova create HelloMap com.example.myapp HelloMap
+$> cd crosswalk-cordova-14.42.329.0-arm/
+$> ./bin/create HelloMap com.example.myapp HelloMap
 ```
 
-###2. Add platforms
-```bash
-$> cd HelloMap/
-$> cordova platform add android ios
-```
-
-###3. _(Only for Android)_ Displaying the debug certificate fingerprint
+###3. Obtain the Google Maps API Key for Android
 * Find the **keytool**.
  * OS X and Linux: ~/.android/
 
@@ -54,7 +50,6 @@ keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -sto
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/android_keystore.png)
 
-###4a. Obtain the Google Maps API Key for Android
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
 * Register your project
 * Turn on **Google Maps Android API v2**
@@ -64,26 +59,27 @@ keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -sto
 * Write down the API Key
 See [the official document: Get an Android certificate and the Google Maps API key]
 
-###4b. Obtain the Google Maps API Key for iOS
-* Go to [Google APIs Console](https://code.google.com/apis/console/).
-* Register your project
-* Turn on **Google Maps SDK for iOS**
-* Click [Create new iOS key] button
-* Enter one or more bundle identifiers as listed in your application's .plist file(com.example.myapp)
-* Write down the API Key
-See [the official document: Obtaining an API Key](https://developers.google.com/maps/documentation/ios/start#obtaining_an_api_key)
-
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_console.png)
 
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
 
-###5. Install this plugin
+###4. Install this plugin
 ```bash
-$> cordova plugin add plugin.google.maps --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
+$> cd HelloMap/
+$> plugman install --platform android --project . https://github.com/wf9a5m75/phonegap-googlemaps-plugin#test --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE"
 ```
-*In case of PhoneGap, you also need to use the Cordova CLI. Check out [PhoneGap Usage](./Phonegap-Usage).
 
-###6. Change the www/index.html
+###5. Change the AndroidManifest.xml and MainActivity.java
+
+In order to change the background color of the WebView as transparent, you need to modify the application settings **by your hand**.
+
+Open `AndroidManifest.xml`, find `android:theme="@android:style/Theme.Black.NoTitleBar"`, then change to `android:theme="@android:style/Theme.Translucent.NoTitleBar"`.
+![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/change_theme.png)
+
+
+
+
+###6. Change the assets/www/index.html
 ```html
 <!DOCTYPE html>
 <html>
@@ -125,8 +121,8 @@ $> cordova plugin add plugin.google.maps --variable API_KEY_FOR_ANDROID="YOUR_AN
 ###7. Build and Run
 For Android, just type these commands:
 ```bash
-$> cordova build android
-$> cordova run android
+$> cd HelloMap/
+$> ./cordova/run android
 ```
 ![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
 
