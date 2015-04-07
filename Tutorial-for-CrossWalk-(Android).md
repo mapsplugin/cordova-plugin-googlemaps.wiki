@@ -77,8 +77,11 @@ Open `AndroidManifest.xml`, find `android:theme="@android:style/Theme.Black.NoTi
 ![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/change_theme.png)
 
 
-After that, open `src/com/example/myapp/HelloMap.java`, then add the following two lines like the below image.
+After that, open `src/com/example/myapp/HelloMap.java`, then add the following three lines like the below image.
 ```java
+import org.xwalk.core.XWalkPreferences;﻿  // <!-- Add this line
+
+
 @Override
 protected void onXWalkReady() {
     XWalkPreferences.setValue(XWalkPreferences.ANIMATABLE_XWALK_VIEW, false);  // <!-- Add this line
@@ -91,7 +94,7 @@ protected void onXWalkReady() {
     loadUrl(launchUrl);
 }
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/add_two_lines.png)
+![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/add_three_lines.png)
 
 
 ###6. Change the assets/www/index.html
