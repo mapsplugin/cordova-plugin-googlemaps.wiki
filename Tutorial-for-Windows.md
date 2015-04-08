@@ -63,8 +63,8 @@ C:\test\HelloMap> cordova plugin add plugin.google.maps --variable API_KEY_FOR_A
 Edit your config.xml and add the following
 ```xml
 <vs:plugin name="plugin.google.maps" version="1.2.5">
-	<param name="API_KEY_FOR_ANDROID" value="$API_KEY" />
-	<param name="API_KEY_FOR_IOS" value="$API_KEY" />
+	<param name="API_KEY_FOR_ANDROID" value="YOUR_API_KEY_IS_HERE" />
+	<param name="API_KEY_FOR_IOS" value="YOUR_API_KEY_IS_HERE" />
 </vs:plugin>
 ```
 https://msdn.microsoft.com/en-us/library/dn757051.aspx
