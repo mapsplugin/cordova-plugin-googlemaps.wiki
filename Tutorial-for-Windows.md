@@ -59,6 +59,15 @@ Execute the below command.
 C:\test\HelloMap> cordova plugin add plugin.google.maps --variable API_KEY_FOR_ANDROID="YOUR_API_KEY_IS_HERE"
 ```
 *In case of PhoneGap, you also need to use the Cordova CLI. Check out [PhoneGap Usage](./Phonegap-Usage).
+### Using Visual studio + Cordova?
+Edit your config.xml and add the following
+```xml
+<vs:plugin name="plugin.google.maps" version="1.2.5">
+	<param name="API_KEY_FOR_ANDROID" value="$API_KEY" />
+	<param name="API_KEY_FOR_IOS" value="$API_KEY" />
+</vs:plugin>
+```
+https://msdn.microsoft.com/en-us/library/dn757051.aspx
 
 ###6. Change the www/index.html
 ```html
