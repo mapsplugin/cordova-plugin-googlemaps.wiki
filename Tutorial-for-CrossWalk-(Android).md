@@ -66,7 +66,7 @@ See [the official document: Get an Android certificate and the Google Maps API k
 ###4. Install this plugin
 ```bash
 $> cd HelloMap/
-$> plugman install --platform android --project . https://github.com/wf9a5m75/phonegap-googlemaps-plugin#test --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE"
+$> plugman install --platform android --project . --plugin https://github.com/wf9a5m75/phonegap-googlemaps-plugin#test --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE"
 ```
 
 ###5. Change the AndroidManifest.xml and HelloMap.java
