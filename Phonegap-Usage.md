@@ -154,12 +154,8 @@ $> phonegap run ios
 
 -----
 
-#PhoneGap Build is not available
-Since PhoneGap Build does not allow to use native binaries, such as jar file.
-However this plugin leverages the binary files of Google Maps Android API v2 and Google Maps SDK for iOS.
-These files are developed by Google, and they are not open source code.
-
-Because of that, you **CAN NOT USE** PhoneGap Build service.
+#PhoneGap Build
+https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/411#issuecomment-75452290
 
 -----
 #Alternative service of PhoneGap Build
