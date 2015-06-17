@@ -71,7 +71,7 @@ map.addCircle({
   'strokeWidth': 5,
   'fillColor' : '#880000'
 }, function(circle) {
-  circle.on(plugin.google.maps.event.OVERLAY_CLICK, function(overlay, latLng) {
+  circle.on(plugin.google.maps.event.OVERLAY_CLICK, function(overlay) {
     circle.setFillColor("blue");
     circle.setStrokeColor("red");
     circle.setStrokeWidth(10);
