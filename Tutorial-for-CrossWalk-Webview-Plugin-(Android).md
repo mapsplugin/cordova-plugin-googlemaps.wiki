@@ -12,7 +12,7 @@ $> cd HelloMap & cordova platform add android
 
 ###2. Add Crosswalk webview plugin
 ```bash
-$> cordova plugin add cordova-plugin-webview-plugin
+$> cordova plugin add cordova-plugin-crosswalk-webview
 ```
 You can refer to https://www.npmjs.com/package/cordova-plugin-crosswalk-webview#configure to configure Crosswalk version, requires Crosswalk 14+.
 
@@ -55,7 +55,7 @@ Open `AndroidManifest.xml`, find `android:theme="@android:style/Theme.Black.NoTi
 
 After that, open `HelloMap/platforms/android/src/com/example/map/MainActivity.java`, then add the following two lines.
 ```java
-import org.xwalk.core.XWalkPreferences;﻿  // <!-- Add this line
+import org.xwalk.core.XWalkPreferences;  // <!-- Add this line
 
 public class MainActivity extends CordovaActivity
 {
