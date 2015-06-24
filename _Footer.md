@@ -4,7 +4,7 @@ If you get an error, feel free to ask me on the [official community](https://plu
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
 * [Error shooting: symbol(s) not found for architecture i386](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Error-shooting:-symbol(s)-not-found-for-architecture-i386)
 * [Problem with OnsenUI (maybe ionic too)](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/199#issuecomment-56475636)
-* [Scrollview not found using cordova>=5.0.0? Have a look at this issue.](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/516)
+* [Scrollview not found using cordova>=5.0.0.](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/516)
 
 ###Debugging
 * [Debugging iOS PhoneGap Apps with Safari's Web Inspector](http://phonegap-tips.com/articles/debugging-ios-phonegap-apps-with-safaris-web-inspector.html)
