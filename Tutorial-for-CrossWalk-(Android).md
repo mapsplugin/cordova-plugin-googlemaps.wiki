@@ -1,3 +1,6 @@
+## DON'T USE THIS GUIDE ANYYMORE. PLEASE USE https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Tutorial-for-CrossWalk-Webview-Plugin-%28Android%29 INSTEAD
+
+
 ![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/crosswalk-landing-banner.jpg)
 Intel Crosswalk-project can generate Apache Cordova application, but that includes Chromium engine inside the app.
 The benefit of this is that JavaScript runs on V8 JavaScript engine, which is the same as Chrome Browser, your JavaScript runs faster than regular WebView JavaScript engine.
