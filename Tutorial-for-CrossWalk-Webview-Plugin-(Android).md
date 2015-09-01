@@ -14,7 +14,13 @@ $> cd HelloMap & cordova platform add android
 ```bash
 $> cordova plugin add cordova-plugin-crosswalk-webview
 ```
-You can refer to https://www.npmjs.com/package/cordova-plugin-crosswalk-webview#configure to configure Crosswalk version, requires Crosswalk 14+.
+
+Just add following lines to your config.xml
+```xml
+<preference name="xwalkVersion" value="14+" />
+```
+
+You can refer to https://www.npmjs.com/package/cordova-plugin-crosswalk-webview#configure to configure Crosswalk version, requires Crosswalk 14+
 
 ###3. Obtain the Google Maps API Key for Android
 * Find the **keytool**.
@@ -125,4 +131,21 @@ For Android, just type these commands:
 $> cd HelloMap/
 $> ./cordova/run android
 ```
-![preview](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/crosswalk-map.png)
+
+###8. Troubleshooting
+
+Thus it is not related to this plugin, there is currently a bug with Crosswalk 14+. If you get something like 
+```log
+platforms/android/src/org/crosswalk/engine/XWalkCordovaCookieManager.java:22: error: cannot find symbol
+import org.xwalk.core.internal.XWalkCookieManager;
+```
+open ```platforms/android/src/org/crosswalk/XWalkCordovaCookieManager.java``` and change
+```java
+import org.xwalk.core.internal.XWalkCookieManager;
+```
+to
+```java
+import org.xwalk.core.XWalkCookieManager;
+```
+
+This will fix the error message on compile.
