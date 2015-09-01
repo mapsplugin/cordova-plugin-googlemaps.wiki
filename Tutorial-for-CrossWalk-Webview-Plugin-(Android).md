@@ -15,7 +15,7 @@ $> cd HelloMap & cordova platform add android
 $> cordova plugin add cordova-plugin-crosswalk-webview
 ```
 
-Just add following lines to your config.xml
+Just add following lines to your config.xml (android section)
 ```xml
 <preference name="xwalkVersion" value="14+" />
 ```
