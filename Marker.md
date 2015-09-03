@@ -157,6 +157,26 @@ map.addMarker({
 ```
 ![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_icon-color.png)
 
+###Max-width for InfoWindow
+As of v.1.2.9, you can specify maxWidth for InfoWindow (submit styles object to marker)
+
+```js
+map.addMarker (
+    {
+        "position": position,
+
+        "title": "This is the title.",
+        "snippet": "And the description of this marker.",
+
+        "styles": {
+            "maxWidth": "80%" // can also be numeric 0.0 to 1.0
+        },
+
+        // allows all users to drag the marker.
+        "draggable": false
+    },
+```
+
 ###Marker Animation
 As of v1.2.5, you can specify animation for marker.
 
