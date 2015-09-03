@@ -159,6 +159,7 @@ map.addMarker({
 
 ###Max-width for InfoWindow
 As of v.1.2.9, you can specify maxWidth for InfoWindow (submit styles object to marker)
+This can be percentage (%) or just a numeric value from 0.0 to 1.0 for percentile representation, or the numeric width in pixels.
 
 ```js
 map.addMarker (
@@ -169,11 +170,8 @@ map.addMarker (
         "snippet": "And the description of this marker.",
 
         "styles": {
-            "maxWidth": "80%" // can also be numeric 0.0 to 1.0
-        },
-
-        // allows all users to drag the marker.
-        "draggable": false
+            "maxWidth": "80%" // This can be percentage (%) or just a numeric value from 0.0 to 1.0 for percentile representation, or the numeric width in pixels.
+        }
     },
 ```
 
