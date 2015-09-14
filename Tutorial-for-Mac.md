@@ -7,8 +7,12 @@ To install this plugin, you need to prepare your API keys for both **Google Maps
 
 Developing an application with the Google Maps SDK for iOS requires the following:
 
-* Xcode 5.0 or later.
+* Xcode 6.3 or later.
 * iOS SDK 7.0 or later.
+
+Required XCode Version is 6.3+. The minimum target iOS version for Google Maps SDK for iOS is now 7.0. Version 6.0 is no longer supported. This release requires the following additional dependencies in your project: Accelerate.framework, CoreBluetooth.framework, CoreGraphics.framework, Security.framework
+
+This will be set automatically when you install with CLI.
 
 ###0. Requirements
 Before getting started you need to set up your environment properly.
