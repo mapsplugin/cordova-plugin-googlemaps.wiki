@@ -42,7 +42,8 @@ $> cordova -v
 Also you should install the latest versions.
 ![the latest versions of Android SDK platform-tools and Android SDK build-tools](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step0.gif)
 
-It's also important to install the Google Repository.
+**It's also important to install the Android Support Repository, Library, Play Services and Google Repository.**
+![](https://cloud.githubusercontent.com/assets/504909/9845520/cb08e278-5acb-11e5-9cd6-cc4d98abb2cc.png)
 
 
 ###1. Create a project
