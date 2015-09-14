@@ -36,11 +36,14 @@ $> echo $JAVA_HOME
 /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
 
 $> cordova -v
-3.6.3-0.2.13
+5.2.0
 ```
 
 Also you should install the latest versions.
 ![the latest versions of Android SDK platform-tools and Android SDK build-tools](https://raw.github.com/wf9a5m75/phonegap-googlemaps-plugin/Images/installation_mac/step0.gif)
+
+It's also important to install the Google Repository.
+
 
 ###1. Create a project
 ```bash
