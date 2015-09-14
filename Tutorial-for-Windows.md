@@ -17,6 +17,9 @@ Before getting start this tutorial, please confirm your environment.
 Also you should install the latest versions of **Android SDK Platform-tools** and **Android SDK Build-tools**.
 ![the latest versions of Android SDK platform-tools and Android SDK build-tools](https://f.cloud.github.com/assets/167831/2423701/b7ebbcc6-ab9d-11e3-9431-47d7c6432ca2.JPG)
 
+**It's also important to install the Android Support Repository, Library, Play Services and Google Repository.**
+![](https://cloud.githubusercontent.com/assets/504909/9845520/cb08e278-5acb-11e5-9cd6-cc4d98abb2cc.png)
+
 ###1. Create a project
 ```shell
 C:\> mkdir C:\test
