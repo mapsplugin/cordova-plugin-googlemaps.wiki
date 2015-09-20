@@ -1,8 +1,11 @@
 I will update this change log with each new release of the phonegap-googlemaps-plugin.
 The change log will list releases by date and will include any new features and bug fixes.
 
-## Version 1.3.0 - 09/14/2015
+## Version 1.3.1 - 09/21/2015
 
+- Fixed #630 (no google-volley dependencies anymore, increase start-up speed)
+- Better URL Support on iOS for KML and GroundOverlay (support for any valid NSURL resource)
+- Changed all http class to https
 - Updated Google Maps iOS SDK to 1.10.2
 
 **INFORMATION**
