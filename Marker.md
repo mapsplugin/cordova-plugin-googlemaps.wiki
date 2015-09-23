@@ -46,12 +46,13 @@ document.addEventListener("deviceready", function() {
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker0.png)
 
 
-###Show InfoWindow
+###Show/hide InfoWindow
 Typically, an infoWindow is shown when you click a marker.
-To show the infoWindow of the marker programmatically, call the marker.showInfoWindow() method.
+To show the infoWindow of the marker programmatically, call the marker.showInfoWindow() method. You can also hide the infoWindow with the marker.hideInfoWindow() method.
 
 ```js
 marker.showInfoWindow();
+marker.hideInfoWindow();
 ```
 
 ###Add a marker with multiple line
