@@ -60,6 +60,9 @@ Open `AndroidManifest.xml`, find `android:theme="@android:style/Theme.Black.NoTi
 
 
 After that, open `HelloMap/platforms/android/src/com/example/map/MainActivity.java`, then add the following two lines.
+
+HelloMap = Name of you App
+com/example/map = Name of your identifier (in this case com.example.map, you need to change that tou your own path)
 ```java
 import org.xwalk.core.XWalkPreferences;  // <!-- Add this line
 
