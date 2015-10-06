@@ -1,6 +1,19 @@
 * [Check the availability of the map](http://goo.gl/dvc8uw)
 * [Implement the legal notice](http://goo.gl/Eq2c2p)
 
+### Important notice
+Since plugin version 1.3.3, we will check if the StatusBar Plugin is installed, and substract -20px from the map-height and also move the y-offset by -20px. This will not affect you when you're using StatusBar with default settings, but it will affect you, when you set `StatusBar.overlaysWebView(false)`
+
+To fix this 20px Bottom-Problem, just add 20 extra pixels to your #map_canvas (with jQuery or vanilla js)
+
+I do something like this
+```js
+// default (when overlayed)
+$('#map_canvas').css('height', $('.ons-page-inner:last').height());
+// when not overlayed
+$('#map_canvas').css('height', $('.ons-page-inner:last').height() + 20);
+```
+
 ### Create a map
 First of all, you need to initialize the map **after the deviceready** event.
 [`plugin.google.maps.Map.getMap()`](Map.getMap()) is a static method.
