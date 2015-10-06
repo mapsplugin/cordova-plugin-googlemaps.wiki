@@ -14,6 +14,8 @@ $('#map_canvas').css('height', $('.ons-page-inner:last').height());
 $('#map_canvas').css('height', $('.ons-page-inner:last').height() + 20);
 ```
 
+Please ignore my ons-page-inner, this is just an example (im my case, I need exactly the height of ons-page-inner)
+
 ### Create a map
 First of all, you need to initialize the map **after the deviceready** event.
 [`plugin.google.maps.Map.getMap()`](Map.getMap()) is a static method.
