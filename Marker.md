@@ -16,7 +16,7 @@ rotation | Number | Set rotation angle.  (Default: 0)
 visible | Boolean | Set false if you want to hide.  (Default: true)
 styles | Object | Specify the options for title. See the [description](#text-styling).
 animation | String | Which animation to play when marker is added to a map.
-zIndex | int | **iOS only** Higher zIndex value overlays will be drawn on top of lower zIndex value tile layers and overlays. 
+zIndex | int | **iOS only, Plugin Version >= 1.3.3** Higher zIndex value overlays will be drawn on top of lower zIndex value tile layers and overlays. (You're able to run this on Android, but it will have no effect)
 
 ```js
 document.addEventListener("deviceready", function() {
@@ -414,7 +414,7 @@ getHashCode() | String  | Return the marker hash code.
 remove() | void  | Remove the marker completely.
 setOpacity(alpha) | void  | Change the marker opacity.
 getOpacity() | Number  | Return the marker opacity.
-setZIndex() | int  | **iOS only, Plugin Version 1.3.3+** Higher zIndex value overlays will be drawn on top of lower zIndex value tile layers and overlays.
+setZIndex() | int  |  **iOS only, Plugin Version >= 1.3.3** Higher zIndex value overlays will be drawn on top of lower zIndex value tile layers and overlays. (You're able to run this on Android, but it will have no effect)
 setIconAnchor(x, y) | void  | Change the info window anchor. This defaults to 50% from the left of the image and at the bottom of the image.
 setInfoWindowAnchor(x, y) | void  | Change the info window anchor. This defaults to 50% from the left of the image and at the top of the image.
 setDraggable(Boolean) | void  | Set true if you allows all users to drag the marker.
