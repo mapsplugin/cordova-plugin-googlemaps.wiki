@@ -4,7 +4,7 @@
 ### Important notice
 Since plugin version 1.3.3, we will check if the StatusBar Plugin is installed, and substract -20px from the map-height and also move the y-offset by -20px. This will not affect you when you're using StatusBar with default settings, but it will affect you, when you set `StatusBar.overlaysWebView(false)`
 
-To fix this 20px Bottom-Problem, just add 20 extra pixels to your #map_canvas (with jQuery or vanilla js)
+To fix this 20px white bottom problem, just add 20 extra pixels to your #map_canvas (with jQuery or vanilla js)
 
 I do something like this
 ```js
@@ -19,8 +19,10 @@ Please ignore my ons-page-inner, this is just an example (im my case, I need exa
 ### Create a map
 First of all, you need to initialize the map **after the deviceready** event.
 [`plugin.google.maps.Map.getMap()`](Map.getMap()) is a static method.
-Since this plugin provides singleton map, if a map has not created, return the map, and if a map has created, return the same map instance.
-You can not create multiple maps currently.
+Since this plugin provides singleton map, if a map was not created, it will return the map, and if a map was created, it will return the map instance.
+
+**You can not create multiple maps currently. (and near future)**
+
 ```js
 document.addEventListener("deviceready", function() {
   // Define a div tag with id="map_canvas"
@@ -47,14 +49,14 @@ function onMapInit(map) {
 ----
 
 ###How does the plugin work?
-As of version 1.2.0, you can put any HTMLs on the map.
+As of version 1.2.0, you can put any HTML element on top of the map.
 You need to understand how this works.
 
-The map is native view, not JavaScript.
-It means the map and the browser are different view, the map is not rendered on the browser view, such as HTML.
+The map is a native view, not related to JavaScript.
+It means the map and the browser are different views, the map is not rendered inside the browser view, such as HTML.
 
-In order to put HTML contents on the map, the map places under the browser view.
-And HTML background color must be transparent (The plugin changes automatically).
+In order to put HTML content on top of the map, the map places itself under the browser-view.
+HTML background of every single parent node must be transparent (rgba(0,0,0,0), the plugin changes this automatically for you. Keep in mind, that absolute positioned elements with width and height set to 100% will not be recongnized as parent-nodes (when there are not wrapped around the map) and need to set to transparent manually. Please use the search function for more infos).
 
 If you want to change the background color of your app, use [`map.setBackgroundColor()`](http://goo.gl/YH4CQ0)
 
@@ -63,8 +65,8 @@ If you want to change the background color of your app, use [`map.setBackgroundC
 ----
 
 ###Put HTML elements on the map
-You can put any HTMLs on the map, such as button and input field.
-The html elements under the map_canvas div, the plugin watches their position.
+You can put any HTML element on top of the map, such as buttons and input field.
+The html elements inside of the map_canvas `<div id="map_cavas"><element></el></div>` will change theire position with the map, the plugin will watch for it. (not when you touch, but when you move it with CSS, or a push-menu etc)
 ```html
 <div id="map_canvas">
   <div id="searchBox">
@@ -85,11 +87,11 @@ Example:
 
 ---
 ###map.setClickable()
-If you want to show your HTML above the map, such as sidebar,
-you need to use `map.setClickable( false )` before showing it.
+If you want to show your HTML above the map, such as a sidebar,
+you need to use `map.setClickable( false )` before showing it. (otherwise the click will be passed to the map). You don't need to use this, when your content is inside of the map_canvas div, only when outside of it)
 
-Because the plugin watches **ONLY** under the map_canvas div, not others.
-That's why you need to call `map.setClickable( false )` to be clickable the HTML (sidebar),
+Because the plugin watches **ONLY** elements inside of the map_canvas div, not others.
+That's why you need to call `map.setClickable( false )` to be clickable (eg. sidebar),
 then call `map.setClickable( true )` after closing.
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/sidebar.gif)
@@ -97,7 +99,7 @@ then call `map.setClickable( true )` after closing.
 
 ###Listen events
 You can listen several events, such as map clicked.
-Available events for Map class are the below:
+Available events for Map class are the following below:
  * MAP_CLICK
  * MAP_LONG_CLICK
  * MY_LOCATION_BUTTON_CLICK
@@ -134,7 +136,7 @@ function onMapCameraChanged(position) {
 ----
 
 ###Change the map type
-You can choose the map type using **setMapTypeId()** method.
+You can choose the map type using with **setMapTypeId()**
 Available map types are `ROADMAP`, `SATELLITE`, `HYBRID`, `TERRAIN` and `NONE`.
 ```js
 map.setMapTypeId(plugin.google.maps.MapTypeId.HYBRID);
@@ -146,9 +148,9 @@ map.setMapTypeId(plugin.google.maps.MapTypeId.HYBRID);
 ###Move the camera
 Google Maps for mobile has a view camera.
 You see the map via the camera, thus if you want to show a specific location, you need to move the camera.
-To do that, this plugin provides **animateCamera()** and **moveCamera()** methods.
-The **animateCamera()** moves the camera with animation, while the other hand without animation.
-Default animation time of **animateCamera()** method is 5 seconds.
+To do that, this plugin provides **animateCamera()** and **moveCamera()**
+**animateCamera()** moves the camera with animation, while moveCamera will change the view without animation.
+Default animation time of **animateCamera()**: 5 seconds (5000 ms).
 ```js
 map.animateCamera({
   'target': GOOGLE,
@@ -158,8 +160,8 @@ map.animateCamera({
 });
 ```
 
-Both methods take a callback function as the second argument.
-This callback is involved when the movement is finished.
+Both methods take a callback function as second argument.
+This callback is involved when the position has changed completely.
 ```js
 map.moveCamera({
   'target': STATUE_OF_LIBERTY,
@@ -175,8 +177,8 @@ map.moveCamera({
 
 ----
 
-###Move the camera within the specified duration time
-The **animateCamera()** acepts the duration time for animating with **duration** option.
+###Move the camera within a specified duration time
+The **animateCamera()** accepts duration time for animating within **duration** seconds.
 If you want to animate slowly, you can specify the duration in millisecond.
 ```js
 map.animateCamera({
@@ -184,7 +186,7 @@ map.animateCamera({
   'tilt': 60,
   'zoom': 18,
   'bearing': 140,
-  'duration': 10000
+  'duration': 10000 // 10 seconds
 });
 ```
 
@@ -193,23 +195,24 @@ map.animateCamera({
 ----
 
 ###Get the camera position
-If you want to know the camera position, just call **getCameraPosition()** method.
+If you want to know the camera position, just call **getCameraPosition()**
 ```js
 map.getCameraPosition(function(camera) {
-  var buff = ["Current camera position:\n",
+  var data = ["Current camera position:\n",
       "latitude:" + camera.target.lat,
       "longitude:" + camera.target.lng,
       "zoom:" + camera.zoom,
       "tilt:" + camera.tilt,
       "bearing:" + camera.bearing].join("\n");
-  alert(buff);
+  alert(data);
 });
 ```
 
 ----
 
 ###Get my location
-If you want to know where you are, just call **getMyLocation()** method.
+If you want to know where you are, just call **getMyLocation()** (I recommend to use cordova-geolocation-plugin instead, it works much more stable ans has a lot more functions. You can pass the results back to the maps plugin).
+
 ```js
 var onSuccess = function(location) {
   var msg = ["Current your location:\n",
@@ -237,7 +240,7 @@ map.getMyLocation(onSuccess, onError);
 ----
 
 ###Get the visible region
-If you want to know the coordinates of the corners (Left/Top and Right/Bottom), call the `map.getVisibleRegion()`.
+If you want to know the coordinates of the corners (left/top and right/bottom), call the `map.getVisibleRegion()`.
 ```js
 map.getVisibleRegion(function(latLngBounds) {
   alert(latLngBounds.northeast.toUrlValue() + ", " + latLngBounds.southwest.toUrlValue()); 
@@ -245,7 +248,7 @@ map.getVisibleRegion(function(latLngBounds) {
 ```
 
 Related pages:
-* [LatLngBounds.contains()](./LatLngBounds.contains()) : Detects the given coordinates are in the bounds or not.
+* [LatLngBounds.contains()](./LatLngBounds.contains()) : Detects if the given coordinates are in the bounds or not.
 
 ***
 #Map Class Reference
