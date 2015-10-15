@@ -1,10 +1,12 @@
 ###0. Requirement
+*skip to 2) if you already have a project*
 ```bash
 $> npm install cordova -g
 (Cordova CLI >= 5.0.0)
 ```
 
 ###1. Create a project
+*skip to 3) if you already have a project*
 ```bash
 $> cordova create HelloMap com.example.myapp HelloMap
 $> cd HelloMap & cordova platform add android
@@ -22,7 +24,8 @@ Just add following lines to your config.xml (android section)
 
 You can refer to https://www.npmjs.com/package/cordova-plugin-crosswalk-webview#configure to configure Crosswalk version, requires Crosswalk 14+
 
-###3. Obtain the Google Maps API Key for Android
+###3. Obtain the Google Maps API key for Android
+*skip to 4) if you already have obtained an API key*
 * Find the **keytool**.
  * OS X and Linux: ~/.android/
 
