@@ -49,9 +49,19 @@ See [the official document: Get an Android certificate and the Google Maps API k
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
 
 ###4. Install this plugin
+
+*npm (current stable 1.3.4)*
 ```bash
 $> cd HelloMap/
-$> cordova plugin add https://github.com/wf9a5m75/phonegap-googlemaps-plugin --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE"
+$> cordova plugin add cordova-plugin-googlemaps --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
+```
+
+or
+
+*Github (current master, potentially unstable)*
+```bash
+$> cd HelloMap/
+$> cordova plugin add https://github.com/phonegap-googlemaps-plugin/cordova-plugin-googlemaps --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
 ```
 
 ###5. Change the AndroidManifest.xml, MainActivity.java and XWalkWebViewEngine.java
