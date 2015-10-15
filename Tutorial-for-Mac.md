@@ -1,16 +1,13 @@
-The phonegap-googlemaps-plugin, gives you the ability to work with Native maps in your application.
-The plugin automatically handles access to Google Maps mobile SDKs.
-
-To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**. The below tutorial explains how to obtain the API keys, and how to install this plugin. Please follow each steps.
+To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**. TIs tutorial will explain how to obtain the API keys and how to install this plugin. Please follow each step with care.
 
 **Requirement**
 
 Developing an application with the Google Maps SDK for iOS requires the following:
 
-* Xcode 6.3 or later.
+* Xcode 6.4 or later.
 * iOS SDK 7.0 or later.
 
-Required XCode Version is 6.3+. The minimum target iOS version for Google Maps SDK for iOS is now 7.0. Version 6.0 is no longer supported. This release requires the following additional dependencies in your project: Accelerate.framework, CoreBluetooth.framework, CoreGraphics.framework, Security.framework
+Required XCode Version is 6.4+. The minimum target iOS version for Google Maps SDK for iOS is now 7.0. Version 6.0 is no longer supported. This release requires the following additional dependencies in your project: Accelerate.framework, CoreBluetooth.framework, CoreGraphics.framework, Security.framework
 
 This will be set automatically when you install with CLI.
 
