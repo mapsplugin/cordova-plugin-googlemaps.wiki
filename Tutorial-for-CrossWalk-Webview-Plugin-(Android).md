@@ -1,12 +1,12 @@
 ###0. Requirement
-*skip to 2) if you already have a project*
+*skip to 1) if you already have a project*
 ```bash
 $> npm install cordova -g
 (Cordova CLI >= 5.0.0)
 ```
 
 ###1. Create a project
-*skip to 3) if you already have a project*
+*skip to 2) if you already have a project*
 ```bash
 $> cordova create HelloMap com.example.myapp HelloMap
 $> cd HelloMap & cordova platform add android
