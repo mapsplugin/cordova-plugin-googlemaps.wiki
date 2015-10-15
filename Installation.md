@@ -1,8 +1,8 @@
-With the phonegap-googlemaps-plugin, you can add a map into your application.
+You can add a native mapview into your application using this plugin.
 The plugin automatically handles access to Google Maps mobile SDKs.
 
 To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**.
-The below tutorial is explanation how to obtain the keys, and how to install this plugin.
+The tutorial below will explain how to obtain the keys and how to install this plugin.
 
 ###Tutorials
 * [Tutorial for Windows](./Tutorial-for-Windows)
