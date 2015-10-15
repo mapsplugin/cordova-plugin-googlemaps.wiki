@@ -104,7 +104,9 @@ You can use one of the following protocol: `http`, `https`, `file`, `cdvfile` an
 map.addMarker({
   'position': GOOGLE_TOKYO,
   'title': 'Google Tokyo!',
-  'icon': 'images/google_tokyo_icon.png'
+  'icon': {
+    'url': 'images/google_tokyo_icon.png'
+   }
 });
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker3.png)
@@ -125,7 +127,9 @@ var iconSize = {
 };
 map.addMarker({
   'position': latLng,
-  'icon': 'images/icon-yellow.png'
+  'icon': {
+     url: 'images/icon-yellow.png'
+  }
 }, function(marker) {
   $("#iconPercent").off();
   $("#iconPercent").change(function() {
