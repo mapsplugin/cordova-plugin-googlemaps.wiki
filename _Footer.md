@@ -1,6 +1,6 @@
 If you get an error, feel free to ask me on the [official community](https://plus.google.com/communities/117427728522929652853) or the [issue list](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues).
 
-###Trouble Shooting
+###Troubleshooting
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
 * [Error shooting: symbol(s) not found for architecture i386](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Error-shooting:-symbol(s)-not-found-for-architecture-i386)
 * [Problem with OnsenUI (maybe ionic too)](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/199#issuecomment-56475636)
