@@ -107,7 +107,7 @@ Welcome to the phonegap-googlemaps-plugin!
 - Meteor Cordova
   * [How to install this plugin for Meteor cordova project?](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/307)
 
-###Trouble Shooting
+###Troubleshooting
 * [Blank Map](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/TroubleShooting:-Blank-Map)
 * [Error shooting: symbol(s) not found for architecture i386](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Error-shooting:-symbol(s)-not-found-for-architecture-i386)
 
