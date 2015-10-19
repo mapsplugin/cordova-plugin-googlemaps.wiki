@@ -4,6 +4,11 @@ The plugin automatically handles access to Google Maps mobile SDKs.
 To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**.
 But you **can not** create iOS application on Windows.
 
+**Requirement for Android**
+
+* Cordova Android version 4+, Cordova CLI 5+
+* minSdkVersion 16 (4.1 is the minimum supported version)
+
 The below tutorial explains how to create an Android application, and obtain a Google Maps API Key.
 
 
