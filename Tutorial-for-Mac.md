@@ -1,15 +1,22 @@
-To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**. TIs tutorial will explain how to obtain the API keys and how to install this plugin. Please follow each step with care.
+To install this plugin, you need to prepare your API keys for both **Google Maps Android API v2** and **Google Maps iOS SDK**. This tutorial will explain how to obtain the API keys and how to install this plugin. Please follow each step with care.
 
-**Requirement**
+**Requirement iOS **
 
 Developing an application with the Google Maps SDK for iOS requires the following:
 
+* Cordova CLI 5+
 * Xcode 6.4 or later.
 * iOS SDK 7.0 or later.
 
 Required XCode Version is 6.4+. The minimum target iOS version for Google Maps SDK for iOS is now 7.0. Version 6.0 is no longer supported. This release requires the following additional dependencies in your project: Accelerate.framework, CoreBluetooth.framework, CoreGraphics.framework, Security.framework
 
 This will be set automatically when you install with CLI.
+
+**Requirement Android **
+
+* Cordova Android 4+, CLI 5+
+* minSdkVersion 16 (4.1 is the Minimum supported Version)
+
 
 ###0. Requirements
 Before getting started you need to set up your environment properly.
