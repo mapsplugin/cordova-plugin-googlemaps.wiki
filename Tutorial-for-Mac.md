@@ -15,7 +15,7 @@ This will be set automatically when you install with CLI.
 **Requirement Android**
 
 * Cordova Android 4+, CLI 5+
-* minSdkVersion 16 (4.1 is the Minimum supported Version)
+* minSdkVersion 16 (4.1 is the minimum supported version)
 
 
 ###0. Requirements
