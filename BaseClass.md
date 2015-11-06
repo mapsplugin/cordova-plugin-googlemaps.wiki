@@ -111,8 +111,8 @@ addListenerOnce(eventName:string, handler:Function) | void | Adds the given list
 get(key:string) | * | Gets a value.
 set(key:string, value:*) | void | Sets a value.
 removeEventListener(eventName?:string, callback?:function) | void | Remove the event listener. If you omit both parameters, all event listeners that added to the object are removed.
-one(eventName:string, handler:Function) | void | Alias of addListener.
-on(eventName:string, handler:Function) | void | Alias of addListenerOnce.
+on(eventName:string, handler:Function) | void | Alias of addListener.
+one(eventName:string, handler:Function) | void | Alias of addListenerOnce.
 off(eventName?:string, callback?:function) | void | Alias of removeEventListener.
 empty() | void | Clear all stored values
 trigger(eventName:string, parameters...) | void | Dispatch an event with given name and parameters. 
