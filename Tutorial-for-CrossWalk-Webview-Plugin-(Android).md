@@ -1,6 +1,11 @@
 ###Information since Crosswalk 15+
 
-**SINCE 15+ (14+ should install 15+ right now) - YOU CAN STOP RIGHT after adding `cordova plugin add cordova-plugin-crosswalk-webview`. OUR PLUGIN SHOULD WORK OUT OF THE BOX. IF YOU HAVE PROBLEMS, PLEASE CONTINUE. IN MY TESTS, IT WAS JUST ENOUGH TO ADD THE PLUGIN!**
+SINCE 15+ (14+ should install 15+ right now) there is only one modification been done after adding `cordova plugin add cordova-plugin-crosswalk-webview`.
+Open `AndroidManifest.xml`, find `android:theme="@android:style/Theme.Black.NoTitleBar"`, then change to `android:theme="@android:style/Theme.Translucent.NoTitleBar"`.
+
+![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/change_theme.png)
+
+No other patches needed anymore. Just continue, if you have problems. IN MY TESTS, IT WAS JUST ENOUGH TO ADD THE PLUGIN!
 
 
 ###0. Requirement
