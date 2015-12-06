@@ -175,3 +175,6 @@ import org.xwalk.core.XWalkCookieManager;
 ```
 
 This will fix the error message on compile.
+
+If you have problems with the "Fullscreen" Button staying on top of the map, follow this one:
+https://crosswalk-project.org/jira/browse/XWALK-5869
