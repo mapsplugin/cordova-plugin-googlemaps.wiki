@@ -12,6 +12,7 @@ strokeWidth | Number | The width of border.
 fillColor | String | Specify the inside color of the polygon. You can specify the [HTML colors](./Available-HTML-colors)
 visible | Boolean | Set false if you want to hide. (Default: true)
 zIndex | Number | Specify the zIndex. (Default: 2)
+addHole | Array.[LatLng](./LatLng) | The array of LatLng position (currently only Android, iOS coming soon)
 
 ```js
 document.addEventListener("deviceready", function() {
