@@ -1,11 +1,10 @@
 ###Information since Crosswalk 15+
 
-SINCE 15+ (14+ should install 15+ right now) there is only one modification been done after adding `cordova plugin add cordova-plugin-crosswalk-webview`.
-Open `AndroidManifest.xml`, find `android:theme="@android:style/Theme.Black.NoTitleBar"`, then change to `android:theme="@android:style/Theme.Translucent.NoTitleBar"`.
-
-![](https://googledrive.com/host/0B1ECfqTCcLE8flR3QTBESkJQUnNRMXpyclZkdkJqVTJRSW1kVWg2QXZxYUpIS2JzTFBIUWs/change_theme.png)
-
-No other patches needed anymore. Just continue, if you have problems. IN MY TESTS, IT WAS JUST ENOUGH TO ADD THE PLUGIN!
+SINCE 15+ you can add 
+```js
+<preference name="xwalkZOrderOnTop" value="true" />
+```
+inside your config.xml. If this works for you, you can skip the specific patch described later.
 
 
 ###0. Requirement
@@ -29,7 +28,7 @@ $> cordova plugin add cordova-plugin-crosswalk-webview
 
 Just add following lines to your config.xml (android section)
 ```xml
-<preference name="xwalkVersion" value="14+" />
+<preference name="xwalkVersion" value="15+" />
 ```
 
 You can refer to https://www.npmjs.com/package/cordova-plugin-crosswalk-webview#configure to configure Crosswalk version, requires Crosswalk 14+
