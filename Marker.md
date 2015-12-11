@@ -99,7 +99,7 @@ map.addMarker({
 
 ###Simple Icon
 In the most basic case, an icon can simply indicate an image to use instead of the default Google Maps pushpin icon. To specify such an icon, set the marker's icon property to the URL of an image. The Google Maps API will size the icon automatically.
-You can use one of the following protocol: `http`, `https`, `file`, `cdvfile` and the file absolute path. (Android also accepts `file:///android_asset/`)
+You can use one of the following protocol: `https`, `file`, `cdvfile` and the file absolute path. (Android also accepts `file:///android_asset/`)
 ```js
 map.addMarker({
   'position': GOOGLE_TOKYO,
