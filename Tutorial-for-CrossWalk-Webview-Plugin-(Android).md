@@ -9,6 +9,7 @@ $> cordova plugin add cordova-plugin-crosswalk-webview
 
 ###2. Change the AndroidManifest.xml
 **ONLY DO THIS STEP IF YOU HAVE A BLACK-SCREEN-PROBLEM, IF NOT, JUST SKIP THAT STEP**
+In my tests, it was not necessary to change anything here. I will just keep it here as a "backup" for older devices.
 
 In order to change the background color of the WebView as transparent, you need to modify the application settings **by your hand**.
 
