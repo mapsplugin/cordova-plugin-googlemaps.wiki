@@ -7,11 +7,8 @@ You need to upgrade our plugin to version 1.3.9 in order to use Crosswalk. We've
 cordova plugin add cordova-plugin-crosswalk-webview
 ```
 
-Open config.xml and add
-```bash
-<preference name="xwalkVersion" value="15+" />
-```
-between of `<platform name="android"></platform>`
+You can change Crosswalk version inside of your config.xml
+
 
 ###2. Change the AndroidManifest.xml
 **ONLY DO THIS STEP IF YOU HAVE A BLACK-SCREEN-PROBLEM, IF NOT, JUST SKIP THAT STEP**
