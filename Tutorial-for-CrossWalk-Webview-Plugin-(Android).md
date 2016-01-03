@@ -1,11 +1,5 @@
-###Information since Crosswalk 15+
-
-SINCE 15+ you can add 
-```js
-<preference name="xwalkZOrderOnTop" value="true" />
-```
-inside your config.xml. If this works for you, you can skip the specific patch described later.
-
+###Information since Plugin Version 1.3.9
+No need to set xwalkZOrderOnTop anymore. It will be handeled automatically from our codebase as soon as the map get's attached and crosswalk was detected.
 
 ###0. Requirement
 *skip to 1) if you already have a project*
