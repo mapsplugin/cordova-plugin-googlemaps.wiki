@@ -9,8 +9,14 @@ cordova plugin add cordova-plugin-crosswalk-webview
 
 You can change Crosswalk version inside of your config.xml
 
+###2. In Crosswalk 16 add line do config.xml
 
-###2. Change the AndroidManifest.xml
+To solve white screen problem add
+```xml
+<preference name="xwalkZOrderOnTop " value="true" />
+```
+
+###3. Change the AndroidManifest.xml
 **ONLY DO THIS STEP IF YOU HAVE A BLACK-SCREEN-PROBLEM, IF NOT, JUST SKIP THAT STEP**
 In my tests, it was not necessary to change anything here. I will just keep it here as a "backup" for older devices.
 
