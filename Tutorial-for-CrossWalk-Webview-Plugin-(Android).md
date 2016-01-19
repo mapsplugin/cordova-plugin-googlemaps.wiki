@@ -13,7 +13,7 @@ You can change Crosswalk version inside of your config.xml
 
 To solve white screen problem add
 ```xml
-<preference name="xwalkZOrderOnTop " value="true" />
+<preference name="xwalkZOrderOnTop" value="true" />
 ```
 
 ###3. Change the AndroidManifest.xml
