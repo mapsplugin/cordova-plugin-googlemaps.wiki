@@ -25,7 +25,7 @@ document.addEventListener("deviceready", function() {
   const GOOGLE = new plugin.google.maps.LatLng(37.422476,-122.08425);
   var map = plugin.google.maps.Map.getMap(mapDiv, {
     'camera': {
-      'latLng': GOOGLE
+      'latLng': GOOGLE,
       'zoom': 17
     }
   });
