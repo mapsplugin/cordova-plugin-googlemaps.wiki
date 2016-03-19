@@ -1,7 +1,8 @@
 When using a Ionic's `<ion-side-menus>`, the map will be overlayed by the side menu as shown below.
+
 ![Overlayed side menu](http://i.stack.imgur.com/tA9rL.png)
 
-# The Solution:
+## The Solution:
 
 To overcome this, the `<ion-side-menus>` visibility should be set to "hidden".
 
