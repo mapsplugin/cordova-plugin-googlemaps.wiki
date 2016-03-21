@@ -9,7 +9,7 @@ cordova plugin add cordova-plugin-crosswalk-webview
 
 You can change Crosswalk version inside of your config.xml
 
-###2. In Crosswalk 16 add line do config.xml
+###2. In Crosswalk 16 add line to config.xml
 
 To solve white screen problem add
 ```xml
