@@ -1,3 +1,5 @@
+# This document was written when Cordova version was 3.x. This does not work now probably.
+
 ![Monaca](http://monaca.mobi/0513-images/logo.png) is a cloud development platform for PhoneGap / Apache Cordova.
 
 This page explains how to build your app with this plugin on [Monaca](http://monaca.mobi/en/).
