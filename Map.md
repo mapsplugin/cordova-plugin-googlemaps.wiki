@@ -211,7 +211,7 @@ map.getCameraPosition(function(camera) {
 ----
 
 ###Get my location
-If you want to know where you are, just call **getMyLocation()** (I recommend to use cordova-geolocation-plugin instead, it works much more stable ans has a lot more functions. You can pass the results back to the maps plugin).
+If you want to know where you are, just call **getMyLocation()** (I recommend to use [cordova-geolocation-plugin](https://github.com/apache/cordova-plugin-geolocation) or [Cordova Background Geolocation](https://github.com/transistorsoft/cordova-background-geolocation-lt) instead, it works much more stable and has a lot more functions. You can pass the results back to the maps plugin).
 
 ```js
 var onSuccess = function(location) {
