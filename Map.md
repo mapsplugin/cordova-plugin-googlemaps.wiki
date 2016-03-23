@@ -110,6 +110,9 @@ Available events for Map class are the following below:
  * MAP_WILL_MOVE(iOS)
  * MAP_CLOSE
 
+extra
+* [Why there is no `MAP_DRAG` events. Check out here](https://github.com/mapsplugin/cordova-plugin-googlemaps/issues/844#issuecomment-200467799)
+
 **example1**
 ```js
 var evtName = plugin.google.maps.event.MAP_LONG_CLICK;
