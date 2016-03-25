@@ -151,6 +151,8 @@ map.addMarker({
 As of v1.2.5, you can specify [HTML color](./Available-HTML-colors) as icon.
 The alpha value is ignored.
 
+**black and white is not available for Android, because the native api accepts color as hue. This is not a bug, specification. Please read [How to set the marker color to black in google maps android(Stack Overflow)](http://stackoverflow.com/questions/28501998/how-to-set-the-marker-color-to-black-in-google-maps-android/28503769#28503769
+)**
 ```js
 map.addMarker({
   position: new plugin.google.maps.LatLng(0, 0),
