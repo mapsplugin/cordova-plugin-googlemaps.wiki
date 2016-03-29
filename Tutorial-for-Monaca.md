@@ -52,13 +52,9 @@ Visit to [Google APIs Console](https://code.google.com/apis/console), then turn 
 Then move to the `APIs & Auth > Credentials`, and register your SHA-1 fingerprint and your package name.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
 
-###8. Edit the plugin.xml
-In order to install the plugin with API keys, you need to modify the `plugin.xml` of this plugin.
-You need to modify the below points:
-* Remove `<preference name="API_KEY_FOR_ANDROID" />`
-* Replace `$API_KEY_FOR_ANDROID` with your Google APIs key
-* Remove `<preference name="API_KEY_FOR_IOS" />`
-* Replace `$API_KEY_FOR_IOS` with your Google APIs key
+###8. Set the API Keys
+In order to install the plugin with API keys, you need to set the API Keys that obtained above.
+Open the plugin configuration, 
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_xml.png)
 
