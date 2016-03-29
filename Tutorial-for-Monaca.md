@@ -20,6 +20,16 @@ Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Pl
 Then put the URL of this plugin repository.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
 
+
+###4. Configure your package name
+
+Open the menu `Config->Android App Settings...`, then enter your application package name.
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/android_packagename.png)
+
+As well for iOS, set your application bundle name.
+![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/ios_bundle_name.png)
+
+
 ###5. Import or generate your KeyStore file
 
 Export the KeyStore file from the menu `Config > Android KeyStore Settings... `
