@@ -1,5 +1,3 @@
-# This document was written when Cordova version was 3.x. This does not work now probably.
-
 ![Monaca](http://monaca.mobi/0513-images/logo.png) is a cloud development platform for PhoneGap / Apache Cordova.
 
 This page explains how to build your app with this plugin on [Monaca](http://monaca.mobi/en/).
@@ -14,23 +12,16 @@ Create a new project. For the test I selected the Minimum Template.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/addProject.png)
 
 ###3. Download the plugins
-Download this plugin and the dependenced plugins from Github.
+Download this plugin from Github.
 
-* common
-  * [phonegap-googlemaps-plugin.zip](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/archive/master.zip)
-  * [phonegap-http-request.zip](https://github.com/wf9a5m75/phonegap-http-request/archive/master.zip)
-* Android
-  * [google-play-services.zip](https://github.com/MobileChromeApps/google-play-services/archive/master.zip)
-  * [cordova-plugin-android-support-v4.zip](https://github.com/MobileChromeApps/cordova-plugin-android-support-v4/archive/master.zip)
-* iOS
-  * [googlemaps-ios-sdk-for-phonegap-modified.zip](https://googledrive.com/host/0B1ECfqTCcLE8Yng5OUZIY3djUzg/googlemaps-ios-sdk-for-phonegap-modified.zip)
+  * [cordova-plugin-googlemaps.zip](https://github.com/mapsplugin/cordova-plugin-googlemaps/archive/master.zip)
 
-###4. Import the zip files to the monaca
+###4. Import the zip file to the Monaca
 Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Plugin...`
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/menu-cordova-plugin.png)
 
-Then import the zip files.
+Then import the zip file.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
 
 ###5. Import or generate your KeyStore file
