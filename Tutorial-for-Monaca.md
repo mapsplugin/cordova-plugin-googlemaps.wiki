@@ -1,3 +1,7 @@
+# Since Monaca cloud uses android-4.1 platform, you can not build with the latest map plugin code. Masashi has been discussing with Monaca. (03/29/2016)
+
+-----
+
 ![Monaca](https://ja.monaca.io/img/cloud/logo.png) is a cloud development platform for PhoneGap / Apache Cordova.
 
 This page explains how to build your app with this plugin on [Monaca](http://monaca.mobi/en/).
