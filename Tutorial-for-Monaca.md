@@ -54,7 +54,12 @@ Then move to the `APIs & Auth > Credentials`, and register your SHA-1 fingerprin
 
 ###8. Set the API Keys
 In order to install the plugin with API keys, you need to set the API Keys that obtained above.
-Open the plugin configuration, 
+Open the plugin configuration, then put your API KEY line by line.
+
+```
+API_KEY_FOR_ANDROID=<YOUR-API-KEY>
+API_KEY_FOR_IOS=<YOUR-API-KEY>
+```
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_xml.png)
 
