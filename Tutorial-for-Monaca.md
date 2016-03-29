@@ -1,6 +1,7 @@
 ![Monaca](https://ja.monaca.io/img/cloud/logo.png) is a cloud development platform for PhoneGap / Apache Cordova.
 
 This page explains how to build your app with this plugin on [Monaca](http://monaca.mobi/en/).
+
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/top.png)
 
 ###1. Apply for Monaca
@@ -11,17 +12,12 @@ In order to use this plugin, you need to choose at least the [**Developer plan**
 Create a new project. For the test I selected the Minimum Template.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/addProject.png)
 
-###3. Download the plugins
-Download this plugin from Github.
-
-  * [cordova-plugin-googlemaps.zip](https://github.com/mapsplugin/cordova-plugin-googlemaps/archive/master.zip)
-
-###4. Import the zip file to the Monaca
+###3. Import this plugin
 Open the *Manage Cordova Plugins* page from the menu `Config > Manage Cordova Plugin...`
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/menu-cordova-plugin.png)
 
-Then import the zip file.
+Then put the URL of this plugin repository.
 ![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/plugin_uploaded.png)
 
 ###5. Import or generate your KeyStore file
