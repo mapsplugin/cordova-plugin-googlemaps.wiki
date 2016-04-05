@@ -97,6 +97,61 @@ map.addMarker({
 ```
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker2.png)
 
+###Create multiple markers
+
+Do you understand **why the below code crashes?**
+
+```js
+//
+//  This is BAD example.
+//  Don't use this code in your app!!
+//
+var data = [
+  {'title': 'marker1', 'position': new plugin.google.maps.LatLng(xxx, xxx)},
+  {'title': 'marker2', 'position': new plugin.google.maps.LatLng(xxx, xxx)},
+   ...
+  {'title': 'markerN', 'position': new plugin.google.maps.LatLng(xxx, xxx)}
+];
+
+var markers = [];
+for (var i = 0; i < data.length; i++) {
+  map.addMarker(data[i], function(marker) {
+    markers.push(marker);
+  });
+}
+
+markers[data.length - 1].showInfoWindow(); // <-- Error
+```
+
+Because this plugin has two sides: `JavaScript` side and `Native` side.
+When you executes `map.addMarker()`, the plugin executes the native code asynchronize.
+
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_js_native.png)
+
+It means the JavaScript engine goes a head before receiving the result.
+![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_incorrect_loop.png)
+
+The correct way is that waits all results.
+
+```js
+addMarkers(data, function(markers) {
+  markers[markers.length - 1].showInfoWindow();
+});
+
+function addMarkers(data, callback) {
+  var markers = [];
+  function onMarkerAdded(marker) {
+    markers.push(marker);
+    if (markers.length === data.length) {
+      callback(markers);
+    }
+  }
+  data.forEach(function(markerOptions) {
+    map.addMarker(markerOptions, onMarkerAdded);
+  });
+}
+```
+
 ###Simple Icon
 In the most basic case, an icon can simply indicate an image to use instead of the default Google Maps pushpin icon. To specify such an icon, set the marker's icon property to the URL of an image. The Google Maps API will size the icon automatically.
 You can use one of the following protocol: `https`, `file`, `cdvfile` and the file absolute path. (Android also accepts `file:///android_asset/`)
