@@ -25,7 +25,7 @@ map.addEventListener(plugin.google.maps.event.MAP_READY, function() {
 ### Simple code
 #### Basic usage
 
-If you want to display a location with specified zoom level, you just need to pass these parameters to the `animeteCamera()` method.
+If you want to display a location with specified zoom level, you just need to pass these parameters to the `animateCamera()` method.
 ```js
 map.animateCamera({
   target: new plugin.google.maps.LatLng(37.422858, -122.085065),
