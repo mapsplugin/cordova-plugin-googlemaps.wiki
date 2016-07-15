@@ -1,5 +1,4 @@
-Google Maps Javascript API v3 works perfectly in PhoneGap/Cordova,
-but the performance is not good when the app uses mobile network. Also, it's not as smooth as the native SDK.
+Google Maps Javascript API v3 works perfectly in PhoneGap/Cordova, but the performance is not good when the app uses mobile network. Also, it's not as smooth as the native SDK. Furthermore, the native APIs do not have [usage limits](https://developers.google.com/maps/faq#usage-limits).
 
 ### Google Maps Javascript API
 Google Maps JavaScript API loads a lot of image data for a map tile.
