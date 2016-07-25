@@ -56,9 +56,9 @@ The map is a native view, not related to JavaScript.
 It means the map and the browser are different views, the map is not rendered inside the browser view, such as HTML.
 
 In order to put HTML content on top of the map, the map places itself under the browser-view.
-HTML background of every single parent node must be transparent (rgba(0,0,0,0), the plugin changes this automatically for you. Keep in mind, that absolute positioned elements with width and height set to 100% will not be recongnized as parent-nodes (when there are not wrapped around the map) and need to set to transparent manually. Please use the search function for more infos).
+HTML background of every single parent node must be transparent (`rgba(0,0,0,0)`); the plugin changes this automatically for you. Keep in mind that absolute positioned elements with width and height set to 100% will not be recognized as parent-nodes (when there are not wrapped around the map) and need to set to transparent manually. Please use the search function for more infos.
 
-If you want to change the background color of your app, use [`map.setBackgroundColor()`](http://goo.gl/YH4CQ0)
+If you want to change the background color of your app, use [`map.setBackgroundColor()`](http://goo.gl/YH4CQ0).
 
 ![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/mechanism.png)
 
