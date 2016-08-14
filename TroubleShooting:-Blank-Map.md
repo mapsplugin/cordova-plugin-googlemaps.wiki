@@ -33,3 +33,11 @@ $ keytool -list -v -keystore ~/.meteor/android_bundle/.android/debug.keystore -a
 
 Also check for the iOS setting.
 ![screen shot 2014-07-23 at 1 42 51 pm](https://cloud.githubusercontent.com/assets/167831/3679946/2cf4eee8-12aa-11e4-973a-d8e762075d98.png)
+
+##5. Using OnsenUI 1/2?
+If you get the plugin.google.maps.event.MAP_READY event to work but you still don´t see the map, maybe there is a div blocking your native map, the plugin make it best to avoid this blocking div´s (setting the transparency), buy sometimes it just can’t handle all scenarios, in that case look for a parent div without the transparency, and set the transparency with CSS/JS. Use chrome inspect devices tool for easy find and fix.
+
+![osen ui fix](http://i.imgur.com/b54Lnxq.png)
+
+Add `background-color: rgba(0, 0, 0, 0);` to those possible blocking divs.
+
