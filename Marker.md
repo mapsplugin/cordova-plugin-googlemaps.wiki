@@ -128,7 +128,7 @@ When you executes `map.addMarker()`, the plugin executes the native code asynchr
 
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_js_native.png)
 
-It means the JavaScript engine goes a head before receiving the result.
+It means the JavaScript engine goes ahead before receiving the result.
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_incorrect_loop.png)
 
 The correct way is that waits all results.
