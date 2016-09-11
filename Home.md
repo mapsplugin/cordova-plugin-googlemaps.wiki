@@ -16,6 +16,7 @@ Welcome to the phonegap-googlemaps-plugin!
     * [Tutorial for Windows](./Tutorial-for-Windows)
     * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
     * [PhoneGap Usage](./Phonegap-Usage)
+    * [PhoneGap Build](./PhoneGap-Build)
     * [Tutorial for Monaca (Cloud building service)](./Tutorial-for-Monaca)
   * Upgrade
     * [How to update the plugin?](./How-to-upgrade-the-plugin%3F)
