@@ -18,8 +18,26 @@ var points = [
 ];
 var latLngBounds = new plugin.google.maps.LatLngBounds(points);
 
-map.animateCamera({
-  'target' : latLngBounds
+var bounds = {
+  north: latLngBounds.northeast.lat,
+  south: latLngBounds.southwest.la,
+  east: latLngBounds.notheast.lng,
+  west: latLngBounds.southwest.lng
+};
+
+// Create a rectangle
+var rectangle = [
+  new plugin.google.maps.LatLng(bounds.north, bounds.west),
+  new plugin.google.maps.LatLng(bounds.north, bounds.east),
+  new plugin.google.maps.LatLng(bounds.south, bounds.east),
+  new plugin.google.maps.LatLng(bounds.south, bounds.west)];
+];
+
+map.addPolygon({
+  'points': rectangle,
+  'strokeColor' : '#AA00FF',
+  'strokeWidth': 5,
+  'fillColor' : '#880000'
 });
 ```
 
