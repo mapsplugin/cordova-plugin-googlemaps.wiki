@@ -18,12 +18,8 @@ var points = [
 ];
 var latLngBounds = new plugin.google.maps.LatLngBounds(points);
 
-//map.animateCamera({
-//  'target' : latLngBounds
-//});
-
 map.animateCamera({
-  'target' : points
+  'target' : latLngBounds
 });
 ```
 
