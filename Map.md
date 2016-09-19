@@ -60,7 +60,7 @@ HTML background of every single parent node must be transparent (`rgba(0,0,0,0)`
 
 If you want to change the background color of your app, use [`map.setBackgroundColor()`](http://goo.gl/YH4CQ0).
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/mechanism.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/mechanism.png)
 
 ----
 
