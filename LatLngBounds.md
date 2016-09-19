@@ -16,15 +16,16 @@ var points = [
   new plugin.google.maps.LatLng(41.79909000000001, 140.75465),
   new plugin.google.maps.LatLng(41.79883, 140.75673)
 ];
-var latLngBounds = new plugin.google.maps.LatLngBounds(points);
-
-//map.animateCamera({
-//  'target' : latLngBounds
-//});
 
 map.animateCamera({
   'target' : points
 });
+
+//var latLngBounds = new plugin.google.maps.LatLngBounds(points);
+//map.animateCamera({
+//  'target' : latLngBounds
+//});
+
 ```
 
 ***
