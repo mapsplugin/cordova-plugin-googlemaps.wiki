@@ -30,7 +30,7 @@ var rectangle = [
   new plugin.google.maps.LatLng(bounds.north, bounds.west),
   new plugin.google.maps.LatLng(bounds.north, bounds.east),
   new plugin.google.maps.LatLng(bounds.south, bounds.east),
-  new plugin.google.maps.LatLng(bounds.south, bounds.west)];
+  new plugin.google.maps.LatLng(bounds.south, bounds.west)
 ];
 
 map.addPolygon({
