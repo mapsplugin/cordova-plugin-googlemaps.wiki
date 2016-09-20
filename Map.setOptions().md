@@ -33,7 +33,7 @@ map.setOptions({
   }
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMap_withOptions.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/getMap_withOptions.png)
 
 ---
 
@@ -56,4 +56,4 @@ $(":checkbox").on("change", function() {
   map.setOptions(options);
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setOptions.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/map.setOptions.gif)
