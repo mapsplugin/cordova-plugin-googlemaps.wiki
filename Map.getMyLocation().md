@@ -24,4 +24,4 @@ function onLocationError( error_msg ) {
     alert( error_msg );
 }
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMyLocation2.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/getMyLocation.png)
