@@ -30,7 +30,7 @@ map.addGroundOverlay({
   });
 });
 ```
-![image](https://googledrive.com/host/0B1ECfqTCcLE8ZVQ1djlWNThISEE/ground_overlay.gif)
+![image](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/GroundOverlay/ground_overlay.gif)
 
 ###Bearing
 You can change the bearing using **setBearing()** method
@@ -52,7 +52,7 @@ $("#bearingRange").change(function() {
   map.trigger("BEARING_CHANGE", value);
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8alg1SmZBZzVjWDg/rotation.gif)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/GroundOverlay/rotation.gif)
 
 
 ###Click Event
