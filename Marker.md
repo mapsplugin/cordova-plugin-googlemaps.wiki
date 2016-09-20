@@ -44,7 +44,7 @@ document.addEventListener("deviceready", function() {
   });
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker0.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker0.png)
 
 
 ###Show/hide InfoWindow
@@ -67,7 +67,7 @@ map.addMarker({
   marker.showInfoWindow();
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker1.gif)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker1.gif)
 
 ###Add your data, and hold them
 You can set your data with other options, such as marker name.
@@ -95,7 +95,7 @@ map.addMarker({
   marker.showInfoWindow();
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker2.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker2.png)
 
 ###Create multiple markers
 
@@ -126,10 +126,10 @@ markers[data.length - 1].showInfoWindow(); // <-- Error
 Because this plugin has two sides: `JavaScript` side and `Native` side.
 When you executes `map.addMarker()`, the plugin executes the native code asynchronize.
 
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_js_native.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_js_native.png)
 
 It means the JavaScript engine goes ahead before receiving the result.
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_incorrect_loop.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_incorrect_loop.png)
 
 The correct way is that waits all results.
 
@@ -164,7 +164,7 @@ map.addMarker({
    }
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker3.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker3.png)
 ![img](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/tokyo_icon.png)
 
 ###Scaled Icon
@@ -200,7 +200,7 @@ map.addMarker({
   
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker.setIcon.gif)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker.setIcon.gif)
 
 ###Color Icon
 As of v1.2.5, you can specify [HTML color](./Available-HTML-colors) as icon.
@@ -218,7 +218,7 @@ map.addMarker({
   marker.showInfoWindow();
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_icon-color.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_icon-color.png)
 
 ###Max-width for InfoWindow
 As of v.1.2.9, you can specify maxWidth for InfoWindow (submit styles object to marker)
@@ -288,7 +288,7 @@ map.addMarker({
   marker.showInfoWindow();
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_text_styling.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_text_styling.png)
 
 
 ###Base64 Encoded Icon
@@ -328,7 +328,7 @@ map.addMarker({
   marker.showInfoWindow();
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker5.gif)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker5.gif)
 
 ###Remove the marker
 To remove a marker from the map, call the remove() method.
@@ -358,7 +358,7 @@ map.addMarker({
   });
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_click.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_click.gif)
 
 Alternatively you can also specify the click event handler to the map.addMarker()'s markerClick option.
 This is useful when you want to run just small code.
@@ -402,7 +402,7 @@ map.addMarker({
   }
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_click.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_click.png)
 
 ###Create a marker draggable
 To allow users to drag a marker to a different location on the map, set draggable to true in the marker options.
@@ -423,7 +423,7 @@ map.addMarker({
   marker.setDraggable(true);
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_drag.gif)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_drag.gif)
 
 ###Drag Events
 The phonegap-googlemaps-plugin fires MARKER_DRAG_START, MARKER_DRAG and MARGER_DRAG_END events when the marker starts drag, during dragging, and ends drag.
@@ -442,7 +442,7 @@ map.addMarker({
   });
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_drag_event.gif)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_drag_event.gif)
 
 ###Create a flat marker
 The flat option of map.addMarker() indicates whether this marker should be flat against the map true or a billboard facing the camera false. If the marker is flat against the map, it will remain stuck to the map as the camera rotates and tilts but will still remain the same size as the camera zooms, unlike a GroundOverlay. If the marker is a billboard, it will always be drawn facing the camera and will rotate and tilt with the camera. The default value is false.
@@ -453,7 +453,7 @@ map.addMarker({
   'flat': true
 });
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker_flat.gif)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_flat.gif)
 
 ###Disable auto pan
 You can disable auto panning when the marker is clicked.
@@ -462,7 +462,7 @@ marker.addMarker({
   disableAutoPan: true
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8LUxUWmhsQmgxVVU/marker.setDisableAutoPan.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker.setDisableAutoPan.gif)
 
 ***
 # Marker Class Reference
