@@ -41,4 +41,4 @@ function onDeviceReady(map) {
 }
 </script>
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/getLicenseInfo.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/getLicenseInfo.png)
