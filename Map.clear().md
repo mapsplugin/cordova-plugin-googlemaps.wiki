@@ -35,4 +35,4 @@ $("#clearBtn").click(function() {
 });
 ```
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.clear().gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/map.clear().gif)
