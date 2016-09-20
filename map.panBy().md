@@ -8,4 +8,4 @@ map.panBy(100, 100);
 map.panBy(-100, -100);
 ```
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.panBy.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/map.panBy.gif)
