@@ -24,7 +24,7 @@ map.addCircle({
   'fillColor' : '#880000'
 });
 ```
-![image](https://googledrive.com/host/0B1ECfqTCcLE8bTFVdEJtUGxpWm8/circle.png)
+![image](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/circle/circle.png)
 
 ---
 
@@ -78,7 +78,7 @@ map.addCircle({
   });
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8bTFVdEJtUGxpWm8/circle_click.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/circle/circle_click.gif)
 
 ***
 # Circle Class Reference
