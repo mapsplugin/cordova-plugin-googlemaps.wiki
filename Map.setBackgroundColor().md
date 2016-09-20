@@ -7,7 +7,7 @@ You can specify the color with HTML colors, such as #FFFF00, "red", rgba(255, 0,
 
 **Note that v1.2.0 and v1.2.1 does not work this method on Android, because of bug. Sorry for inconvenience.** 
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setBackgroundColor.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/map.setBackgroundColor.png)
 
 ###Example
 ```js
@@ -32,4 +32,4 @@ document.addEventListener('deviceready', function() {
 <div id="map_canvas" style="width:50%;height:50%;margin:10%"></div>
 ```
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/background.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/background.gif)
