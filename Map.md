@@ -39,7 +39,7 @@ function onMapInit(map) {
 }
 ```
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/embed_map.gif)
 
 *Related pages*
 * [Create a map with initialize options](http://goo.gl/ZX2JtC)
