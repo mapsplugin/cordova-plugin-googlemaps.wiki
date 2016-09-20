@@ -28,7 +28,7 @@ plugin.google.maps.Geocoder.geocode(request, function(results) {
   }
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/geocoding.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/geocoding.gif)
 
 
 ###Reverse geocoding
@@ -58,4 +58,4 @@ plugin.google.maps.Geocoder.geocode(request, function(results) {
   }
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/reverse_geocoding.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/reverse_geocoding.gif)
