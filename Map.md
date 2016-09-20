@@ -83,7 +83,7 @@ Example:
 ###map.setDebuggable()
 `map.setDebuggable( true )` allows you to confirm where is the clickable regions visually.
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.setDebuggable.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/map.setDebuggable.gif)
 
 ---
 ###map.setClickable()
@@ -94,7 +94,7 @@ Because the plugin watches **ONLY** elements inside of the map_canvas div, not o
 That's why you need to call `map.setClickable( false )` to be clickable (eg. sidebar),
 then call `map.setClickable( true )` after closing.
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/sidebar.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/sidebar.gif)
 ----
 
 ###Listen events
@@ -238,7 +238,7 @@ var onError = function(msg) {
 };
 map.getMyLocation(onSuccess, onError);
 ```
-![image](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/getMyLocation.png)
+![image](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/getMyLocation.png)
 
 ----
 
