@@ -37,7 +37,7 @@ document.addEventListener("deviceready", function() {
 });
 
 ```
-![image](https://googledrive.com/host/0B1ECfqTCcLE8OEpGTVlJQ00wenM/polyline.png)
+![image](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/polyline/polyline.png)
 
 ###callback
 The **map.addPolyline()** method takes a callback function as the second argument.
@@ -92,7 +92,7 @@ map.addPolyline({
   });
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8OEpGTVlJQ00wenM/polyline_click.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/polyline/polyline_click.gif)
 
 ***
 # Polyline Class Reference
