@@ -50,7 +50,7 @@ document.addEventListener("deviceready", function() {
   });
 });
 ```
-![image](https://googledrive.com/host/0B1ECfqTCcLE8SFZRUnlhTGF6LUU/polygon.png)
+![image](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/polygon/polygon.png)
 
 ###callback
 The **map.addPolygon()** method takes a callback function as the second argument.
@@ -96,7 +96,7 @@ map.addPolygon({
 
 });
 ```
-![](https://googledrive.com/host/0B1ECfqTCcLE8SFZRUnlhTGF6LUU/polygon_click.gif)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/polygon/polygon_click.gif)
 
 ***
 # Polygon Class Reference
