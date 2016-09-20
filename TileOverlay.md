@@ -24,7 +24,7 @@ map.addTileOverlay({
   map.showDialog();
 });
 ```
-![image](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/tileOverlay.gif)
+![image](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/tileOverlay.gif)
 
 ***
 # TileOverlay Class Reference
