@@ -21,7 +21,7 @@ map.animateCamera({
   console.log("The animation is done");
 });
 ```
-![Map.animateCamera()](https://googledrive.com/host/0B1ECfqTCcLE8R0h6T3dIdWFBOHM/map.animateCamera.gif)
+![Map.animateCamera()](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/map/map.animateCamera.gif)
 
 
 -----
