@@ -131,7 +131,7 @@ When you executes `map.addMarker()`, the plugin executes the native code asynchr
 It means the JavaScript engine goes ahead before receiving the result.
 ![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/marker/marker_incorrect_loop.png)
 
-The correct way is that waits all results.
+The correct way is that wait all results.
 
 ```js
 addMarkers(data, function(markers) {
