@@ -18,7 +18,7 @@ opacity | Number | Specify the tile opacity from 0.0 to 1.0 (Default: 1)
 ```js
 map.addTileOverlay({
   // <x>,<y> and <zoom> are replaced with values
-  tileUrlFormat: "http://tile.stamen.com/watercolor/#<zoom>/<x>/<y>.jpg"
+  tileUrlFormat: "http://tile.stamen.com/watercolor/#<zoom>/<x>/<y>"
 }, function(tileOverlay) {
   mTileOverlay = tileOverlay;
   map.showDialog();
