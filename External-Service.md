@@ -1,8 +1,10 @@
+**Recommend: [Launch Navigator Cordova/Phonegap Plugin](https://github.com/dpa99c/phonegap-launch-navigator)**
+
+
 ###External Service
 The plugin does not implement some features, such as navigation, but the external applications have one.
 In this case, you can launch the external application.
 
-**Recommend: [Launch Navigator Cordova/Phonegap Plugin](https://github.com/dpa99c/phonegap-launch-navigator)**
 
 ## Navigation
 The launchNavigation method launches the Google Maps app.
