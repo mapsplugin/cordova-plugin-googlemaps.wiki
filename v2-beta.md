@@ -3,21 +3,7 @@
 **This is beta version of the Cordova GoogleMaps plugin version 2. The code won't change significantly, but it might be modified without announcing in advance**
 
 [What news in version 2?](https://github.com/mapsplugin/cordova-plugin-googlemaps/wiki/What-are-news-in-v2%3F)
-
-
-## How to install?
-
-The latest Cordova-cli version is recommended.
-And please install the plugin from the multiple_maps branch.
-
-```
-$> cordova --version
-6.3.1  // At least 6.2.0 is good.
-
-$> cordova platform add android@latest ios@latest
-
-$> cordova plugin add https://github.com/mapsplugin/cordova-plugin-googlemaps#multiple_maps --variable API_KEY_FOR_ANDROID="<YOUR KEY>" --variable API_KEY_FOR_IOS="<YOUR KEY>"
-```
+[How to install the v2-beta?]
 
 ## Migrate code from v1
 
