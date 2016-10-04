@@ -1,14 +1,9 @@
 # Cordova GoogleMaps plugin for iOS and Android v2 (beta)
 
+**This is beta version of the Cordova GoogleMaps plugin version 2. The code won't change significantly, but it might be modified without announcing in advance**
+
 [What news in version 2?](https://github.com/mapsplugin/cordova-plugin-googlemaps/wiki/What-are-news-in-v2%3F)
 
-
-
-## Why beta?
-
-Masashi (who is the author of this plugin) wrote the plugin and tested it on his several devices.
-But he feel it is not enough to test the plugin.
-So during the tests with early developers, the plugin version 2 is still beta.
 
 ## How to install?
 
