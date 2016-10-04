@@ -42,3 +42,59 @@ Several methods are renamed in v2. Please rewrite your code.
 <tr><td>map.getTilt()</td><td>map.getCaneraTilt()</td></tr>
 <tr><td>map.setBackgroundColor()</td><td>Environent.setBackgroundColor()</td></tr>
 </table>
+#### Version 1.x events
+<table>
+<tr><th>event name</th>
+<th>Androide</th>
+<th>iOS</th>
+</tr>
+<tr><td> event name </td><td> Android </td><td> iOS </td></tr>
+<tr><td>-</td><td>-</td><td>-|-</td></tr>
+<tr><td> MAP_CLICK </td><td> YES </td><td> YES </td></tr>
+<tr><td> MAP_LONG_CLICK </td><td> YES </td><td> YES </td></tr>
+<tr><td> MY_LOCATION_CHANGE </td><td> YES </td><td> NO </td></tr>
+<tr><td> MY_LOCATION_BUTTON_CLICK </td><td> YES </td><td> YES </td></tr>
+<tr><td> INDOOR_BUILDING_FOCUSED </td><td> YES </td><td> YES </td></tr>
+<tr><td> INDOOR_LEVEL_ACTIVATED </td><td> YES </td><td> YES </td></tr>
+<tr><td> CAMERA_CHANGE </td><td> YES </td><td> YES </td></tr>
+<tr><td> CAMERA_IDLE </td><td> NO </td><td> YES </td></tr>
+<tr><td> MAP_READY </td><td> YES </td><td> YES </td></tr>
+<tr><td> MAP_LOADED </td><td> YES </td><td> NO </td></tr>
+<tr><td> MAP_WILL_MOVE </td><td> NO </td><td> YES </td></tr>
+<tr><td> MAP_CLOSE </td><td> YES </td><td> YES </td></tr>
+<tr><td> OVERLAY_CLICK </td><td> YES </td><td> YES </td></tr>
+<tr><td> INFO_CLICK </td><td> YES </td><td> YES </td></tr>
+<tr><td> MARKER_DRAG </td><td> YES </td><td> YES </td></tr>
+<tr><td> MARKER_DRAG_START </td><td> YES </td><td> YES </td></tr>
+<tr><td> MARKER_DRAG_END </td><td> YES </td><td> YES </td></tr>
+</table>
+
+#### Version 2.x events
+<table>
+<tr><th>event name</th>
+<th>Androide</th>
+<th>iOS</th>
+<th>arguments[0]</th>
+</tr>
+<tr><td> MAP_READY </td><td> YES </td><td> YES </td><td> none </td></tr>
+<tr><td> MAP_CLICK </td><td> YES </td><td> YES </td><td>  LatLng </td></tr>
+<tr><td> MAP_LONG_CLICK </td><td> YES </td><td> YES </td><td>  LatLng </td></tr>
+<tr><td> MY_LOCATION_BUTTON_CLICK </td><td> YES </td><td> YES </td><td> none </td></tr>
+<tr><td> INDOOR_BUILDING_FOCUSED </td><td> YES </td><td> YES </td><td> none </td></tr>
+<tr><td> INDOOR_LEVEL_ACTIVATED </td><td> YES </td><td> YES </td><td>  building information </td></tr>
+<tr><td> CAMERA_MOVE_START </td><td> YES </td><td> YES </td><td> true if the camera move start by gesture </td></tr>
+<tr><td> CAMERA_MOVE </td><td> YES </td><td> YES </td><td>  CameraPosition </td></tr>
+<tr><td> CAMERA_MOVE_END </td><td> YES </td><td> YES </td><td>  CameraPosition </td></tr>
+<tr><td> POLYGON_CLICK </td><td> YES </td><td> YES </td><td> LatLng(clicked position) </td></tr>
+<tr><td> POLYLINE_CLICK </td><td> YES </td><td> YES </td><td> LatLng(clicked position) </td></tr>
+<tr><td> CIRCLE_CLICK </td><td> YES </td><td> YES </td><td> LatLng(clicked position) </td></tr>
+<tr><td> GROUND_OVERLAY_CLICK </td><td> YES </td><td> YES </td><td> LatLng(clicked position) </td></tr>
+<tr><td> INFO_CLICK </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+<tr><td> INFO_LONG_CLICK </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+<tr><td> INFO_CLOSE </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+<tr><td> INFO_OPEN </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+<tr><td> MARKER_CLICK </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+<tr><td> MARKER_DRAG </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+<tr><td> MARKER_DRAG_START </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+<tr><td> MARKER_DRAG_END </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
+</table>
