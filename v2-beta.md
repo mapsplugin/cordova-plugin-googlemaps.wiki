@@ -144,4 +144,3 @@ marker.getPosition(function(position) {
 // version 2
 var position = marker.getPosition();
 ```
-
