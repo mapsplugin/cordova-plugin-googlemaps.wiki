@@ -25,3 +25,19 @@ Please use the multiple_maps branch.
 $> cordova plugin add https://github.com/mapsplugin/cordova-plugin-googlemaps #multiple_maps --variable API_KEY_FOR_ANDROID="<YOUR KEY>" --variable API_KEY_FOR_IOS="<YOUR KEY>"
 ```
 
+## Migrate code from v1
+
+Several methods are renamed in v2. Please rewrite your code.
+
+<table>
+<tr><th>v1</th><th>v2</th></tr>
+<tr><td>map.setCenter()</td><td>map.setCameraTarget()</td></tr>
+<tr><td>map.setZoom()</td><td>map.setCameraZoom()</td></tr>
+<tr><td>map.setBearing()</td><td>map.setCameraBearing()</td></tr>
+<tr><td>map.setTilt()</td><td>map.setCameraTilt()</td></tr>
+<tr><td>map.getCenter()</td><td>map.getCameraTarget()</td></tr>
+<tr><td>map.getZoom()</td><td>map.getCameraZoom()</td></tr>
+<tr><td>map.getBearing()</td><td>map.getCaneraBearing()</td></tr>
+<tr><td>map.getTilt()</td><td>map.getCaneraTilt()</td></tr>
+<tr><td>map.setBackgroundColor()</td><td>Environent.setBackgroundColor()</td></tr>
+</table>
