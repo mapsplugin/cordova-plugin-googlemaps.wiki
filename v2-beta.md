@@ -30,6 +30,7 @@ $> cordova plugin add https://github.com/mapsplugin/cordova-plugin-googlemaps #m
 Several methods are renamed in v2. Please rewrite your code.
 
 <table>
+<caption>method names</caption>
 <tr><th>v1</th><th>v2</th></tr>
 <tr><td>map.setCenter()</td><td>map.setCameraTarget()</td></tr>
 <tr><td>map.setZoom()</td><td>map.setCameraZoom()</td></tr>
