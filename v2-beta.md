@@ -98,3 +98,22 @@ Several methods are renamed in v2. Please rewrite your code.
 <tr><td> MARKER_DRAG_START </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
 <tr><td> MARKER_DRAG_END </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
 </table>
+
+
+## Getter synchronizing
+
+The plugin version 2 synchronizes the class properties automatically.
+It means you don't need to use callback anymore.
+
+For example, 
+```js
+
+// version 1
+marker.getPosition(function(position) {
+  // to do something
+});
+
+// version 2
+var position = marker.getPosition()
+```
+
