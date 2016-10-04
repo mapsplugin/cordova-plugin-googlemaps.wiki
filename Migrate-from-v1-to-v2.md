@@ -1,3 +1,6 @@
+**This page will update without announce during in beta. Please check periodically**
+
+## Method names are renamed
 Several methods are renamed in v2. Please rewrite your code.
 
 <table>
