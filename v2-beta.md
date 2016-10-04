@@ -99,6 +99,34 @@ Several methods are renamed in v2. Please rewrite your code.
 <tr><td> MARKER_DRAG_END </td><td> YES </td><td> YES </td><td> LatLng(marker position) </td></tr>
 </table>
 
+### removed the `xxxClicked` properties
+
+The plugin version 2 does not support the `xxxClicked` properties anymore.
+Please use `addEventListener() or on()` methods instead.
+
+```js
+
+// version 1
+map.addMarker({
+  position: ...
+  markerClick: function(marker) {
+    marker.showInfoWindow();
+  }
+});
+
+
+// version 2
+map.addMarker({
+  position: ...
+}, function(marker) {
+
+  map.addMarker(plugin.google.maps.event.MARKER_CLICK, function() {
+    map.showInfoWindow();
+  });
+
+});
+```
+
 
 ## Getter synchronizing
 
@@ -114,6 +142,6 @@ marker.getPosition(function(position) {
 });
 
 // version 2
-var position = marker.getPosition()
+var position = marker.getPosition();
 ```
 
