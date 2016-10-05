@@ -65,7 +65,30 @@ Another big problem of the version 1.x is that all (most) native code run on the
 The reason of this is the Google Maps native APIs require do it.
 However I tested so much time and rewrite all most whole code in both native and javascript, the most code run on the background thread.
 
-And you are lucky. I work as Android developer usually. I work for one 
+And the most of all code run in parallel.
+For example, adding multiple marker on a map works like this.
+
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/v2/adding_marker.png)
+
+In the end, adding multiple marker become so faster. 
+
+<table>
+<tr>
+<td><a href="https://github.com/mapsplugin/cordova-plugin-googlemaps/tree/1.3.9">npm version1.3.9</a></td>
+<td><a href="https://github.com/mapsplugin/cordova-plugin-googlemaps/tree/caf6ec1099afc0c2993a367a346d44b6e5b0f99c">v1.3.9 Master branch / commit caf6ec1099</a></td>
+<td><a href="https://github.com/mapsplugin/cordova-plugin-googlemaps/commit/906fc049d62b3f1cc8b6bab0dbcff5b1113b907d">v2-beta / commit 906fc04</a></td>
+</tr>
+
+<tr>
+<td><img src="https://cloud.githubusercontent.com/assets/167831/19128331/c464053a-8af7-11e6-84e3-ed140d4263fd.gif"><br><b>47.1 sec</b></td>
+<td>
+<img src="https://cloud.githubusercontent.com/assets/167831/19128426/20e4d550-8af8-11e6-8228-e9f7a535c0b1.gif"><br><b>1.0 sec</b></td>
+<td><img src="https://cloud.githubusercontent.com/assets/167831/19128538/a606de2c-8af8-11e6-8937-9af3d9b2e0f0.gif"><br><b>0.5 sec</b>
+</td>
+</tr>
+</table>
+
+See more information at [issue #835: Performance problems when adding many markers](https://github.com/mapsplugin/cordova-plugin-googlemaps/issues/835#issuecomment-251778071)
 
 If you don't understand this talk , you can skip this. Just remember the performance is improved.
 
