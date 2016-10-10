@@ -8,4 +8,4 @@
 
 - [Migrate from v1 to v2](https://github.com/mapsplugin/cordova-plugin-googlemaps/wiki/Migrate-from-v1-to-v2)
 
-
+- [For ionic2 users](https://github.com/mapsplugin/cordova-plugin-googlemaps/wiki/For-ionic2-users)
