@@ -11,3 +11,5 @@ Basically works the map, but you need to modify your code by yourself.
 
 For more details, please read the [Migrate from v1 to v2](https://github.com/mapsplugin/cordova-plugin-googlemaps/wiki/Migrate-from-v1-to-v2) page.
 
+Unfortunately, Masashi(@wf9a5m75) is not familiar with ionic.
+So basically no support for the  [ionic-native-googlemaps](http://market.ionic.io/starters/google-maps) plugin.
