@@ -12,8 +12,8 @@ Several methods are renamed in v2. Please rewrite your code.
 <tr><td>map.setTilt()</td><td>map.setCameraTilt()</td></tr>
 <tr><td>map.getCenter()</td><td>map.getCameraTarget()</td></tr>
 <tr><td>map.getZoom()</td><td>map.getCameraZoom()</td></tr>
-<tr><td>map.getBearing()</td><td>map.getCaneraBearing()</td></tr>
-<tr><td>map.getTilt()</td><td>map.getCaneraTilt()</td></tr>
+<tr><td>map.getBearing()</td><td>map.getCameraBearing()</td></tr>
+<tr><td>map.getTilt()</td><td>map.getCameraTilt()</td></tr>
 <tr><td>map.setBackgroundColor()</td><td>Environent.setBackgroundColor()</td></tr>
 </table>
 #### Version 1.x events
