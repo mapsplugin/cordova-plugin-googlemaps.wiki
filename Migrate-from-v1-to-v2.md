@@ -23,7 +23,6 @@ Several methods are renamed in v2. Please rewrite your code.
 <th>iOS</th>
 </tr>
 <tr><td> event name </td><td> Android </td><td> iOS </td></tr>
-<tr><td>-</td><td>-</td><td>-|-</td></tr>
 <tr><td> MAP_CLICK </td><td> YES </td><td> YES </td></tr>
 <tr><td> MAP_LONG_CLICK </td><td> YES </td><td> YES </td></tr>
 <tr><td> MY_LOCATION_CHANGE </td><td> YES </td><td> NO </td></tr>
