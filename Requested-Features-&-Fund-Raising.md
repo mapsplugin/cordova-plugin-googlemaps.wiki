@@ -5,6 +5,7 @@ this feature not added to google map plugin.
 i need to be able to close the map window with out make user to click on close ;
 thanks    
 
+------
 
 From @wf9a5m75:
 
