@@ -9,6 +9,8 @@ thanks
 
 From @wf9a5m75:
 
+**This page will be deleted after [@montaserfzy](https://github.com/montaserfzy) confirmed or leave one day.**
+
 ```js
 
 map.on(plugin.google.maps.event.MAP_READY, function() {
