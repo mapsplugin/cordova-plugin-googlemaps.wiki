@@ -16,6 +16,26 @@ Several methods are renamed in v2. Please rewrite your code.
 <tr><td>map.getTilt()</td><td>map.getCameraTilt()</td></tr>
 <tr><td>map.setBackgroundColor()</td><td>Environent.setBackgroundColor()</td></tr>
 </table>
+
+
+## Deprecated &amp; not ready yet
+These methods are not implemented yet because of deprecated considering or technically hard work is needed.
+
+<table>
+<caption>method names</caption>
+<tr><th>v1</th><th>v2</th></tr>
+<tr><td>map.showDialog()</td><td>Deprecated considering</td></tr>
+<tr><td>map.closeDialog()</td><td>Deprecated considering</td></tr>
+<tr><td>map.setDebuggable()</td><td>technically not ready yet</td></tr>
+<tr><td>map.refreshLayout()</td><td>Actually implemented, but you don't need to use this anymore.<br>
+Instead of this method, trigger the [touch_start event](https://github.com/mapsplugin/cordova-plugin-googlemaps/wiki/What-are-news-in-v2%3F#change-4-save-battery-life).</td></tr>
+<tr><td>map.addKmlOverlay()</td><td>technically not ready yet</td></tr>
+</table>
+
+
+
+
+
 #### Version 1.x events
 <table>
 <tr><th>event name</th>
