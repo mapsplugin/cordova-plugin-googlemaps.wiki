@@ -4,3 +4,38 @@ this feature not added to google map plugin.
 
 i need to be able to close the map window with out make user to click on close ;
 thanks    
+
+
+From @wf9a5m75:
+
+```js
+
+map.on(plugin.google.maps.event.MAP_READY, function() {
+  map.on(plugin.google.maps.event.MAP_LONG_CLICK, function(latLng) {
+    plugin.google.maps.geocoder.geocode({
+       position: latLng
+    }, function(results) {
+       if (results.length > 0) {
+
+         var address = [
+           result.subThoroughfare || "",
+           result.thoroughfare || "",
+           result.locality || "",
+           result.adminArea || "",
+           result.postalCode || "",
+           result.country || ""].join(", ");
+
+         map.addMarker({
+           position: latLng,
+           title: address
+         }, function(marker) {
+           marker.showInfoWindow();
+         });
+       }
+    });
+    
+  });
+
+});
+
+```
