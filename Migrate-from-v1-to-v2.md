@@ -113,7 +113,7 @@ map.addMarker({
 }, function(marker) {
 
   marker.addEventListener(plugin.google.maps.event.MARKER_CLICK, function() {
-    map.showInfoWindow();
+    marker.showInfoWindow();
   });
 
 });
