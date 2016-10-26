@@ -112,7 +112,7 @@ map.addMarker({
   position: ...
 }, function(marker) {
 
-  map.addMarker(plugin.google.maps.event.MARKER_CLICK, function() {
+  map.addEventListener(plugin.google.maps.event.MARKER_CLICK, function() {
     map.showInfoWindow();
   });
 
