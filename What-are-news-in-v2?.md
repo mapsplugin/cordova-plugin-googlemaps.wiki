@@ -50,11 +50,11 @@ If no changes for a while, stop the timer again.
 
 If you need to start the timer programmatically, you can do like this:
 ```js
-cordova.fireDocumentEvent('touch_start', {});
+cordova.fireDocumentEvent('plugin_touch', {});
 
 or
 
-var event = document.createEvent('touch_start');
+var event = document.createEvent('plugin_touch');
 event.initEvent(eventName, false, false);
 document.dispatchEvent(event);
 ```
