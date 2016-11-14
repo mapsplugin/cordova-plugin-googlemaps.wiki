@@ -59,6 +59,8 @@ event.initEvent(eventName, false, false);
 document.dispatchEvent(event);
 ```
 
+**NOTE: The plugin v2 now uses `plugin_touch` instead of `touch_start`**
+
 ### change 5. performance improved
 
 Another big problem of the version 1.x is that all (most) native code run on the UI thread (or run on the WebCore thread.
