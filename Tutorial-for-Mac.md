@@ -90,9 +90,9 @@ See [the official document: Get an Android certificate and the Google Maps API k
 * Write down the API Key
 See [the official document: Obtaining an API Key](https://developers.google.com/maps/documentation/ios/start#obtaining_an_api_key)
 
-![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/api_console.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/installation/monaca/api_console.png)
 
-![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/api_key.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/installation/monaca/api_key.png)
 
 ###5. Install this plugin
 
