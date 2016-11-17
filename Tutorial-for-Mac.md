@@ -69,7 +69,7 @@ $> cordova platform add android ios
 ```bash
 keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
 ```
-![img](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/android_keystore.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/android_keystore.png)
 
 ###4a. Obtain the Google Maps API Key for Android
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
@@ -90,9 +90,9 @@ See [the official document: Get an Android certificate and the Google Maps API k
 * Write down the API Key
 See [the official document: Obtaining an API Key](https://developers.google.com/maps/documentation/ios/start#obtaining_an_api_key)
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_console.png)
+![](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/api_console.png)
 
-![img](https://googledrive.com/host/0B1ECfqTCcLE8SkNKNnJNS1BEQk0/api_key.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/api_key.png)
 
 ###5. Install this plugin
 
@@ -153,7 +153,7 @@ For Android, just type these commands:
 $> cordova build android
 $> cordova run android
 ```
-![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map.gif)
+![preview](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/embed_map.gif)
 
 If you want to run this plugin on Android Emulator, please read this page.
 [Run on Android Emulator](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Android-Emulator)
@@ -168,7 +168,7 @@ then type these commands:
 $> cordova build ios
 $> cordova run ios
 ```
-![preview](https://googledrive.com/host/0B1ECfqTCcLE8MU1CbUtNVUs3TEE/embed_map_ios.gif)
+![preview](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/embed_map_ios.gif)
 
 In order to stop the app, [command] + [D]
 
