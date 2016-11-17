@@ -69,7 +69,7 @@ $> cordova platform add android ios
 ```bash
 keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
 ```
-![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/android_keystore.png)
+![img](https://dl.dropboxusercontent.com/u/1456061/cordova-google-maps/installation/monaca/android_keystore.png)
 
 ###4a. Obtain the Google Maps API Key for Android
 * Go to [Google APIs Console](https://code.google.com/apis/console/).
