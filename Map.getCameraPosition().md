@@ -1,18 +1,1 @@
-Return the current camera position.
-
-###Description
-The callback function will be involved with current camera position as CameraPosition data.
-
----
-###Code
-```js
-map.getCameraPosition(function(camera) {
-  var buff = ["Current camera position:\n",
-      "latitude:" + camera.target.lat,
-      "longitude:" + camera.target.lng,
-      "zoom:" + camera.zoom,
-      "tilt:" + camera.tilt,
-      "bearing:" + camera.bearing].join("\n");
-  alert(buff);
-});
-```
+This page is moved to https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/blob/master/v1.4.0/class/Map/getCameraPosition/README.md
