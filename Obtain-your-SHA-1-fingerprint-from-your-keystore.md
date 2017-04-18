@@ -1,16 +1,1 @@
-You can get your SHA-1 fingerprint from your keystore.
-
-```
-$> keytool -v -list -keystore <debug.keystore path>
-```
-
-For example:
-```
-$> keytool -v -list -keystore ~/.android/debug.keystroe
-```
-
-## meteor
-For a meteor application, you need to use this keystore:
-```
-$ keytool -list -v -keystore ~/.meteor/android_bundle/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
-```
+This page is moved to https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/blob/master/v1.4.0/Obtain-your-SHA-1-fingerprint-from-your-keystore/README.md
