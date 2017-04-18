@@ -1,14 +1,1 @@
-Change the angle of the camera view.
-
-###Description
-Changes only the viewing angle of the camera (in degrees).
-This value will be clamped to a minimum of zero (i.e., facing straight down) and between 30 and 45 degrees towards the horizon, depending on the relative closeness to the earth.
-
-![Tilt](https://raw.githubusercontent.com/wf9a5m75/phonegap-googlemaps-plugin/Images/screencapture/tilt.gif)
-
------
-
-###code
-```js
-map.setTilt(30);
-```
+This page is moved to https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/blob/master/v1.4.0/class/Map/setTilt/README.md
