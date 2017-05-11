@@ -1,18 +1,5 @@
-This event occurs when you click on the map.
+**New version 2.0-beta2 is available.**
 
-###Code
-```js
-function onMapInit() {
-  map.addEventListener(plugin.google.maps.event.MAP_CLICK, onMapClick);
-}
+The cordova-googlemaps-plugin v2.0 has more faster, more features.
 
-function onMapClicked(latLng) {
-  var map = this;
-  map.addMarker({
-   "position": latLng,
-   "title": "The map was clicked at " + latLng.toUrlValue()
-  }, function(marker) {
-    marker.showInfoWindow();
-  });
-}
-```
+https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/tree/master/v2.0.0/README.md
