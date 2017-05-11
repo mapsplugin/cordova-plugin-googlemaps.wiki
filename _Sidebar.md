@@ -8,27 +8,10 @@ Feel free to ask me on [the issues tracker](https://github.com/wf9a5m75/phonegap
 
 Or on [the official community](https://plus.google.com/u/0/communities/117427728522929652853) is also welcome!
 
-### Jump to...
+---
 
-* [Installation] (./Installation)
-  * Automatic Installation
-  * Tutorials
-    * [Tutorial for Windows](./Tutorial-for-Windows)
-    * [Tutorial for Mac/Linux](./Tutorial-for-Mac)
-    * [PhoneGap Usage](./Phonegap-Usage)
-    * [Tutorial for Monaca (Cloud building service)](./Tutorial-for-Monaca)
-* [Map](./Map)
-* [Marker](./Marker)
-* [Circle](./Circle)
-* [Polyline](./Polyline)
-* [Polygon](./Polygon)
-* [Tile Overlay](./TileOverlay)
-* [Ground Overlay](./GroundOverlay)
-* [Kml Overlay](./KmlOverlay)
-* [Geocoder](./Geocoder)
-* [LatLng](./LatLng) class
-* [LatLngBounds](./LatLngBounds) class
-* [CameraPosition](./CameraPosition) class
-* [Location](./Location) class
-* [BaseClass](./BaseClass) 
-* [External Service](./External-Service)
+**New version 2.0-beta2 is available.**
+
+The cordova-googlemaps-plugin v2.0 has more faster, more features.
+
+https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/tree/master/v2.0.0/README.md
