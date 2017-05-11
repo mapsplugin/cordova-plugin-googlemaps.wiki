@@ -1,19 +1,9 @@
-In order to publish your App with this plugin on Google Play Store, you need to prepare your keystore file for your Android App.
+This page is no longer available.
 
-Important thing is sign with `SHA1withRSA` not `SHA256withRSA`.
+---
 
-###1. Generate your keystore
-Execute the below command.
-Replace `<keystore file path>` and `<alias name>`.
-```
-$> keytool -genkey -v -keyalg RSA -keystore <keystore file path> -alias <alias name> -sigalg SHA1withRSA
-```
+**New version 2.0-beta2 is available.**
 
-###2. Confirm the keystore
-After generating the keystore file, confirm your file.
-```
-$> keytool -list -v -keystore <keystore file path> -alias <alias name>
-```
-![](https://googledrive.com/host/0B1ECfqTCcLE8WWxFMjJzVW1Rd1k/sign.png)
+The cordova-googlemaps-plugin v2.0 has more faster, more features.
 
-![](https://googledrive.com/host/0B1ECfqTCcLE8WWxFMjJzVW1Rd1k/sign_fail.png)
+https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/tree/master/v2.0.0/README.md
