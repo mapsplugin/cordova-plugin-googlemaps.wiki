@@ -1,6 +1,6 @@
 **Current version: 1.4**
 
-This page is moved to https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/blob/master/v1.4.0/class/Geocoder/README.md
+This page is moved to https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/blob/master/v1.4.0/Geometry-Library/README.md
 
 ---
 
