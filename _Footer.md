@@ -6,7 +6,7 @@ If you get an error, feel free to ask me on the [official community](https://plu
 * [Problem with OnsenUI (maybe ionic too)](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/issues/199#issuecomment-56475636)
 * [Scrollview not found using cordova>=5.0.0.](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/pull/516)
 
-###Debugging
+### Debugging
 * [Debugging iOS PhoneGap Apps with Safari's Web Inspector](http://phonegap-tips.com/articles/debugging-ios-phonegap-apps-with-safaris-web-inspector.html)
 * [Debugging in PhoneGap ](https://github.com/phonegap/phonegap/wiki/Debugging-in-PhoneGap)
 * [Remote Debugging on Android with Chrome](https://developer.chrome.com/devtools/docs/remote-debugging)
@@ -14,7 +14,7 @@ If you get an error, feel free to ask me on the [official community](https://plu
 ### Need more feature?
 * [Requested Features & Fund Raising](https://github.com/wf9a5m75/phonegap-googlemaps-plugin/wiki/Requested-Features-&-Fund-Raising)
 
-###Tips
+### Tips
 - Plugin
   * [How to detect the map dialog is closed?] (https://gist.github.com/wf9a5m75/10995158) 
   * [Using this plugin with Ionic](http://forum.ionicframework.com/t/using-google-maps-cordova-plugin/4456/5)
