@@ -1,23 +1,11 @@
-When using a Ionic's `<ion-side-menus>`, the map will be overlayed by the side menu as shown below.
+**Current version: 1.4**
 
-![Overlayed side menu](http://i.stack.imgur.com/tA9rL.png)
+This page is moved to https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/blob/master/v1.4.0/Ionic-Side-Menu-with-the-plugin/README.md
 
-## The Solution:
+---
 
-To overcome this, the `<ion-side-menus>` visibility should be set to "hidden".
+**New version 2.0-beta2 is available.**
 
-First of all, in the controller of the side-menu, add the following:
+The cordova-googlemaps-plugin v2.0 has more faster, more features.
 
-`$rootScope.side_menu = document.getElementsByTagName("ion-side-menu")[0];`
-
-     $rootScope.$on('$stateChangeSuccess', function (event, toState, toParams, fromParams, toParams) {
-        if (toState.name != <MAPS_STATENAME>) {
-            $rootScope.side_menu.style.visibility = "visible";
-        }
-    });
-
-Then, add this line in the map's controller:
-
-`$rootScope.side_menu.style.visibility = "hidden";`
-
-ENJOY!
+https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/tree/master/v2.0.0/README.md
