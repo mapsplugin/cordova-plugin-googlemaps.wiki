@@ -1,8 +1,9 @@
-To use this plugin with PhoneGap Build, you must use the github source:
+This page is moved to https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/blob/master/v1.4.0/Installation/phonegap-build/README.md
 
-    <gap:plugin spec="https://github.com/mapsplugin/cordova-plugin-googlemaps" source="git">
-    <param name="API_KEY_FOR_ANDROID" value="XXXXXXXXXXX" />
-    <param name="API_KEY_FOR_IOS" value="XXXXXXXXXXXXX" />
-    </gap:plugin>
+---
 
-Reference: https://github.com/mapsplugin/cordova-plugin-googlemaps/issues/1062
+**New version 2.0-beta2 is available.**
+
+The cordova-googlemaps-plugin v2.0 has more faster, more features.
+
+https://github.com/mapsplugin/cordova-plugin-googlemaps-doc/tree/master/v2.0.0/README.md
